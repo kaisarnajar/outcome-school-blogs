@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "source": "https://github.com/amitshekhariitbhu/ai-engineer-roadmap",
  "launch": "2026-09-20",
  "entries": {
@@ -71,6 +71,10 @@
    "date": "2026-11-21",
    "commit": "e370d73"
   },
+  "https://outcomeschool.com/blog/support-vector-machine-svm": {
+   "date": "2026-11-29",
+   "commit": "7c30d11"
+  },
   "https://outcomeschool.com/blog/k-means-clustering": {
    "date": "2026-11-10",
    "commit": "64cba84"
@@ -114,6 +118,10 @@
   "https://outcomeschool.com/blog/semi-supervised-learning": {
    "date": "2026-11-20",
    "commit": "86706e4"
+  },
+  "https://outcomeschool.com/blog/active-learning": {
+   "date": "2026-11-29",
+   "commit": "53acd44"
   },
   "https://outcomeschool.com/blog/contrastive-learning": {
    "date": "2026-09-20",
@@ -867,6 +875,10 @@
    "date": "2026-09-20",
    "commit": "a4a7456"
   },
+  "https://outcomeschool.com/blog/super-resolution": {
+   "date": "2026-11-29",
+   "commit": "69b1df2"
+  },
   "https://outcomeschool.com/blog/how-does-a-gpu-work-for-deep-learning": {
    "date": "2026-09-20",
    "commit": "a4a7456"
@@ -1142,6 +1154,10 @@
   "https://outcomeschool.com/blog/simulated-caller-testing": {
    "date": "2026-11-28",
    "commit": "5031b09"
+  },
+  "https://outcomeschool.com/blog/voice-agent-metrics": {
+   "date": "2026-11-29",
+   "commit": "1e1c021"
   },
   "https://outcomeschool.com/blog/system-design": {
    "date": "2026-09-20",

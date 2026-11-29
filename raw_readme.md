@@ -116,6 +116,7 @@ In this step, we will learn what Machine Learning is, the different ways a machi
 - [How does the Bias-Variance Tradeoff work?](https://outcomeschool.com/blog/bias-variance-tradeoff)
 - [How do Decision Trees and Random Forests work?](https://outcomeschool.com/blog/decision-trees-and-random-forests)
 - [How does Gradient Boosting work?](https://outcomeschool.com/blog/gradient-boosting)
+- [How does a Support Vector Machine (SVM) work?](https://outcomeschool.com/blog/support-vector-machine-svm)
 - [How does K-Means Clustering work?](https://outcomeschool.com/blog/k-means-clustering)
 - [How does PCA work?](https://outcomeschool.com/blog/principal-component-analysis-pca)
 - [How does Data Augmentation work?](https://outcomeschool.com/blog/data-augmentation)
@@ -127,6 +128,7 @@ In this step, we will learn what Machine Learning is, the different ways a machi
 - [What is Actor-Critic in Reinforcement Learning? The Advantage Function Explained](https://outcomeschool.com/blog/actor-critic)
 - [How does Self-Supervised Learning work?](https://outcomeschool.com/blog/self-supervised-learning)
 - [How does Semi-Supervised Learning work?](https://outcomeschool.com/blog/semi-supervised-learning)
+- [How does Active Learning pick which data to label?](https://outcomeschool.com/blog/active-learning)
 - [What is Contrastive Learning?](https://outcomeschool.com/blog/contrastive-learning)
 - [How does a Recommendation System work?](https://outcomeschool.com/blog/recommendation-system)
 - [What is Explainable AI?](https://outcomeschool.com/blog/explainable-ai-xai)
@@ -392,6 +394,7 @@ In this step, we will learn how AI works with images and other types of data, an
 - [How does flow matching train a generative model?](https://outcomeschool.com/blog/flow-matching)
 - [What are Generative Adversarial Networks (GANs)?](https://outcomeschool.com/blog/generative-adversarial-networks)
 - [What are Variational Autoencoders (VAEs)?](https://outcomeschool.com/blog/variational-autoencoders)
+- [How does Super-Resolution work?](https://outcomeschool.com/blog/super-resolution)
 
 ### Step 16: AI Infrastructure, Deployment, and System Design
 
@@ -466,6 +469,7 @@ In this step, we will learn the hardware that runs AI models, where to deploy a 
 - [How does a voice agent match its tone and emotion to the user?](https://outcomeschool.com/blog/emotion-matching-in-voice-agents)
 - [How do you evaluate a voice AI agent?](https://outcomeschool.com/blog/voice-agent-evaluation)
 - [How do simulated callers test a voice agent automatically?](https://outcomeschool.com/blog/simulated-caller-testing)
+- [What metrics matter for a production voice agent?](https://outcomeschool.com/blog/voice-agent-metrics)
 
 Supporting reads for AI System Design:
 
