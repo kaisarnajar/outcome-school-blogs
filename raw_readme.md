@@ -118,6 +118,7 @@ In this step, we will learn what Machine Learning is, the different ways a machi
 - [How does Gradient Boosting work?](https://outcomeschool.com/blog/gradient-boosting)
 - [How does a Support Vector Machine (SVM) work?](https://outcomeschool.com/blog/support-vector-machine-svm)
 - [How does K-Means Clustering work?](https://outcomeschool.com/blog/k-means-clustering)
+- [How does Hierarchical Clustering work?](https://outcomeschool.com/blog/hierarchical-clustering)
 - [How does PCA work?](https://outcomeschool.com/blog/principal-component-analysis-pca)
 - [How does Data Augmentation work?](https://outcomeschool.com/blog/data-augmentation)
 - [What is Reinforcement Learning?](https://outcomeschool.com/blog/reinforcement-learning)
@@ -264,6 +265,7 @@ In this step, we will learn how to talk to an LLM so that it gives better answer
 - [How does the System Prompt work?](https://outcomeschool.com/blog/system-prompt)
 - [How does In-Context Learning work?](https://outcomeschool.com/blog/in-context-learning)
 - [How does Chain-of-Thought (CoT) Prompting work?](https://outcomeschool.com/blog/how-does-chain-of-thought-prompting-work)
+- [How does Self-Consistency Prompting work?](https://outcomeschool.com/blog/self-consistency-prompting)
 - [How does Tree of Thoughts work?](https://outcomeschool.com/blog/how-does-tree-of-thoughts-work)
 - [How does Prompt Chaining work?](https://outcomeschool.com/blog/how-does-prompt-chaining-work)
 - [How does Prompt Caching work?](https://outcomeschool.com/blog/how-does-prompt-caching-work)
@@ -470,6 +472,8 @@ In this step, we will learn the hardware that runs AI models, where to deploy a 
 - [How do you evaluate a voice AI agent?](https://outcomeschool.com/blog/voice-agent-evaluation)
 - [How do simulated callers test a voice agent automatically?](https://outcomeschool.com/blog/simulated-caller-testing)
 - [What metrics matter for a production voice agent?](https://outcomeschool.com/blog/voice-agent-metrics)
+- [How do you debug a bad voice agent call with traces and recordings?](https://outcomeschool.com/blog/debugging-voice-agent-calls)
+- [How do guardrails keep a voice agent safe on live calls?](https://outcomeschool.com/blog/voice-agent-guardrails)
 
 Supporting reads for AI System Design:
 

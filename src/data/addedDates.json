@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "source": "https://github.com/amitshekhariitbhu/ai-engineer-roadmap",
  "launch": "2026-09-20",
  "entries": {
@@ -78,6 +78,10 @@
   "https://outcomeschool.com/blog/k-means-clustering": {
    "date": "2026-11-10",
    "commit": "64cba84"
+  },
+  "https://outcomeschool.com/blog/hierarchical-clustering": {
+   "date": "2026-11-30",
+   "commit": "b61e2f8"
   },
   "https://outcomeschool.com/blog/principal-component-analysis-pca": {
    "date": "2026-11-23",
@@ -510,6 +514,10 @@
   "https://outcomeschool.com/blog/how-does-chain-of-thought-prompting-work": {
    "date": "2026-09-20",
    "commit": "a4a7456"
+  },
+  "https://outcomeschool.com/blog/self-consistency-prompting": {
+   "date": "2026-11-30",
+   "commit": "d6c711b"
   },
   "https://outcomeschool.com/blog/how-does-tree-of-thoughts-work": {
    "date": "2026-10-07",
@@ -1158,6 +1166,14 @@
   "https://outcomeschool.com/blog/voice-agent-metrics": {
    "date": "2026-11-29",
    "commit": "1e1c021"
+  },
+  "https://outcomeschool.com/blog/debugging-voice-agent-calls": {
+   "date": "2026-11-30",
+   "commit": "a1605ed"
+  },
+  "https://outcomeschool.com/blog/voice-agent-guardrails": {
+   "date": "2026-11-30",
+   "commit": "4589d52"
   },
   "https://outcomeschool.com/blog/system-design": {
    "date": "2026-09-20",
