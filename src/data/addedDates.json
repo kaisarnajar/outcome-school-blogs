@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "source": "https://github.com/amitshekhariitbhu/ai-engineer-roadmap",
  "launch": "2026-09-20",
  "entries": {
@@ -447,6 +447,10 @@
    "date": "2026-09-20",
    "commit": "a4a7456"
   },
+  "https://outcomeschool.com/blog/quantized-low-rank-adaptation-qlora": {
+   "date": "2026-12-01",
+   "commit": "3ef4928"
+  },
   "https://outcomeschool.com/blog/how-does-prefix-tuning-work": {
    "date": "2026-09-20",
    "commit": "a4a7456"
@@ -554,6 +558,10 @@
   "https://outcomeschool.com/blog/how-does-approximate-nearest-neighbor-ann-search-work": {
    "date": "2026-09-20",
    "commit": "a4a7456"
+  },
+  "https://outcomeschool.com/blog/hierarchical-navigable-small-world-hnsw": {
+   "date": "2026-12-01",
+   "commit": "c46dacb"
   },
   "https://outcomeschool.com/blog/how-does-semantic-search-work": {
    "date": "2026-09-20",
@@ -931,6 +939,10 @@
    "date": "2026-11-23",
    "commit": "d045e05"
   },
+  "https://outcomeschool.com/blog/data-drift-vs-concept-drift": {
+   "date": "2026-12-01",
+   "commit": "5cf6a1b"
+  },
   "https://outcomeschool.com/blog/android-tensorflow-lite-machine-learning-example": {
    "date": "2026-09-20",
    "commit": "a4a7456"
@@ -1174,6 +1186,14 @@
   "https://outcomeschool.com/blog/voice-agent-guardrails": {
    "date": "2026-11-30",
    "commit": "4589d52"
+  },
+  "https://outcomeschool.com/blog/scaling-voice-agents": {
+   "date": "2026-12-01",
+   "commit": "77cbcee"
+  },
+  "https://outcomeschool.com/blog/voice-agent-cost-per-minute": {
+   "date": "2026-12-01",
+   "commit": "4b1458a"
   },
   "https://outcomeschool.com/blog/system-design": {
    "date": "2026-09-20",
