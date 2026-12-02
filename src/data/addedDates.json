@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "source": "https://github.com/amitshekhariitbhu/ai-engineer-roadmap",
  "launch": "2026-09-20",
  "entries": {
@@ -215,6 +215,10 @@
    "date": "2026-11-17",
    "commit": "50388fc"
   },
+  "https://outcomeschool.com/blog/hyperparameter-tuning": {
+   "date": "2026-12-02",
+   "commit": "71520f6"
+  },
   "https://outcomeschool.com/blog/batch-normalization-vs-layer-normalization": {
    "date": "2026-09-20",
    "commit": "a4a7456"
@@ -246,6 +250,10 @@
   "https://outcomeschool.com/blog/lstm-and-gru": {
    "date": "2026-11-21",
    "commit": "ad732c3"
+  },
+  "https://outcomeschool.com/blog/teacher-forcing": {
+   "date": "2026-12-02",
+   "commit": "c8a8913"
   },
   "https://outcomeschool.com/blog/optical-character-recognition-ocr": {
    "date": "2026-11-22",
@@ -883,6 +891,10 @@
    "date": "2026-11-08",
    "commit": "3747c98"
   },
+  "https://outcomeschool.com/blog/text-to-video-generation": {
+   "date": "2026-12-02",
+   "commit": "540cb88"
+  },
   "https://outcomeschool.com/blog/generative-adversarial-networks": {
    "date": "2026-09-20",
    "commit": "a4a7456"
@@ -1154,6 +1166,14 @@
   "https://outcomeschool.com/blog/keyword-boosting-in-asr": {
    "date": "2026-11-25",
    "commit": "2e101bb"
+  },
+  "https://outcomeschool.com/blog/spoken-language-model": {
+   "date": "2026-12-02",
+   "commit": "474e1cf"
+  },
+  "https://outcomeschool.com/blog/audio-encoder-and-adapter": {
+   "date": "2026-12-02",
+   "commit": "6b660f9"
   },
   "https://outcomeschool.com/blog/accents-and-noise-in-voice-agents": {
    "date": "2026-11-26",

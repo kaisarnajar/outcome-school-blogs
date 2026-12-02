@@ -1,6 +1,6 @@
 # Outcome School AI Engineering Roadmap — Blog Length & Structural Analysis
 
-> Modern React.js web application and quantitative analysis of word counts, reading commitment, and architectural depth for all **304 blog articles** across the [AI Engineer Roadmap](https://github.com/amitshekhariitbhu/ai-engineer-roadmap) by [Amit Shekhar](https://github.com/amitshekhariitbhu) ([Outcome School](https://outcomeschool.com)).
+> Modern React.js web application and quantitative analysis of word counts, reading commitment, and architectural depth for all **309 blog articles** across the [AI Engineer Roadmap](https://github.com/amitshekhariitbhu/ai-engineer-roadmap) by [Amit Shekhar](https://github.com/amitshekhariitbhu) ([Outcome School](https://outcomeschool.com)).
 
 🌐 **Live Application:**  
 **[https://kaisarnajar.github.io/outcome-school-blogs/](https://kaisarnajar.github.io/outcome-school-blogs/)**
@@ -17,10 +17,10 @@
 
 | Metric | Value | Details |
 | :--- | :--- | :--- |
-| **Total Blog Articles** | **304** | Synced with latest upstream roadmap commits |
-| **Total Word Count** | **1,024,167 words** | Extracted and normalized article prose body |
-| **Total Reading Time** | **~85.4 hours (5,122 mins)** | Calculated at standard reading pace of 200 WPM |
-| **Average Words / Blog** | **3,369 words** | In-depth technical articles (~17 min average read) |
+| **Total Blog Articles** | **309** | Synced with latest upstream roadmap commits |
+| **Total Word Count** | **1,038,397 words** | Extracted and normalized article prose body |
+| **Total Reading Time** | **~86.5 hours (5,193 mins)** | Calculated at standard reading pace of 200 WPM |
+| **Average Words / Blog** | **3,361 words** | In-depth technical articles (~17 min average read) |
 | **Longest Article** | **13,588 words (~68 mins)** | *Design a Real-Time Voice AI Agent* |
 | **Shortest Article** | **205 words (~1 min)** | *Positional Embeddings in LLMs* |
 
@@ -42,7 +42,7 @@
 | Step | Topic | Articles | Total Words | Est. Time (200 WPM) |
 | :---: | :--- | :---: | :---: | :---: |
 | **Step 1** | Machine Learning Foundations | 34 | 91,512 | ~458 mins (7.6 hrs) |
-| **Step 2** | Deep Learning and Neural Networks | 30 | 88,698 | ~443 mins (7.4 hrs) |
+| **Step 2** | Deep Learning and Neural Networks | 32 | 93,265 | ~466 mins (7.8 hrs) |
 | **Step 3** | Generative AI and the Transformer Architecture | 21 | 60,520 | ~303 mins (5.0 hrs) |
 | **Step 4** | How LLMs Generate Text | 10 | 36,793 | ~184 mins (3.1 hrs) |
 | **Step 5** | Modern LLM Architecture | 6 | 22,099 | ~110 mins (1.8 hrs) |
@@ -55,11 +55,11 @@
 | **Step 12** | LLM Inference Engineering | 19 | 76,216 | ~381 mins (6.3 hrs) |
 | **Step 13** | Evaluation and Observability | 5 | 18,449 | ~92 mins (1.5 hrs) |
 | **Step 14** | AI Safety and Security | 5 | 21,404 | ~107 mins (1.8 hrs) |
-| **Step 15** | Multimodal AI and Generative Models | 9 | 29,263 | ~146 mins (2.4 hrs) |
-| **Step 16** | AI Infrastructure, Deployment, and System Design | 75 | 262,279 | ~1311 mins (21.9 hrs) |
+| **Step 15** | Multimodal AI and Generative Models | 10 | 32,639 | ~163 mins (2.7 hrs) |
+| **Step 16** | AI Infrastructure, Deployment, and System Design | 77 | 268,566 | ~1343 mins (22.4 hrs) |
 | **Step 16+**| Supporting reads for AI System Design | 3 | 4,097 | ~20 mins (0.3 hrs) |
 | **Step 17** | Frontier Ideas in AI | 3 | 14,625 | ~73 mins (1.2 hrs) |
-| **Total** | **All Analyzed Roadmap Blogs** | **304** | **1,024,167** | **~85.4 Hours** |
+| **Total** | **All Analyzed Roadmap Blogs** | **309** | **1,038,397** | **~86.5 Hours** |
 
 ---
 
