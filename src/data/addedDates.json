@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-04",
  "source": "https://github.com/amitshekhariitbhu/ai-engineer-roadmap",
  "launch": "2026-09-20",
  "entries": {
@@ -87,6 +87,10 @@
    "date": "2026-11-23",
    "commit": "ccaa928"
   },
+  "https://outcomeschool.com/blog/t-sne": {
+   "date": "2026-12-04",
+   "commit": "6e0245a"
+  },
   "https://outcomeschool.com/blog/data-augmentation": {
    "date": "2026-11-02",
    "commit": "6cc084c"
@@ -135,9 +139,17 @@
    "date": "2026-11-16",
    "commit": "d852d09"
   },
+  "https://outcomeschool.com/blog/learning-to-rank": {
+   "date": "2026-12-03",
+   "commit": "43a44e8"
+  },
   "https://outcomeschool.com/blog/explainable-ai-xai": {
    "date": "2026-11-16",
    "commit": "2dfd60f"
+  },
+  "https://outcomeschool.com/blog/mechanistic-interpretability": {
+   "date": "2026-12-03",
+   "commit": "35b9e42"
   },
   "https://outcomeschool.com/blog/neural-network": {
    "date": "2026-10-20",
@@ -398,6 +410,10 @@
   "https://outcomeschool.com/blog/grouped-query-attention": {
    "date": "2026-09-20",
    "commit": "a4a7456"
+  },
+  "https://outcomeschool.com/blog/multi-head-latent-attention-mla": {
+   "date": "2026-12-03",
+   "commit": "d077d38"
   },
   "https://outcomeschool.com/blog/how-does-sliding-window-attention-work": {
    "date": "2026-09-20",
@@ -839,6 +855,10 @@
    "date": "2026-09-20",
    "commit": "a4a7456"
   },
+  "https://outcomeschool.com/blog/rag-evaluation": {
+   "date": "2026-12-04",
+   "commit": "2b1cd20"
+  },
   "https://outcomeschool.com/blog/ai-agent-evaluation": {
    "date": "2026-09-20",
    "commit": "a4a7456"
@@ -1163,9 +1183,21 @@
    "date": "2026-11-25",
    "commit": "66db1ec"
   },
+  "https://outcomeschool.com/blog/partial-and-final-transcripts": {
+   "date": "2026-12-03",
+   "commit": "99d7aef"
+  },
   "https://outcomeschool.com/blog/keyword-boosting-in-asr": {
    "date": "2026-11-25",
    "commit": "2e101bb"
+  },
+  "https://outcomeschool.com/blog/chunked-attention-in-speech-encoders": {
+   "date": "2026-12-04",
+   "commit": "7f4e0a0"
+  },
+  "https://outcomeschool.com/blog/token-and-duration-transducer-tdt": {
+   "date": "2026-12-04",
+   "commit": "cedbd27"
   },
   "https://outcomeschool.com/blog/spoken-language-model": {
    "date": "2026-12-02",
@@ -1174,6 +1206,10 @@
   "https://outcomeschool.com/blog/audio-encoder-and-adapter": {
    "date": "2026-12-02",
    "commit": "6b660f9"
+  },
+  "https://outcomeschool.com/blog/speech-llm-reasoning-gap": {
+   "date": "2026-12-03",
+   "commit": "ba3cc3b"
   },
   "https://outcomeschool.com/blog/accents-and-noise-in-voice-agents": {
    "date": "2026-11-26",

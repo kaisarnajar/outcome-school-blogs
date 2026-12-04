@@ -120,6 +120,7 @@ In this step, we will learn what Machine Learning is, the different ways a machi
 - [How does K-Means Clustering work?](https://outcomeschool.com/blog/k-means-clustering)
 - [How does Hierarchical Clustering work?](https://outcomeschool.com/blog/hierarchical-clustering)
 - [How does PCA work?](https://outcomeschool.com/blog/principal-component-analysis-pca)
+- [How does t-SNE visualize high-dimensional data?](https://outcomeschool.com/blog/t-sne)
 - [How does Data Augmentation work?](https://outcomeschool.com/blog/data-augmentation)
 - [What is Reinforcement Learning?](https://outcomeschool.com/blog/reinforcement-learning)
 - [What is a Markov Decision Process (MDP)?](https://outcomeschool.com/blog/markov-decision-process-mdp)
@@ -132,7 +133,9 @@ In this step, we will learn what Machine Learning is, the different ways a machi
 - [How does Active Learning pick which data to label?](https://outcomeschool.com/blog/active-learning)
 - [What is Contrastive Learning?](https://outcomeschool.com/blog/contrastive-learning)
 - [How does a Recommendation System work?](https://outcomeschool.com/blog/recommendation-system)
+- [How does learning to rank work?](https://outcomeschool.com/blog/learning-to-rank)
 - [What is Explainable AI?](https://outcomeschool.com/blog/explainable-ai-xai)
+- [How does Mechanistic Interpretability work?](https://outcomeschool.com/blog/mechanistic-interpretability)
 
 ### Step 2: Deep Learning and Neural Networks
 
@@ -221,6 +224,7 @@ In this step, we will learn the improvements that modern LLMs add on top of the 
 
 - [What is Mixture of Experts (MoE)?](https://outcomeschool.com/blog/mixture-of-experts)
 - [What is Grouped Query Attention (GQA)?](https://outcomeschool.com/blog/grouped-query-attention)
+- [How does Multi-Head Latent Attention work?](https://outcomeschool.com/blog/multi-head-latent-attention-mla)
 - [How does Sliding Window Attention work?](https://outcomeschool.com/blog/how-does-sliding-window-attention-work)
 - [How do Attention Sinks work?](https://outcomeschool.com/blog/how-do-attention-sinks-work)
 - [What is Flash Attention and Why Is It So Fast?](https://outcomeschool.com/blog/decoding-flash-attention)
@@ -375,6 +379,7 @@ In this step, we will learn how to measure whether our LLM and our agent are act
 - [What is LLM Evaluation? Metrics, Benchmarks, and Methods Explained](https://outcomeschool.com/blog/llm-evaluation)
 - [What is perplexity in a language model?](https://outcomeschool.com/blog/perplexity-in-language-models)
 - [What is LLM as a Judge?](https://outcomeschool.com/blog/llm-as-a-judge)
+- [How do you evaluate a RAG system?](https://outcomeschool.com/blog/rag-evaluation)
 - [How to Evaluate AI Agents? Metrics, Methods, and Best Practices](https://outcomeschool.com/blog/ai-agent-evaluation)
 - [What is AI Agent Observability? Traces, Spans, and Metrics Explained](https://outcomeschool.com/blog/ai-agent-observability)
 
@@ -471,9 +476,13 @@ In this step, we will learn the hardware that runs AI models, where to deploy a 
 - [How does a voice agent decide when to end the call?](https://outcomeschool.com/blog/call-ending-in-voice-agents)
 - [How does SSML control how a voice agent speaks?](https://outcomeschool.com/blog/speech-synthesis-markup-language-ssml)
 - [How do pronunciation dictionaries fix how TTS says names and brands?](https://outcomeschool.com/blog/pronunciation-dictionaries-for-tts)
+- [How does an ASR model produce partial and final transcripts?](https://outcomeschool.com/blog/partial-and-final-transcripts)
 - [How does keyword boosting help ASR recognize domain words?](https://outcomeschool.com/blog/keyword-boosting-in-asr)
+- [How does chunked attention make a speech encoder stream?](https://outcomeschool.com/blog/chunked-attention-in-speech-encoders)
+- [How does the Token-and-Duration Transducer (TDT) speed up speech recognition?](https://outcomeschool.com/blog/token-and-duration-transducer-tdt)
 - [What is a Spoken Language Model?](https://outcomeschool.com/blog/spoken-language-model)
 - [How does an LLM learn to understand speech with an audio encoder and adapter?](https://outcomeschool.com/blog/audio-encoder-and-adapter)
+- [Why do speech LLMs lose reasoning ability compared to text LLMs?](https://outcomeschool.com/blog/speech-llm-reasoning-gap)
 - [How does a voice agent handle accents and noisy environments?](https://outcomeschool.com/blog/accents-and-noise-in-voice-agents)
 - [How does a voice agent detect and switch the user's language mid-call?](https://outcomeschool.com/blog/language-switching-in-voice-agents)
 - [How does a voice agent match its tone and emotion to the user?](https://outcomeschool.com/blog/emotion-matching-in-voice-agents)
