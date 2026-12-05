@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "source": "https://github.com/amitshekhariitbhu/ai-engineer-roadmap",
  "launch": "2026-09-20",
  "entries": {
@@ -255,6 +255,10 @@
    "date": "2026-11-25",
    "commit": "0e4d837"
   },
+  "https://outcomeschool.com/blog/human-pose-estimation": {
+   "date": "2026-12-05",
+   "commit": "3a3e7b7"
+  },
   "https://outcomeschool.com/blog/recurrent-neural-network": {
    "date": "2026-09-20",
    "commit": "a4a7456"
@@ -270,6 +274,10 @@
   "https://outcomeschool.com/blog/optical-character-recognition-ocr": {
    "date": "2026-11-22",
    "commit": "b90441f"
+  },
+  "https://outcomeschool.com/blog/graph-neural-network-gnn": {
+   "date": "2026-12-05",
+   "commit": "e5d8e44"
   },
   "https://outcomeschool.com/blog/how-does-pytorch-work": {
    "date": "2026-09-20",
@@ -943,6 +951,10 @@
    "date": "2026-09-20",
    "commit": "a4a7456"
   },
+  "https://outcomeschool.com/blog/neural-processing-unit-npu": {
+   "date": "2026-12-05",
+   "commit": "9b23d43"
+  },
   "https://outcomeschool.com/blog/distributed-training": {
    "date": "2026-11-19",
    "commit": "2437e71"
@@ -1183,6 +1195,10 @@
    "date": "2026-11-25",
    "commit": "66db1ec"
   },
+  "https://outcomeschool.com/blog/tts-emotion-and-style-control": {
+   "date": "2026-12-05",
+   "commit": "bbd9ac3"
+  },
   "https://outcomeschool.com/blog/partial-and-final-transcripts": {
    "date": "2026-12-03",
    "commit": "99d7aef"
@@ -1190,6 +1206,10 @@
   "https://outcomeschool.com/blog/keyword-boosting-in-asr": {
    "date": "2026-11-25",
    "commit": "2e101bb"
+  },
+  "https://outcomeschool.com/blog/contextual-biasing-in-asr": {
+   "date": "2026-12-05",
+   "commit": "7c8e591"
   },
   "https://outcomeschool.com/blog/chunked-attention-in-speech-encoders": {
    "date": "2026-12-04",
