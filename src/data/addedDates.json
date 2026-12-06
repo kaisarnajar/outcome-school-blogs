@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "source": "https://github.com/amitshekhariitbhu/ai-engineer-roadmap",
  "launch": "2026-09-20",
  "entries": {
@@ -42,6 +42,10 @@
   "https://outcomeschool.com/blog/naive-bayes": {
    "date": "2026-11-24",
    "commit": "301d947"
+  },
+  "https://outcomeschool.com/blog/p-value": {
+   "date": "2026-12-06",
+   "commit": "d4e64cc"
   },
   "https://outcomeschool.com/blog/l1-and-l2-loss-functions": {
    "date": "2026-09-20",
@@ -431,6 +435,10 @@
    "date": "2026-09-20",
    "commit": "a4a7456"
   },
+  "https://outcomeschool.com/blog/linear-attention": {
+   "date": "2026-12-06",
+   "commit": "a2fa47c"
+  },
   "https://outcomeschool.com/blog/decoding-flash-attention": {
    "date": "2026-09-20",
    "commit": "a4a7456"
@@ -490,6 +498,10 @@
   "https://outcomeschool.com/blog/how-does-knowledge-distillation-work": {
    "date": "2026-09-20",
    "commit": "a4a7456"
+  },
+  "https://outcomeschool.com/blog/model-merging": {
+   "date": "2026-12-06",
+   "commit": "3bebb9a"
   },
   "https://outcomeschool.com/blog/continual-learning-in-llms": {
    "date": "2026-09-20",
@@ -1230,6 +1242,14 @@
   "https://outcomeschool.com/blog/speech-llm-reasoning-gap": {
    "date": "2026-12-03",
    "commit": "ba3cc3b"
+  },
+  "https://outcomeschool.com/blog/low-frame-rate-codecs": {
+   "date": "2026-12-06",
+   "commit": "a753977"
+  },
+  "https://outcomeschool.com/blog/finite-scalar-quantization-fsq": {
+   "date": "2026-12-06",
+   "commit": "e608aaf"
   },
   "https://outcomeschool.com/blog/accents-and-noise-in-voice-agents": {
    "date": "2026-11-26",
