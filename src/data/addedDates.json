@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "source": "https://github.com/amitshekhariitbhu/ai-engineer-roadmap",
  "launch": "2026-09-20",
  "entries": {
@@ -35,6 +35,10 @@
    "date": "2026-11-27",
    "commit": "d9cc4e3"
   },
+  "https://outcomeschool.com/blog/smote-for-imbalanced-datasets": {
+   "date": "2026-12-07",
+   "commit": "442452b"
+  },
   "https://outcomeschool.com/blog/bayes-theorem": {
    "date": "2026-11-15",
    "commit": "14e8912"
@@ -42,6 +46,14 @@
   "https://outcomeschool.com/blog/naive-bayes": {
    "date": "2026-11-24",
    "commit": "301d947"
+  },
+  "https://outcomeschool.com/blog/hidden-markov-model-hmm": {
+   "date": "2026-12-09",
+   "commit": "23be153"
+  },
+  "https://outcomeschool.com/blog/arima-time-series-forecasting": {
+   "date": "2026-12-10",
+   "commit": "3f1f60d"
   },
   "https://outcomeschool.com/blog/p-value": {
    "date": "2026-12-06",
@@ -134,6 +146,10 @@
   "https://outcomeschool.com/blog/active-learning": {
    "date": "2026-11-29",
    "commit": "53acd44"
+  },
+  "https://outcomeschool.com/blog/domain-adaptation": {
+   "date": "2026-12-07",
+   "commit": "e691561"
   },
   "https://outcomeschool.com/blog/contrastive-learning": {
    "date": "2026-09-20",
@@ -234,6 +250,10 @@
   "https://outcomeschool.com/blog/hyperparameter-tuning": {
    "date": "2026-12-02",
    "commit": "71520f6"
+  },
+  "https://outcomeschool.com/blog/neural-architecture-search-nas": {
+   "date": "2026-12-11",
+   "commit": "df9a8a3"
   },
   "https://outcomeschool.com/blog/batch-normalization-vs-layer-normalization": {
    "date": "2026-09-20",
@@ -439,6 +459,10 @@
    "date": "2026-12-06",
    "commit": "a2fa47c"
   },
+  "https://outcomeschool.com/blog/mamba": {
+   "date": "2026-12-10",
+   "commit": "3e036a0"
+  },
   "https://outcomeschool.com/blog/decoding-flash-attention": {
    "date": "2026-09-20",
    "commit": "a4a7456"
@@ -474,6 +498,10 @@
   "https://outcomeschool.com/blog/chinchilla-scaling-laws": {
    "date": "2026-11-20",
    "commit": "92e7d98"
+  },
+  "https://outcomeschool.com/blog/model-collapse": {
+   "date": "2026-12-12",
+   "commit": "f8f0648"
   },
   "https://outcomeschool.com/blog/how-does-fine-tuning-work": {
    "date": "2026-09-20",
@@ -547,6 +575,10 @@
    "date": "2026-11-12",
    "commit": "a21d12a"
   },
+  "https://outcomeschool.com/blog/ai-alignment": {
+   "date": "2026-12-10",
+   "commit": "6bfaffc"
+  },
   "https://outcomeschool.com/blog/prompt-engineering": {
    "date": "2026-11-12",
    "commit": "4029019"
@@ -591,6 +623,10 @@
    "date": "2026-11-19",
    "commit": "3930d4c"
   },
+  "https://outcomeschool.com/blog/matryoshka-representation-learning": {
+   "date": "2026-12-11",
+   "commit": "dffd9c9"
+  },
   "https://outcomeschool.com/blog/cosine-similarity": {
    "date": "2026-10-31",
    "commit": "87142ee"
@@ -606,6 +642,10 @@
   "https://outcomeschool.com/blog/hierarchical-navigable-small-world-hnsw": {
    "date": "2026-12-01",
    "commit": "c46dacb"
+  },
+  "https://outcomeschool.com/blog/product-quantization": {
+   "date": "2026-12-08",
+   "commit": "dadbfa4"
   },
   "https://outcomeschool.com/blog/how-does-semantic-search-work": {
    "date": "2026-09-20",
@@ -731,6 +771,10 @@
    "date": "2026-09-20",
    "commit": "a4a7456"
   },
+  "https://outcomeschool.com/blog/agent-to-agent-protocol-a2a": {
+   "date": "2026-12-07",
+   "commit": "50cb8ff"
+  },
   "https://outcomeschool.com/blog/ai-orchestration": {
    "date": "2026-09-20",
    "commit": "a4a7456"
@@ -835,9 +879,17 @@
    "date": "2026-09-20",
    "commit": "a4a7456"
   },
+  "https://outcomeschool.com/blog/multi-token-prediction-mtp": {
+   "date": "2026-12-09",
+   "commit": "d64735f"
+  },
   "https://outcomeschool.com/blog/how-does-model-quantization-work": {
    "date": "2026-09-20",
    "commit": "a4a7456"
+  },
+  "https://outcomeschool.com/blog/model-pruning": {
+   "date": "2026-12-08",
+   "commit": "541e7a6"
   },
   "https://outcomeschool.com/blog/how-does-gguf-work": {
    "date": "2026-09-20",
@@ -947,6 +999,14 @@
    "date": "2026-11-29",
    "commit": "69b1df2"
   },
+  "https://outcomeschool.com/blog/neural-radiance-fields-nerf": {
+   "date": "2026-12-09",
+   "commit": "cb10531"
+  },
+  "https://outcomeschool.com/blog/deepfake-detection": {
+   "date": "2026-12-12",
+   "commit": "45f14b0"
+  },
   "https://outcomeschool.com/blog/how-does-a-gpu-work-for-deep-learning": {
    "date": "2026-09-20",
    "commit": "a4a7456"
@@ -975,6 +1035,10 @@
    "date": "2026-11-28",
    "commit": "0c80f32"
   },
+  "https://outcomeschool.com/blog/gradient-checkpointing": {
+   "date": "2026-12-12",
+   "commit": "572fc60"
+  },
   "https://outcomeschool.com/blog/cloud-vs-on-device-model-deployment": {
    "date": "2026-09-20",
    "commit": "a4a7456"
@@ -998,6 +1062,14 @@
   "https://outcomeschool.com/blog/data-drift-vs-concept-drift": {
    "date": "2026-12-01",
    "commit": "5cf6a1b"
+  },
+  "https://outcomeschool.com/blog/shadow-deployment": {
+   "date": "2026-12-08",
+   "commit": "e16be5a"
+  },
+  "https://outcomeschool.com/blog/llmops-vs-mlops": {
+   "date": "2026-12-11",
+   "commit": "4442904"
   },
   "https://outcomeschool.com/blog/android-tensorflow-lite-machine-learning-example": {
    "date": "2026-09-20",
@@ -1026,6 +1098,14 @@
   "https://outcomeschool.com/blog/silence-vs-model-based-turn-detection": {
    "date": "2026-10-26",
    "commit": "27aaba8"
+  },
+  "https://outcomeschool.com/blog/voice-activity-projection-vap": {
+   "date": "2026-12-07",
+   "commit": "8ba9615"
+  },
+  "https://outcomeschool.com/blog/turn-detection-model-training": {
+   "date": "2026-12-08",
+   "commit": "ac500c8"
   },
   "https://outcomeschool.com/blog/dynamic-endpointing": {
    "date": "2026-10-28",
@@ -1086,6 +1166,18 @@
   "https://outcomeschool.com/blog/agent-side-backchannels": {
    "date": "2026-11-11",
    "commit": "0a8450f"
+  },
+  "https://outcomeschool.com/blog/silence-in-full-duplex-models": {
+   "date": "2026-12-08",
+   "commit": "6094944"
+  },
+  "https://outcomeschool.com/blog/backchannel-prediction": {
+   "date": "2026-12-09",
+   "commit": "b0dc0d5"
+  },
+  "https://outcomeschool.com/blog/grpo-for-full-duplex-speech-models": {
+   "date": "2026-12-11",
+   "commit": "18de4ba"
   },
   "https://outcomeschool.com/blog/voice-agent-latency-budget": {
    "date": "2026-10-21",
@@ -1211,6 +1303,14 @@
    "date": "2026-12-05",
    "commit": "bbd9ac3"
   },
+  "https://outcomeschool.com/blog/tts-voice-fine-tuning": {
+   "date": "2026-12-10",
+   "commit": "9df6c8b"
+  },
+  "https://outcomeschool.com/blog/dpo-for-tts": {
+   "date": "2026-12-11",
+   "commit": "4c5ba73"
+  },
   "https://outcomeschool.com/blog/partial-and-final-transcripts": {
    "date": "2026-12-03",
    "commit": "99d7aef"
@@ -1222,6 +1322,10 @@
   "https://outcomeschool.com/blog/contextual-biasing-in-asr": {
    "date": "2026-12-05",
    "commit": "7c8e591"
+  },
+  "https://outcomeschool.com/blog/asr-fine-tuning": {
+   "date": "2026-12-10",
+   "commit": "34281ab"
   },
   "https://outcomeschool.com/blog/chunked-attention-in-speech-encoders": {
    "date": "2026-12-04",
@@ -1250,6 +1354,14 @@
   "https://outcomeschool.com/blog/finite-scalar-quantization-fsq": {
    "date": "2026-12-06",
    "commit": "e608aaf"
+  },
+  "https://outcomeschool.com/blog/streaming-audio-codecs": {
+   "date": "2026-12-07",
+   "commit": "38c78f8"
+  },
+  "https://outcomeschool.com/blog/speech-to-speech-training-data": {
+   "date": "2026-12-09",
+   "commit": "5545c78"
   },
   "https://outcomeschool.com/blog/accents-and-noise-in-voice-agents": {
    "date": "2026-11-26",
@@ -1286,6 +1398,14 @@
   "https://outcomeschool.com/blog/scaling-voice-agents": {
    "date": "2026-12-01",
    "commit": "77cbcee"
+  },
+  "https://outcomeschool.com/blog/speech-llm-serving": {
+   "date": "2026-12-12",
+   "commit": "6c0abcc"
+  },
+  "https://outcomeschool.com/blog/speculative-decoding-for-speech-tokens": {
+   "date": "2026-12-12",
+   "commit": "ee550ef"
   },
   "https://outcomeschool.com/blog/voice-agent-cost-per-minute": {
    "date": "2026-12-01",
