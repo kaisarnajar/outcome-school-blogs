@@ -113,6 +113,7 @@ In this step, we will learn what Machine Learning is, the different ways a machi
 - [How does a Hidden Markov Model work?](https://outcomeschool.com/blog/hidden-markov-model-hmm)
 - [How does the ARIMA model forecast a time series?](https://outcomeschool.com/blog/arima-time-series-forecasting)
 - [What is a p-value and how is it interpreted?](https://outcomeschool.com/blog/p-value)
+- [How does Causal Inference work?](https://outcomeschool.com/blog/causal-inference)
 - [What are L1 and L2 Loss Functions?](https://outcomeschool.com/blog/l1-and-l2-loss-functions)
 - [What is Regularization in Machine Learning? L1 vs L2 Explained](https://outcomeschool.com/blog/regularization-in-machine-learning)
 - [Why do we split data into train, validation, and test sets?](https://outcomeschool.com/blog/train-validation-test-split)
@@ -141,6 +142,7 @@ In this step, we will learn what Machine Learning is, the different ways a machi
 - [How does learning to rank work?](https://outcomeschool.com/blog/learning-to-rank)
 - [What is Explainable AI?](https://outcomeschool.com/blog/explainable-ai-xai)
 - [How does Mechanistic Interpretability work?](https://outcomeschool.com/blog/mechanistic-interpretability)
+- [What are Sparse Autoencoders (SAEs)? How They Find Features Inside LLMs](https://outcomeschool.com/blog/sparse-autoencoder-sae)
 
 ### Step 2: Deep Learning and Neural Networks
 
@@ -237,6 +239,7 @@ In this step, we will learn the improvements that modern LLMs add on top of the 
 - [How do Attention Sinks work?](https://outcomeschool.com/blog/how-do-attention-sinks-work)
 - [How does Linear Attention work?](https://outcomeschool.com/blog/linear-attention)
 - [How does Mamba work?](https://outcomeschool.com/blog/mamba)
+- [What is a Looped Transformer and How Does It Work?](https://outcomeschool.com/blog/looped-transformer)
 - [What is Flash Attention and Why Is It So Fast?](https://outcomeschool.com/blog/decoding-flash-attention)
 - [What is DeepSeek-V4 and How Does It Work? Architecture Explained](https://outcomeschool.com/blog/decoding-deepseek-v4)
 
@@ -246,6 +249,7 @@ In this step, we will learn that not every language model is a large, text-gener
 
 - [What are Small Language Models (SLMs)?](https://outcomeschool.com/blog/small-language-models-slms)
 - [What are Large Reasoning Models (LRMs)?](https://outcomeschool.com/blog/large-reasoning-models)
+- [What is Test-Time Compute? How LLMs Think Longer to Get Better Answers](https://outcomeschool.com/blog/test-time-compute)
 - [What are Recursive Language Models (RLMs)?](https://outcomeschool.com/blog/recursive-language-models)
 - [How do Diffusion Language Models (DLMs) work?](https://outcomeschool.com/blog/how-do-diffusion-language-models-dlms-work)
 - [Jev and System One Models Explained](https://outcomeschool.com/blog/jev-and-system-one-models-explained)
@@ -257,6 +261,7 @@ In this step, we will learn how a pre-trained model is adapted to our own task, 
 - [How does Pretraining work?](https://outcomeschool.com/blog/llm-pretraining)
 - [What are the Chinchilla scaling laws?](https://outcomeschool.com/blog/chinchilla-scaling-laws)
 - [How does Model Collapse work?](https://outcomeschool.com/blog/model-collapse)
+- [How does Synthetic Data train LLMs?](https://outcomeschool.com/blog/synthetic-data-for-llms)
 - [How does Fine-Tuning work?](https://outcomeschool.com/blog/how-does-fine-tuning-work)
 - [How does Instruction Tuning work?](https://outcomeschool.com/blog/instruction-tuning)
 - [What is LoRA (Low-Rank Adaptation)?](https://outcomeschool.com/blog/lora-low-rank-adaptation-of-llms)
@@ -275,6 +280,7 @@ In this step, we will learn how a pre-trained model is adapted to our own task, 
 - [What is Direct Preference Optimization (DPO)?](https://outcomeschool.com/blog/direct-preference-optimization-dpo)
 - [What is Group Relative Policy Optimization (GRPO)?](https://outcomeschool.com/blog/group-relative-policy-optimization-grpo)
 - [What is Reinforcement Learning with Verifiable Rewards (RLVR)?](https://outcomeschool.com/blog/reinforcement-learning-with-verifiable-rewards-rlvr)
+- [How do Process Reward Models (PRMs) work?](https://outcomeschool.com/blog/process-reward-model-prm)
 - [What is AI alignment?](https://outcomeschool.com/blog/ai-alignment)
 
 ### Step 8: Prompt Engineering and Context Engineering
@@ -475,6 +481,7 @@ In this step, we will learn the hardware that runs AI models, where to deploy a 
 - [How does a full-duplex model learn to stay silent?](https://outcomeschool.com/blog/silence-in-full-duplex-models)
 - [How do speech models predict backchannels like "mm-hmm"?](https://outcomeschool.com/blog/backchannel-prediction)
 - [How does GRPO reinforcement learning improve a full-duplex speech model?](https://outcomeschool.com/blog/grpo-for-full-duplex-speech-models)
+- [How do you benchmark a full-duplex speech model?](https://outcomeschool.com/blog/full-duplex-model-benchmarks)
 - [How do you build a latency budget for a voice AI agent?](https://outcomeschool.com/blog/voice-agent-latency-budget)
 - [How does the voice-to-voice latency of a voice agent get measured?](https://outcomeschool.com/blog/voice-to-voice-latency)
 - [Why does the time-to-first-audio matter more than total response time?](https://outcomeschool.com/blog/time-to-first-audio)

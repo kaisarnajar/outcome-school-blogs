@@ -1,6 +1,6 @@
 # Outcome School AI Engineering Roadmap — Blog Length & Structural Analysis
 
-> Modern React.js web application and quantitative analysis of word counts, reading commitment, and architectural depth for all **358 blog articles** across the [AI Engineer Roadmap](https://github.com/amitshekhariitbhu/ai-engineer-roadmap) by [Amit Shekhar](https://github.com/amitshekhariitbhu) ([Outcome School](https://outcomeschool.com)).
+> Modern React.js web application and quantitative analysis of word counts, reading commitment, and architectural depth for all **365 blog articles** across the [AI Engineer Roadmap](https://github.com/amitshekhariitbhu/ai-engineer-roadmap) by [Amit Shekhar](https://github.com/amitshekhariitbhu) ([Outcome School](https://outcomeschool.com)).
 
 🌐 **Live Application:**  
 **[https://kaisarnajar.github.io/outcome-school-blogs/](https://kaisarnajar.github.io/outcome-school-blogs/)**
@@ -17,10 +17,10 @@
 
 | Metric | Value | Details |
 | :--- | :--- | :--- |
-| **Total Blog Articles** | **358** | Synced with latest upstream roadmap commits |
-| **Total Word Count** | **1,192,102 words** | Extracted and normalized article prose body |
-| **Total Reading Time** | **~99.4 hours (5,962 mins)** | Calculated at standard reading pace of 200 WPM |
-| **Average Words / Blog** | **3,330 words** | In-depth technical articles (~17 min average read) |
+| **Total Blog Articles** | **365** | Synced with latest upstream roadmap commits |
+| **Total Word Count** | **1,212,642 words** | Extracted and normalized article prose body |
+| **Total Reading Time** | **~101.0 hours (6,063 mins)** | Calculated at standard reading pace of 200 WPM |
+| **Average Words / Blog** | **3,322 words** | In-depth technical articles (~17 min average read) |
 | **Longest Article** | **13,588 words (~68 mins)** | *Design a Real-Time Voice AI Agent* |
 | **Shortest Article** | **205 words (~1 min)** | *Positional Embeddings in LLMs* |
 
@@ -41,13 +41,13 @@
 
 | Step | Topic | Articles | Total Words | Est. Time (200 WPM) |
 | :---: | :--- | :---: | :---: | :---: |
-| **Step 1** | Machine Learning Foundations | 42 | 114,736 | ~574 mins (9.6 hrs) |
+| **Step 1** | Machine Learning Foundations | 44 | 119,304 | ~597 mins (9.9 hrs) |
 | **Step 2** | Deep Learning and Neural Networks | 35 | 101,120 | ~506 mins (8.4 hrs) |
 | **Step 3** | Generative AI and the Transformer Architecture | 21 | 60,520 | ~303 mins (5.0 hrs) |
 | **Step 4** | How LLMs Generate Text | 10 | 36,793 | ~184 mins (3.1 hrs) |
-| **Step 5** | Modern LLM Architecture | 9 | 32,901 | ~165 mins (2.8 hrs) |
-| **Step 6** | Types of Language Models | 5 | 18,566 | ~93 mins (1.6 hrs) |
-| **Step 7** | Training, Fine-Tuning, and Alignment | 22 | 73,126 | ~366 mins (6.1 hrs) |
+| **Step 5** | Modern LLM Architecture | 10 | 36,567 | ~183 mins (3.0 hrs) |
+| **Step 6** | Types of Language Models | 6 | 21,548 | ~108 mins (1.8 hrs) |
+| **Step 7** | Training, Fine-Tuning, and Alignment | 24 | 79,228 | ~396 mins (6.6 hrs) |
 | **Step 8** | Prompt Engineering and Context Engineering | 10 | 31,362 | ~157 mins (2.6 hrs) |
 | **Step 9** | Vector Search and Retrieval-Augmented Generation (RAG) | 24 | 89,363 | ~447 mins (7.5 hrs) |
 | **Step 10** | AI Agents and Agentic Systems | 21 | 74,728 | ~374 mins (6.2 hrs) |
@@ -56,10 +56,10 @@
 | **Step 13** | Evaluation and Observability | 6 | 21,599 | ~108 mins (1.8 hrs) |
 | **Step 14** | AI Safety and Security | 5 | 21,404 | ~107 mins (1.8 hrs) |
 | **Step 15** | Multimodal AI and Generative Models | 12 | 39,222 | ~196 mins (3.3 hrs) |
-| **Step 16** | AI Infrastructure, Deployment, and System Design | 101 | 345,704 | ~1729 mins (28.8 hrs) |
+| **Step 16** | AI Infrastructure, Deployment, and System Design | 102 | 348,926 | ~1745 mins (29.1 hrs) |
 | **Step 16+**| Supporting reads for AI System Design | 3 | 4,097 | ~20 mins (0.3 hrs) |
 | **Step 17** | Frontier Ideas in AI | 3 | 14,625 | ~73 mins (1.2 hrs) |
-| **Total** | **All Analyzed Roadmap Blogs** | **358** | **1,192,102** | **~99.4 Hours** |
+| **Total** | **All Analyzed Roadmap Blogs** | **365** | **1,212,642** | **~101.0 Hours** |
 
 ---
 
