@@ -208,7 +208,9 @@ In this step, we will learn what Generative AI is and how the Transformer, the a
 - [What is Multi-Head Attention in Transformers?](https://outcomeschool.com/blog/multi-head-attention-in-transformers)
 - [What is Cross Attention in Transformers?](https://outcomeschool.com/blog/cross-attention-in-transformers)
 - [Positional Embeddings in LLMs](https://outcomeschool.substack.com/p/positional-embeddings-in-llms)
+- [What is Positional Encoding in Transformers? Sinusoidal, Learned, RoPE, and ALiBi Explained](https://outcomeschool.com/blog/positional-encoding-in-transformers)
 - [What is RoPE (Rotary Position Embedding)? The Math Behind It](https://outcomeschool.com/blog/math-behind-rope-rotary-position-embedding)
+- [How do LLMs extend their Context Window? Position Interpolation and YaRN Explained](https://outcomeschool.com/blog/context-window-extension)
 - [What is the Feed-Forward Network in LLMs?](https://outcomeschool.com/blog/feed-forward-networks-in-llms)
 - [How does SwiGLU work?](https://outcomeschool.com/blog/swiglu)
 
@@ -263,6 +265,7 @@ In this step, we will learn how a pre-trained model is adapted to our own task, 
 - [How does Model Collapse work?](https://outcomeschool.com/blog/model-collapse)
 - [How does Synthetic Data train LLMs?](https://outcomeschool.com/blog/synthetic-data-for-llms)
 - [How does Fine-Tuning work?](https://outcomeschool.com/blog/how-does-fine-tuning-work)
+- [RAG vs Fine-Tuning](https://outcomeschool.com/blog/rag-vs-fine-tuning)
 - [How does Instruction Tuning work?](https://outcomeschool.com/blog/instruction-tuning)
 - [What is LoRA (Low-Rank Adaptation)?](https://outcomeschool.com/blog/lora-low-rank-adaptation-of-llms)
 - [How does QLoRA fine-tune on one GPU?](https://outcomeschool.com/blog/quantized-low-rank-adaptation-qlora)
@@ -328,12 +331,15 @@ If you want a quick introduction to RAG before starting, watch: [AI Engineering 
 - [What is Agentic RAG?](https://outcomeschool.com/blog/agentic-rag)
 - [What is GraphRAG? How Knowledge Graphs Improve RAG](https://outcomeschool.com/blog/graphrag)
 - [What is Vectorless RAG? RAG Without Embeddings or a Vector Database](https://outcomeschool.com/blog/vectorless-rag)
+- [How does Text-to-SQL work with LLMs?](https://outcomeschool.com/blog/text-to-sql)
 
 ### Step 10: AI Agents and Agentic Systems
 
 In this step, we will learn how an LLM goes from answering questions to actually doing work. We will start with a single agent, see how it uses tools and memory, and then move to systems where many agents work together.
 
 - [What is an AI Agent? How It Works](https://outcomeschool.com/blog/ai-agent)
+- [What is Agentic AI? Agentic AI vs Generative AI Explained](https://outcomeschool.com/blog/agentic-ai-vs-generative-ai)
+- [LLM vs AI Agent](https://outcomeschool.com/blog/llm-vs-ai-agent)
 - [How does Function Calling work in LLMs?](https://outcomeschool.com/blog/how-does-function-calling-work-in-llms)
 - [What is an AI Agent Loop?](https://outcomeschool.com/blog/ai-agent-loop)
 - [What is a ReAct Agent?](https://outcomeschool.com/blog/react-agent)
@@ -342,6 +348,7 @@ In this step, we will learn how an LLM goes from answering questions to actually
 - [How does AI Agent Memory work?](https://outcomeschool.com/blog/ai-agent-memory)
 - [How does ChatGPT remember you?](https://outcomeschool.com/blog/how-does-chatgpt-remember-you)
 - [What is MCP (Model Context Protocol)?](https://outcomeschool.com/blog/what-is-mcp-model-context-protocol)
+- [MCP vs API](https://outcomeschool.com/blog/mcp-vs-api)
 - [What are Agent Skills?](https://outcomeschool.com/blog/what-are-agent-skills)
 - [What is OKF (Open Knowledge Format)?](https://outcomeschool.com/blog/what-is-okf-open-knowledge-format)
 - [What are Multi-Agent Systems?](https://outcomeschool.com/blog/multi-agent-systems)
@@ -414,6 +421,7 @@ In this step, we will learn how to keep an LLM application safe, how attackers t
 - [How do LLM Guardrails work?](https://outcomeschool.com/blog/how-do-llm-guardrails-work)
 - [What is Prompt Injection in LLMs and How Do We Defend Against It?](https://outcomeschool.com/blog/prompt-injection-in-llms)
 - [What is jailbreaking in LLMs?](https://outcomeschool.com/blog/jailbreaking-in-llms)
+- [How do we secure AI Agents? Tool Poisoning, Sandboxing, and Least Privilege Explained](https://outcomeschool.com/blog/ai-agent-security)
 - [What is data poisoning in AI?](https://outcomeschool.com/blog/data-poisoning)
 - [How does LLM Watermarking work?](https://outcomeschool.com/blog/how-does-llm-watermarking-work)
 
@@ -424,7 +432,9 @@ In this step, we will learn how AI works with images and other types of data, an
 - [What is Multimodal AI?](https://outcomeschool.com/blog/multimodal-ai)
 - [What is a Vision Transformer (ViT)?](https://outcomeschool.com/blog/decoding-vision-transformer-vit)
 - [How do Image Embeddings work?](https://outcomeschool.com/blog/how-do-image-embeddings-work)
+- [How does CLIP work? Connecting Images and Text](https://outcomeschool.com/blog/contrastive-language-image-pretraining-clip)
 - [How does a Vision-Language Model (VLM) work?](https://outcomeschool.com/blog/vision-language-model-vlm)
+- [What are Vision-Language-Action (VLA) Models and How Do They Work?](https://outcomeschool.com/blog/vision-language-action-model-vla)
 - [What are Diffusion Models and How Do They Generate Images?](https://outcomeschool.com/blog/diffusion-models)
 - [How does flow matching train a generative model?](https://outcomeschool.com/blog/flow-matching)
 - [How does text-to-video generation work?](https://outcomeschool.com/blog/text-to-video-generation)

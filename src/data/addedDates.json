@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-16",
  "source": "https://github.com/amitshekhariitbhu/ai-engineer-roadmap",
  "launch": "2026-09-20",
  "entries": {
@@ -391,9 +391,17 @@
    "date": "2026-09-20",
    "commit": "a4a7456"
   },
+  "https://outcomeschool.com/blog/positional-encoding-in-transformers": {
+   "date": "2026-12-15",
+   "commit": "36527b6"
+  },
   "https://outcomeschool.com/blog/math-behind-rope-rotary-position-embedding": {
    "date": "2026-09-20",
    "commit": "a4a7456"
+  },
+  "https://outcomeschool.com/blog/context-window-extension": {
+   "date": "2026-12-15",
+   "commit": "9fd8385"
   },
   "https://outcomeschool.com/blog/feed-forward-networks-in-llms": {
    "date": "2026-09-20",
@@ -526,6 +534,10 @@
   "https://outcomeschool.com/blog/how-does-fine-tuning-work": {
    "date": "2026-09-20",
    "commit": "a4a7456"
+  },
+  "https://outcomeschool.com/blog/rag-vs-fine-tuning": {
+   "date": "2026-12-16",
+   "commit": "d85d4b5"
   },
   "https://outcomeschool.com/blog/instruction-tuning": {
    "date": "2026-11-16",
@@ -739,9 +751,21 @@
    "date": "2026-09-20",
    "commit": "a4a7456"
   },
+  "https://outcomeschool.com/blog/text-to-sql": {
+   "date": "2026-12-15",
+   "commit": "50db9a1"
+  },
   "https://outcomeschool.com/blog/ai-agent": {
    "date": "2026-09-20",
    "commit": "a4a7456"
+  },
+  "https://outcomeschool.com/blog/agentic-ai-vs-generative-ai": {
+   "date": "2026-12-15",
+   "commit": "8567171"
+  },
+  "https://outcomeschool.com/blog/llm-vs-ai-agent": {
+   "date": "2026-12-16",
+   "commit": "b6e5acd"
   },
   "https://outcomeschool.com/blog/how-does-function-calling-work-in-llms": {
    "date": "2026-09-20",
@@ -774,6 +798,10 @@
   "https://outcomeschool.com/blog/what-is-mcp-model-context-protocol": {
    "date": "2026-09-20",
    "commit": "a4a7456"
+  },
+  "https://outcomeschool.com/blog/mcp-vs-api": {
+   "date": "2026-12-16",
+   "commit": "a18b7ad"
   },
   "https://outcomeschool.com/blog/what-are-agent-skills": {
    "date": "2026-09-20",
@@ -975,6 +1003,10 @@
    "date": "2026-11-05",
    "commit": "4d4b138"
   },
+  "https://outcomeschool.com/blog/ai-agent-security": {
+   "date": "2026-12-15",
+   "commit": "5ac35c8"
+  },
   "https://outcomeschool.com/blog/data-poisoning": {
    "date": "2026-11-26",
    "commit": "c21fad4"
@@ -995,9 +1027,17 @@
    "date": "2026-09-20",
    "commit": "a4a7456"
   },
+  "https://outcomeschool.com/blog/contrastive-language-image-pretraining-clip": {
+   "date": "2026-12-15",
+   "commit": "955143e"
+  },
   "https://outcomeschool.com/blog/vision-language-model-vlm": {
    "date": "2026-10-30",
    "commit": "5a9a6f3"
+  },
+  "https://outcomeschool.com/blog/vision-language-action-model-vla": {
+   "date": "2026-12-15",
+   "commit": "87b2d8c"
   },
   "https://outcomeschool.com/blog/diffusion-models": {
    "date": "2026-09-20",
