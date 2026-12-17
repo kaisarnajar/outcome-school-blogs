@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "source": "https://github.com/amitshekhariitbhu/ai-engineer-roadmap",
  "launch": "2026-09-20",
  "entries": {
@@ -651,6 +651,10 @@
    "date": "2026-09-20",
    "commit": "a4a7456"
   },
+  "https://outcomeschool.com/blog/prompt-engineering-vs-context-engineering": {
+   "date": "2026-12-17",
+   "commit": "37ffe2d"
+  },
   "https://outcomeschool.com/blog/how-does-context-compaction-work": {
    "date": "2026-09-20",
    "commit": "a4a7456"
@@ -767,6 +771,14 @@
    "date": "2026-12-16",
    "commit": "b6e5acd"
   },
+  "https://outcomeschool.com/blog/ai-agent-vs-chatbot": {
+   "date": "2026-12-16",
+   "commit": "811a6d7"
+  },
+  "https://outcomeschool.com/blog/ai-agent-vs-agentic-ai": {
+   "date": "2026-12-17",
+   "commit": "37a9700"
+  },
   "https://outcomeschool.com/blog/how-does-function-calling-work-in-llms": {
    "date": "2026-09-20",
    "commit": "a4a7456"
@@ -874,6 +886,10 @@
   "https://outcomeschool.com/blog/how-does-langgraph-work": {
    "date": "2026-09-20",
    "commit": "a4a7456"
+  },
+  "https://outcomeschool.com/blog/langchain-vs-langgraph-vs-langsmith": {
+   "date": "2026-12-17",
+   "commit": "9a932c4"
   },
   "https://outcomeschool.com/blog/how-does-claude-code-work": {
    "date": "2026-09-20",

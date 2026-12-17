@@ -299,6 +299,7 @@ In this step, we will learn how to talk to an LLM so that it gives better answer
 - [How does Prompt Chaining work?](https://outcomeschool.com/blog/how-does-prompt-chaining-work)
 - [How does Prompt Caching work?](https://outcomeschool.com/blog/how-does-prompt-caching-work)
 - [What is Context Engineering?](https://outcomeschool.com/blog/context-engineering)
+- [Prompt Engineering vs Context Engineering](https://outcomeschool.com/blog/prompt-engineering-vs-context-engineering)
 - [How does Context Compaction work?](https://outcomeschool.com/blog/how-does-context-compaction-work)
 
 ### Step 9: Vector Search and Retrieval-Augmented Generation (RAG)
@@ -340,6 +341,8 @@ In this step, we will learn how an LLM goes from answering questions to actually
 - [What is an AI Agent? How It Works](https://outcomeschool.com/blog/ai-agent)
 - [What is Agentic AI? Agentic AI vs Generative AI Explained](https://outcomeschool.com/blog/agentic-ai-vs-generative-ai)
 - [LLM vs AI Agent](https://outcomeschool.com/blog/llm-vs-ai-agent)
+- [AI Agent vs Chatbot](https://outcomeschool.com/blog/ai-agent-vs-chatbot)
+- [AI Agent vs Agentic AI](https://outcomeschool.com/blog/ai-agent-vs-agentic-ai)
 - [How does Function Calling work in LLMs?](https://outcomeschool.com/blog/how-does-function-calling-work-in-llms)
 - [What is an AI Agent Loop?](https://outcomeschool.com/blog/ai-agent-loop)
 - [What is a ReAct Agent?](https://outcomeschool.com/blog/react-agent)
@@ -372,6 +375,7 @@ In this step, we will learn the engineering practices for building reliable agen
 - [AI Is Only as Good as Our Definition of Done](https://outcomeschool.com/blog/ai-is-only-as-good-as-our-definition-of-done)
 - [How does LangChain work?](https://outcomeschool.com/blog/how-does-langchain-work)
 - [How does LangGraph work?](https://outcomeschool.com/blog/how-does-langgraph-work)
+- [LangChain vs LangGraph vs LangSmith](https://outcomeschool.com/blog/langchain-vs-langgraph-vs-langsmith)
 - [How does Claude Code work?](https://outcomeschool.com/blog/how-does-claude-code-work)
 - [How does Cursor work?](https://outcomeschool.com/blog/how-does-cursor-work)
 

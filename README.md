@@ -1,6 +1,6 @@
 # Outcome School AI Engineering Roadmap — Blog Length & Structural Analysis
 
-> Modern React.js web application and quantitative analysis of word counts, reading commitment, and architectural depth for all **375 blog articles** across the [AI Engineer Roadmap](https://github.com/amitshekhariitbhu/ai-engineer-roadmap) by [Amit Shekhar](https://github.com/amitshekhariitbhu) ([Outcome School](https://outcomeschool.com)).
+> Modern React.js web application and quantitative analysis of word counts, reading commitment, and architectural depth for all **379 blog articles** across the [AI Engineer Roadmap](https://github.com/amitshekhariitbhu/ai-engineer-roadmap) by [Amit Shekhar](https://github.com/amitshekhariitbhu) ([Outcome School](https://outcomeschool.com)).
 
 🌐 **Live Application:**  
 **[https://kaisarnajar.github.io/outcome-school-blogs/](https://kaisarnajar.github.io/outcome-school-blogs/)**
@@ -17,10 +17,10 @@
 
 | Metric | Value | Details |
 | :--- | :--- | :--- |
-| **Total Blog Articles** | **375** | Synced with latest upstream roadmap commits |
-| **Total Word Count** | **1,241,810 words** | Extracted and normalized article prose body |
-| **Total Reading Time** | **~103.5 hours (6,209 mins)** | Calculated at standard reading pace of 200 WPM |
-| **Average Words / Blog** | **3,311 words** | In-depth technical articles (~17 min average read) |
+| **Total Blog Articles** | **379** | Synced with latest upstream roadmap commits |
+| **Total Word Count** | **1,252,051 words** | Extracted and normalized article prose body |
+| **Total Reading Time** | **~104.3 hours (6,260 mins)** | Calculated at standard reading pace of 200 WPM |
+| **Average Words / Blog** | **3,304 words** | In-depth technical articles (~17 min average read) |
 | **Longest Article** | **13,588 words (~68 mins)** | *Design a Real-Time Voice AI Agent* |
 | **Shortest Article** | **205 words (~1 min)** | *Positional Embeddings in LLMs* |
 
@@ -48,10 +48,10 @@
 | **Step 5** | Modern LLM Architecture | 10 | 36,567 | ~183 mins (3.0 hrs) |
 | **Step 6** | Types of Language Models | 6 | 21,548 | ~108 mins (1.8 hrs) |
 | **Step 7** | Training, Fine-Tuning, and Alignment | 25 | 81,878 | ~409 mins (6.8 hrs) |
-| **Step 8** | Prompt Engineering and Context Engineering | 10 | 31,362 | ~157 mins (2.6 hrs) |
+| **Step 8** | Prompt Engineering and Context Engineering | 11 | 33,858 | ~169 mins (2.8 hrs) |
 | **Step 9** | Vector Search and Retrieval-Augmented Generation (RAG) | 25 | 92,354 | ~462 mins (7.7 hrs) |
-| **Step 10** | AI Agents and Agentic Systems | 24 | 83,131 | ~416 mins (6.9 hrs) |
-| **Step 11** | Agentic Engineering and Agent Frameworks | 8 | 30,212 | ~151 mins (2.5 hrs) |
+| **Step 10** | AI Agents and Agentic Systems | 26 | 88,066 | ~440 mins (7.3 hrs) |
+| **Step 11** | Agentic Engineering and Agent Frameworks | 9 | 33,022 | ~165 mins (2.8 hrs) |
 | **Step 12** | LLM Inference Engineering | 21 | 82,024 | ~410 mins (6.8 hrs) |
 | **Step 13** | Evaluation and Observability | 6 | 21,599 | ~108 mins (1.8 hrs) |
 | **Step 14** | AI Safety and Security | 6 | 24,899 | ~124 mins (2.1 hrs) |
@@ -59,7 +59,7 @@
 | **Step 16** | AI Infrastructure, Deployment, and System Design | 102 | 348,926 | ~1745 mins (29.1 hrs) |
 | **Step 16+**| Supporting reads for AI System Design | 3 | 4,097 | ~20 mins (0.3 hrs) |
 | **Step 17** | Frontier Ideas in AI | 3 | 14,625 | ~73 mins (1.2 hrs) |
-| **Total** | **All Analyzed Roadmap Blogs** | **375** | **1,241,810** | **~103.5 Hours** |
+| **Total** | **All Analyzed Roadmap Blogs** | **379** | **1,252,051** | **~104.3 Hours** |
 
 ---
 
