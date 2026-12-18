@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "source": "https://github.com/amitshekhariitbhu/ai-engineer-roadmap",
  "launch": "2026-09-20",
  "entries": {
@@ -347,6 +347,10 @@
    "date": "2026-09-20",
    "commit": "a4a7456"
   },
+  "https://outcomeschool.com/blog/embeddings-vs-vectors": {
+   "date": "2026-12-18",
+   "commit": "725515b"
+  },
   "https://outcomeschool.com/blog/word2vec": {
    "date": "2026-11-24",
    "commit": "06cb614"
@@ -674,6 +678,10 @@
   "https://outcomeschool.com/blog/how-does-a-vector-database-work": {
    "date": "2026-09-20",
    "commit": "a4a7456"
+  },
+  "https://outcomeschool.com/blog/vector-database-vs-relational-database": {
+   "date": "2026-12-18",
+   "commit": "86fc09e"
   },
   "https://outcomeschool.com/blog/how-does-approximate-nearest-neighbor-ann-search-work": {
    "date": "2026-09-20",
