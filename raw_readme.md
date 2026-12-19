@@ -256,6 +256,7 @@ In this step, we will learn that not every language model is a large, text-gener
 - [What are Recursive Language Models (RLMs)?](https://outcomeschool.com/blog/recursive-language-models)
 - [How do Diffusion Language Models (DLMs) work?](https://outcomeschool.com/blog/how-do-diffusion-language-models-dlms-work)
 - [Jev and System One Models Explained](https://outcomeschool.com/blog/jev-and-system-one-models-explained)
+- [Open-Source LLM vs Closed LLM](https://outcomeschool.com/blog/open-source-llm-vs-closed-llm)
 
 ### Step 7: Training, Fine-Tuning, and Alignment
 
@@ -354,6 +355,7 @@ In this step, we will learn how an LLM goes from answering questions to actually
 - [How does ChatGPT remember you?](https://outcomeschool.com/blog/how-does-chatgpt-remember-you)
 - [What is MCP (Model Context Protocol)?](https://outcomeschool.com/blog/what-is-mcp-model-context-protocol)
 - [MCP vs API](https://outcomeschool.com/blog/mcp-vs-api)
+- [What is an MCP Server and How Do You Build One?](https://outcomeschool.com/blog/mcp-server)
 - [What are Agent Skills?](https://outcomeschool.com/blog/what-are-agent-skills)
 - [What is OKF (Open Knowledge Format)?](https://outcomeschool.com/blog/what-is-okf-open-knowledge-format)
 - [What are Multi-Agent Systems?](https://outcomeschool.com/blog/multi-agent-systems)
@@ -473,6 +475,7 @@ In this step, we will learn the hardware that runs AI models, where to deploy a 
 - [Android TensorFlow Lite Machine Learning Example](https://outcomeschool.com/blog/android-tensorflow-lite-machine-learning-example)
 - [What is LLM Routing? How to Send Each Query to the Right LLM](https://outcomeschool.com/blog/llm-routing)
 - [How does an LLM Gateway work?](https://outcomeschool.com/blog/llm-gateway)
+- [How to Deploy an LLM in Production?](https://outcomeschool.com/blog/llm-deployment-in-production)
 - [Design a Real-Time Voice AI Agent](https://outcomeschool.com/blog/design-a-real-time-voice-ai-agent)
 - [What is turn-taking in a voice AI agent?](https://outcomeschool.com/blog/what-is-turn-taking-in-a-voice-ai-agent)
 - [How does endpointing decide when the user has finished speaking?](https://outcomeschool.com/blog/endpointing-in-voice-agents)

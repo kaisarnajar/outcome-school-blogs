@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "source": "https://github.com/amitshekhariitbhu/ai-engineer-roadmap",
  "launch": "2026-09-20",
  "entries": {
@@ -519,6 +519,10 @@
    "date": "2026-09-20",
    "commit": "a4a7456"
   },
+  "https://outcomeschool.com/blog/open-source-llm-vs-closed-llm": {
+   "date": "2026-12-19",
+   "commit": "82ddef8"
+  },
   "https://outcomeschool.com/blog/llm-pretraining": {
    "date": "2026-11-07",
    "commit": "fa6304f"
@@ -822,6 +826,10 @@
   "https://outcomeschool.com/blog/mcp-vs-api": {
    "date": "2026-12-16",
    "commit": "a18b7ad"
+  },
+  "https://outcomeschool.com/blog/mcp-server": {
+   "date": "2026-12-19",
+   "commit": "2516083"
   },
   "https://outcomeschool.com/blog/what-are-agent-skills": {
    "date": "2026-09-20",
@@ -1170,6 +1178,10 @@
   "https://outcomeschool.com/blog/llm-gateway": {
    "date": "2026-11-27",
    "commit": "86ac6d4"
+  },
+  "https://outcomeschool.com/blog/llm-deployment-in-production": {
+   "date": "2026-12-19",
+   "commit": "8a0fa18"
   },
   "https://outcomeschool.com/blog/design-a-real-time-voice-ai-agent": {
    "date": "2026-09-20",
