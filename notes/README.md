@@ -1,6 +1,6 @@
 # AI Engineer Roadmap — Study Notes
 
-Notes (with diagrams) for all **384** blogs in the [AI Engineer Roadmap](https://github.com/amitshekhariitbhu/ai-engineer-roadmap) by Amit Shekhar (Outcome School). Read them on the site: https://kaisarnajar.github.io/outcome-school-blogs/
+Notes (with diagrams) for all **386** blogs in the [AI Engineer Roadmap](https://github.com/amitshekhariitbhu/ai-engineer-roadmap) by Amit Shekhar (Outcome School). Read them on the site: https://kaisarnajar.github.io/outcome-school-blogs/
 
 ## Contents
 
@@ -118,381 +118,383 @@ Notes (with diagrams) for all **384** blogs in the [AI Engineer Roadmap](https:/
 |:-:|:--|:-:|:-:|
 | 80 | [What is Generative AI?](step-03-generative-ai-and-the-transformer-architecture/080-what-is-generative-ai.md) | 14 min | [link](https://outcomeschool.com/blog/what-is-generative-ai) |
 | 81 | [How does an LLM work?](step-03-generative-ai-and-the-transformer-architecture/081-large-language-model-llm.md) | 18 min | [link](https://outcomeschool.com/blog/large-language-model-llm) |
-| 82 | [Inside ChatGPT: What Happens After You Hit Enter](step-03-generative-ai-and-the-transformer-architecture/082-inside-chatgpt-what-happens-after.md) | 3 min | [link](https://outcomeschool.substack.com/p/inside-chatgpt-what-happens-after) |
-| 83 | [What are Autoregressive Models?](step-03-generative-ai-and-the-transformer-architecture/083-autoregressive-models.md) | 20 min | [link](https://outcomeschool.com/blog/autoregressive-models) |
-| 84 | [Tokenization in LLMs](step-03-generative-ai-and-the-transformer-architecture/084-tokenization-in-llms.md) | 18 min | [link](https://outcomeschool.com/blog/tokenization-in-llms) |
-| 85 | [What is Byte Pair Encoding (BPE) in LLMs?](step-03-generative-ai-and-the-transformer-architecture/085-bpe-in-llms.md) | 12 min | [link](https://outcomeschool.com/blog/bpe-in-llms) |
-| 86 | [What are Embeddings?](step-03-generative-ai-and-the-transformer-architecture/086-what-are-embeddings.md) | 19 min | [link](https://outcomeschool.com/blog/what-are-embeddings) |
-| 87 | [Embeddings vs Vectors](step-03-generative-ai-and-the-transformer-architecture/087-embeddings-vs-vectors.md) | 11 min | [link](https://outcomeschool.com/blog/embeddings-vs-vectors) |
-| 88 | [How does Word2Vec work?](step-03-generative-ai-and-the-transformer-architecture/088-word2vec.md) | 19 min | [link](https://outcomeschool.com/blog/word2vec) |
-| 89 | [How do RNNs and Transformers differ?](step-03-generative-ai-and-the-transformer-architecture/089-how-do-rnns-and-transformers-differ.md) | 8 min | [link](https://outcomeschool.com/blog/how-do-rnns-and-transformers-differ) |
-| 90 | [How Does the Transformer Architecture Work?](step-03-generative-ai-and-the-transformer-architecture/090-decoding-transformer-architecture.md) | 20 min | [link](https://outcomeschool.com/blog/decoding-transformer-architecture) |
-| 91 | [Encoder vs Decoder in Transformers](step-03-generative-ai-and-the-transformer-architecture/091-encoder-vs-decoder-in-transformers.md) | 11 min | [link](https://outcomeschool.com/blog/encoder-vs-decoder-in-transformers) |
-| 92 | [What is Self Attention in Transformers?](step-03-generative-ai-and-the-transformer-architecture/092-self-attention-in-transformers.md) | 14 min | [link](https://outcomeschool.com/blog/self-attention-in-transformers) |
-| 93 | [How Does Attention Work? The Math Behind Q, K, and V](step-03-generative-ai-and-the-transformer-architecture/093-math-behind-attention-qkv.md) | 14 min | [link](https://outcomeschool.com/blog/math-behind-attention-qkv) |
-| 94 | [Why Do We Scale Attention by √dₖ?](step-03-generative-ai-and-the-transformer-architecture/094-scaling-dot-product-attention.md) | 17 min | [link](https://outcomeschool.com/blog/scaling-dot-product-attention) |
-| 95 | [What is Causal Masking in Attention?](step-03-generative-ai-and-the-transformer-architecture/095-causal-masking-in-attention.md) | 10 min | [link](https://outcomeschool.com/blog/causal-masking-in-attention) |
-| 96 | [What is Multi-Head Attention in Transformers?](step-03-generative-ai-and-the-transformer-architecture/096-multi-head-attention-in-transformers.md) | 15 min | [link](https://outcomeschool.com/blog/multi-head-attention-in-transformers) |
-| 97 | [What is Cross Attention in Transformers?](step-03-generative-ai-and-the-transformer-architecture/097-cross-attention-in-transformers.md) | 16 min | [link](https://outcomeschool.com/blog/cross-attention-in-transformers) |
-| 98 | [Positional Embeddings in LLMs](step-03-generative-ai-and-the-transformer-architecture/098-positional-embeddings-in-llms.md) | 1 min | [link](https://outcomeschool.substack.com/p/positional-embeddings-in-llms) |
-| 99 | [What is Positional Encoding in Transformers? Sinusoidal, Learned, RoPE, and ALiBi Explained](step-03-generative-ai-and-the-transformer-architecture/099-positional-encoding-in-transformers.md) | 15 min | [link](https://outcomeschool.com/blog/positional-encoding-in-transformers) |
-| 100 | [What is RoPE (Rotary Position Embedding)? The Math Behind It](step-03-generative-ai-and-the-transformer-architecture/100-math-behind-rope-rotary-position-embedding.md) | 16 min | [link](https://outcomeschool.com/blog/math-behind-rope-rotary-position-embedding) |
-| 101 | [How do LLMs extend their Context Window? Position Interpolation and YaRN Explained](step-03-generative-ai-and-the-transformer-architecture/101-context-window-extension.md) | 15 min | [link](https://outcomeschool.com/blog/context-window-extension) |
-| 102 | [What is the Feed-Forward Network in LLMs?](step-03-generative-ai-and-the-transformer-architecture/102-feed-forward-networks-in-llms.md) | 21 min | [link](https://outcomeschool.com/blog/feed-forward-networks-in-llms) |
-| 103 | [How does SwiGLU work?](step-03-generative-ai-and-the-transformer-architecture/103-swiglu.md) | 16 min | [link](https://outcomeschool.com/blog/swiglu) |
+| 82 | [How does ChatGPT work in Simple Terms?](step-03-generative-ai-and-the-transformer-architecture/082-chatgpt.md) | 10 min | [link](https://outcomeschool.com/blog/chatgpt) |
+| 83 | [Inside ChatGPT: What Happens After You Hit Enter](step-03-generative-ai-and-the-transformer-architecture/083-inside-chatgpt-what-happens-after.md) | 3 min | [link](https://outcomeschool.substack.com/p/inside-chatgpt-what-happens-after) |
+| 84 | [What are Autoregressive Models?](step-03-generative-ai-and-the-transformer-architecture/084-autoregressive-models.md) | 20 min | [link](https://outcomeschool.com/blog/autoregressive-models) |
+| 85 | [Tokenization in LLMs](step-03-generative-ai-and-the-transformer-architecture/085-tokenization-in-llms.md) | 18 min | [link](https://outcomeschool.com/blog/tokenization-in-llms) |
+| 86 | [What is Byte Pair Encoding (BPE) in LLMs?](step-03-generative-ai-and-the-transformer-architecture/086-bpe-in-llms.md) | 12 min | [link](https://outcomeschool.com/blog/bpe-in-llms) |
+| 87 | [What are Embeddings?](step-03-generative-ai-and-the-transformer-architecture/087-what-are-embeddings.md) | 19 min | [link](https://outcomeschool.com/blog/what-are-embeddings) |
+| 88 | [Embeddings vs Vectors](step-03-generative-ai-and-the-transformer-architecture/088-embeddings-vs-vectors.md) | 11 min | [link](https://outcomeschool.com/blog/embeddings-vs-vectors) |
+| 89 | [How does Word2Vec work?](step-03-generative-ai-and-the-transformer-architecture/089-word2vec.md) | 19 min | [link](https://outcomeschool.com/blog/word2vec) |
+| 90 | [How do RNNs and Transformers differ?](step-03-generative-ai-and-the-transformer-architecture/090-how-do-rnns-and-transformers-differ.md) | 8 min | [link](https://outcomeschool.com/blog/how-do-rnns-and-transformers-differ) |
+| 91 | [How Does the Transformer Architecture Work?](step-03-generative-ai-and-the-transformer-architecture/091-decoding-transformer-architecture.md) | 20 min | [link](https://outcomeschool.com/blog/decoding-transformer-architecture) |
+| 92 | [Encoder vs Decoder in Transformers](step-03-generative-ai-and-the-transformer-architecture/092-encoder-vs-decoder-in-transformers.md) | 11 min | [link](https://outcomeschool.com/blog/encoder-vs-decoder-in-transformers) |
+| 93 | [What is Self Attention in Transformers?](step-03-generative-ai-and-the-transformer-architecture/093-self-attention-in-transformers.md) | 14 min | [link](https://outcomeschool.com/blog/self-attention-in-transformers) |
+| 94 | [How Does Attention Work? The Math Behind Q, K, and V](step-03-generative-ai-and-the-transformer-architecture/094-math-behind-attention-qkv.md) | 14 min | [link](https://outcomeschool.com/blog/math-behind-attention-qkv) |
+| 95 | [Why Do We Scale Attention by √dₖ?](step-03-generative-ai-and-the-transformer-architecture/095-scaling-dot-product-attention.md) | 17 min | [link](https://outcomeschool.com/blog/scaling-dot-product-attention) |
+| 96 | [What is Causal Masking in Attention?](step-03-generative-ai-and-the-transformer-architecture/096-causal-masking-in-attention.md) | 10 min | [link](https://outcomeschool.com/blog/causal-masking-in-attention) |
+| 97 | [What is Multi-Head Attention in Transformers?](step-03-generative-ai-and-the-transformer-architecture/097-multi-head-attention-in-transformers.md) | 15 min | [link](https://outcomeschool.com/blog/multi-head-attention-in-transformers) |
+| 98 | [What is Cross Attention in Transformers?](step-03-generative-ai-and-the-transformer-architecture/098-cross-attention-in-transformers.md) | 16 min | [link](https://outcomeschool.com/blog/cross-attention-in-transformers) |
+| 99 | [Positional Embeddings in LLMs](step-03-generative-ai-and-the-transformer-architecture/099-positional-embeddings-in-llms.md) | 1 min | [link](https://outcomeschool.substack.com/p/positional-embeddings-in-llms) |
+| 100 | [What is Positional Encoding in Transformers? Sinusoidal, Learned, RoPE, and ALiBi Explained](step-03-generative-ai-and-the-transformer-architecture/100-positional-encoding-in-transformers.md) | 15 min | [link](https://outcomeschool.com/blog/positional-encoding-in-transformers) |
+| 101 | [What is RoPE (Rotary Position Embedding)? The Math Behind It](step-03-generative-ai-and-the-transformer-architecture/101-math-behind-rope-rotary-position-embedding.md) | 16 min | [link](https://outcomeschool.com/blog/math-behind-rope-rotary-position-embedding) |
+| 102 | [How do LLMs extend their Context Window? Position Interpolation and YaRN Explained](step-03-generative-ai-and-the-transformer-architecture/102-context-window-extension.md) | 15 min | [link](https://outcomeschool.com/blog/context-window-extension) |
+| 103 | [What is the Feed-Forward Network in LLMs?](step-03-generative-ai-and-the-transformer-architecture/103-feed-forward-networks-in-llms.md) | 21 min | [link](https://outcomeschool.com/blog/feed-forward-networks-in-llms) |
+| 104 | [How does SwiGLU work?](step-03-generative-ai-and-the-transformer-architecture/104-swiglu.md) | 16 min | [link](https://outcomeschool.com/blog/swiglu) |
 
 ## Step 4: How LLMs Generate Text
 
 | # | Note | Read time | Original |
 |:-:|:--|:-:|:-:|
-| 104 | [How does Temperature control LLM output?](step-04-how-llms-generate-text/104-how-does-temperature-control-llm-output.md) | 17 min | [link](https://outcomeschool.com/blog/how-does-temperature-control-llm-output) |
-| 105 | [How do Top-k and Top-p Sampling work?](step-04-how-llms-generate-text/105-how-do-top-k-and-top-p-sampling-work.md) | 19 min | [link](https://outcomeschool.com/blog/how-do-top-k-and-top-p-sampling-work) |
-| 106 | [How do Greedy Decoding and Beam Search differ?](step-04-how-llms-generate-text/106-greedy-decoding-vs-beam-search.md) | 19 min | [link](https://outcomeschool.com/blog/greedy-decoding-vs-beam-search) |
-| 107 | [What are Log Probabilities (Logprobs) in LLMs?](step-04-how-llms-generate-text/107-logprobs-in-llms.md) | 15 min | [link](https://outcomeschool.com/blog/logprobs-in-llms) |
-| 108 | [Stop Tokens in LLMs](step-04-how-llms-generate-text/108-stop-tokens-in-llms.md) | 19 min | [link](https://outcomeschool.com/blog/stop-tokens-in-llms) |
-| 109 | [How does Constrained Decoding work?](step-04-how-llms-generate-text/109-constrained-decoding.md) | 19 min | [link](https://outcomeschool.com/blog/constrained-decoding) |
-| 110 | [How does Token Streaming work?](step-04-how-llms-generate-text/110-how-does-token-streaming-work.md) | 20 min | [link](https://outcomeschool.com/blog/how-does-token-streaming-work) |
-| 111 | [How does the Context Window work?](step-04-how-llms-generate-text/111-context-window.md) | 12 min | [link](https://outcomeschool.com/blog/context-window) |
-| 112 | [What is the Lost in the Middle Problem in LLMs?](step-04-how-llms-generate-text/112-lost-in-the-middle-problem-in-llms.md) | 23 min | [link](https://outcomeschool.com/blog/lost-in-the-middle-problem-in-llms) |
-| 113 | [Why Do LLMs Hallucinate? The Token-Level Explanation](step-04-how-llms-generate-text/113-why-do-llms-hallucinate-the-token-level-explanation.md) | 20 min | [link](https://outcomeschool.com/blog/why-do-llms-hallucinate-the-token-level-explanation) |
+| 105 | [How does Temperature control LLM output?](step-04-how-llms-generate-text/105-how-does-temperature-control-llm-output.md) | 17 min | [link](https://outcomeschool.com/blog/how-does-temperature-control-llm-output) |
+| 106 | [How do Top-k and Top-p Sampling work?](step-04-how-llms-generate-text/106-how-do-top-k-and-top-p-sampling-work.md) | 19 min | [link](https://outcomeschool.com/blog/how-do-top-k-and-top-p-sampling-work) |
+| 107 | [How do Greedy Decoding and Beam Search differ?](step-04-how-llms-generate-text/107-greedy-decoding-vs-beam-search.md) | 19 min | [link](https://outcomeschool.com/blog/greedy-decoding-vs-beam-search) |
+| 108 | [What are Log Probabilities (Logprobs) in LLMs?](step-04-how-llms-generate-text/108-logprobs-in-llms.md) | 15 min | [link](https://outcomeschool.com/blog/logprobs-in-llms) |
+| 109 | [Stop Tokens in LLMs](step-04-how-llms-generate-text/109-stop-tokens-in-llms.md) | 19 min | [link](https://outcomeschool.com/blog/stop-tokens-in-llms) |
+| 110 | [How does Constrained Decoding work?](step-04-how-llms-generate-text/110-constrained-decoding.md) | 19 min | [link](https://outcomeschool.com/blog/constrained-decoding) |
+| 111 | [How does Token Streaming work?](step-04-how-llms-generate-text/111-how-does-token-streaming-work.md) | 20 min | [link](https://outcomeschool.com/blog/how-does-token-streaming-work) |
+| 112 | [How does the Context Window work?](step-04-how-llms-generate-text/112-context-window.md) | 12 min | [link](https://outcomeschool.com/blog/context-window) |
+| 113 | [What is the Lost in the Middle Problem in LLMs?](step-04-how-llms-generate-text/113-lost-in-the-middle-problem-in-llms.md) | 23 min | [link](https://outcomeschool.com/blog/lost-in-the-middle-problem-in-llms) |
+| 114 | [Why Do LLMs Hallucinate? The Token-Level Explanation](step-04-how-llms-generate-text/114-why-do-llms-hallucinate-the-token-level-explanation.md) | 20 min | [link](https://outcomeschool.com/blog/why-do-llms-hallucinate-the-token-level-explanation) |
 
 ## Step 5: Modern LLM Architecture
 
 | # | Note | Read time | Original |
 |:-:|:--|:-:|:-:|
-| 114 | [What is Mixture of Experts (MoE)?](step-05-modern-llm-architecture/114-mixture-of-experts.md) | 16 min | [link](https://outcomeschool.com/blog/mixture-of-experts) |
-| 115 | [What is Grouped Query Attention (GQA)?](step-05-modern-llm-architecture/115-grouped-query-attention.md) | 19 min | [link](https://outcomeschool.com/blog/grouped-query-attention) |
-| 116 | [How does Multi-Head Latent Attention work?](step-05-modern-llm-architecture/116-multi-head-latent-attention-mla.md) | 17 min | [link](https://outcomeschool.com/blog/multi-head-latent-attention-mla) |
-| 117 | [How does Sliding Window Attention work?](step-05-modern-llm-architecture/117-how-does-sliding-window-attention-work.md) | 14 min | [link](https://outcomeschool.com/blog/how-does-sliding-window-attention-work) |
-| 118 | [How do Attention Sinks work?](step-05-modern-llm-architecture/118-how-do-attention-sinks-work.md) | 16 min | [link](https://outcomeschool.com/blog/how-do-attention-sinks-work) |
-| 119 | [How does Linear Attention work?](step-05-modern-llm-architecture/119-linear-attention.md) | 18 min | [link](https://outcomeschool.com/blog/linear-attention) |
-| 120 | [How does Mamba work?](step-05-modern-llm-architecture/120-mamba.md) | 18 min | [link](https://outcomeschool.com/blog/mamba) |
-| 121 | [What is a Looped Transformer and How Does It Work?](step-05-modern-llm-architecture/121-looped-transformer.md) | 18 min | [link](https://outcomeschool.com/blog/looped-transformer) |
-| 122 | [What is Flash Attention and Why Is It So Fast?](step-05-modern-llm-architecture/122-decoding-flash-attention.md) | 25 min | [link](https://outcomeschool.com/blog/decoding-flash-attention) |
-| 123 | [What is DeepSeek-V4 and How Does It Work? Architecture Explained](step-05-modern-llm-architecture/123-decoding-deepseek-v4.md) | 21 min | [link](https://outcomeschool.com/blog/decoding-deepseek-v4) |
+| 115 | [What is Mixture of Experts (MoE)?](step-05-modern-llm-architecture/115-mixture-of-experts.md) | 16 min | [link](https://outcomeschool.com/blog/mixture-of-experts) |
+| 116 | [What is Grouped Query Attention (GQA)?](step-05-modern-llm-architecture/116-grouped-query-attention.md) | 19 min | [link](https://outcomeschool.com/blog/grouped-query-attention) |
+| 117 | [How does Multi-Head Latent Attention work?](step-05-modern-llm-architecture/117-multi-head-latent-attention-mla.md) | 17 min | [link](https://outcomeschool.com/blog/multi-head-latent-attention-mla) |
+| 118 | [How does Sliding Window Attention work?](step-05-modern-llm-architecture/118-how-does-sliding-window-attention-work.md) | 14 min | [link](https://outcomeschool.com/blog/how-does-sliding-window-attention-work) |
+| 119 | [How do Attention Sinks work?](step-05-modern-llm-architecture/119-how-do-attention-sinks-work.md) | 16 min | [link](https://outcomeschool.com/blog/how-do-attention-sinks-work) |
+| 120 | [How does Linear Attention work?](step-05-modern-llm-architecture/120-linear-attention.md) | 18 min | [link](https://outcomeschool.com/blog/linear-attention) |
+| 121 | [How does Mamba work?](step-05-modern-llm-architecture/121-mamba.md) | 18 min | [link](https://outcomeschool.com/blog/mamba) |
+| 122 | [What is a Looped Transformer and How Does It Work?](step-05-modern-llm-architecture/122-looped-transformer.md) | 18 min | [link](https://outcomeschool.com/blog/looped-transformer) |
+| 123 | [What is Flash Attention and Why Is It So Fast?](step-05-modern-llm-architecture/123-decoding-flash-attention.md) | 25 min | [link](https://outcomeschool.com/blog/decoding-flash-attention) |
+| 124 | [What is DeepSeek-V4 and How Does It Work? Architecture Explained](step-05-modern-llm-architecture/124-decoding-deepseek-v4.md) | 21 min | [link](https://outcomeschool.com/blog/decoding-deepseek-v4) |
 
 ## Step 6: Types of Language Models
 
 | # | Note | Read time | Original |
 |:-:|:--|:-:|:-:|
-| 124 | [What are Small Language Models (SLMs)?](step-06-types-of-language-models/124-small-language-models-slms.md) | 20 min | [link](https://outcomeschool.com/blog/small-language-models-slms) |
-| 125 | [What are Large Reasoning Models (LRMs)?](step-06-types-of-language-models/125-large-reasoning-models.md) | 21 min | [link](https://outcomeschool.com/blog/large-reasoning-models) |
-| 126 | [What is Test-Time Compute? How LLMs Think Longer to Get Better Answers](step-06-types-of-language-models/126-test-time-compute.md) | 15 min | [link](https://outcomeschool.com/blog/test-time-compute) |
-| 127 | [What are Recursive Language Models (RLMs)?](step-06-types-of-language-models/127-recursive-language-models.md) | 13 min | [link](https://outcomeschool.com/blog/recursive-language-models) |
-| 128 | [How do Diffusion Language Models (DLMs) work?](step-06-types-of-language-models/128-how-do-diffusion-language-models-dlms-work.md) | 19 min | [link](https://outcomeschool.com/blog/how-do-diffusion-language-models-dlms-work) |
-| 129 | [Jev and System One Models Explained](step-06-types-of-language-models/129-jev-and-system-one-models-explained.md) | 20 min | [link](https://outcomeschool.com/blog/jev-and-system-one-models-explained) |
-| 130 | [Open-Source LLM vs Closed LLM](step-06-types-of-language-models/130-open-source-llm-vs-closed-llm.md) | 11 min | [link](https://outcomeschool.com/blog/open-source-llm-vs-closed-llm) |
+| 125 | [What are Small Language Models (SLMs)?](step-06-types-of-language-models/125-small-language-models-slms.md) | 20 min | [link](https://outcomeschool.com/blog/small-language-models-slms) |
+| 126 | [What are Large Reasoning Models (LRMs)?](step-06-types-of-language-models/126-large-reasoning-models.md) | 21 min | [link](https://outcomeschool.com/blog/large-reasoning-models) |
+| 127 | [What is Test-Time Compute? How LLMs Think Longer to Get Better Answers](step-06-types-of-language-models/127-test-time-compute.md) | 15 min | [link](https://outcomeschool.com/blog/test-time-compute) |
+| 128 | [What are Recursive Language Models (RLMs)?](step-06-types-of-language-models/128-recursive-language-models.md) | 13 min | [link](https://outcomeschool.com/blog/recursive-language-models) |
+| 129 | [How do Diffusion Language Models (DLMs) work?](step-06-types-of-language-models/129-how-do-diffusion-language-models-dlms-work.md) | 19 min | [link](https://outcomeschool.com/blog/how-do-diffusion-language-models-dlms-work) |
+| 130 | [Jev and System One Models Explained](step-06-types-of-language-models/130-jev-and-system-one-models-explained.md) | 20 min | [link](https://outcomeschool.com/blog/jev-and-system-one-models-explained) |
+| 131 | [Open-Source LLM vs Closed LLM](step-06-types-of-language-models/131-open-source-llm-vs-closed-llm.md) | 11 min | [link](https://outcomeschool.com/blog/open-source-llm-vs-closed-llm) |
 
 ## Step 7: Training, Fine-Tuning, and Alignment
 
 | # | Note | Read time | Original |
 |:-:|:--|:-:|:-:|
-| 131 | [How does Pretraining work?](step-07-training-fine-tuning-and-alignment/131-llm-pretraining.md) | 16 min | [link](https://outcomeschool.com/blog/llm-pretraining) |
-| 132 | [What are the Chinchilla scaling laws?](step-07-training-fine-tuning-and-alignment/132-chinchilla-scaling-laws.md) | 16 min | [link](https://outcomeschool.com/blog/chinchilla-scaling-laws) |
-| 133 | [How does Model Collapse work?](step-07-training-fine-tuning-and-alignment/133-model-collapse.md) | 12 min | [link](https://outcomeschool.com/blog/model-collapse) |
-| 134 | [How does Synthetic Data train LLMs?](step-07-training-fine-tuning-and-alignment/134-synthetic-data-for-llms.md) | 15 min | [link](https://outcomeschool.com/blog/synthetic-data-for-llms) |
-| 135 | [How does Fine-Tuning work?](step-07-training-fine-tuning-and-alignment/135-how-does-fine-tuning-work.md) | 15 min | [link](https://outcomeschool.com/blog/how-does-fine-tuning-work) |
-| 136 | [RAG vs Fine-Tuning](step-07-training-fine-tuning-and-alignment/136-rag-vs-fine-tuning.md) | 13 min | [link](https://outcomeschool.com/blog/rag-vs-fine-tuning) |
-| 137 | [How does Instruction Tuning work?](step-07-training-fine-tuning-and-alignment/137-instruction-tuning.md) | 17 min | [link](https://outcomeschool.com/blog/instruction-tuning) |
-| 138 | [What is LoRA (Low-Rank Adaptation)?](step-07-training-fine-tuning-and-alignment/138-lora-low-rank-adaptation-of-llms.md) | 14 min | [link](https://outcomeschool.com/blog/lora-low-rank-adaptation-of-llms) |
-| 139 | [How does QLoRA fine-tune on one GPU?](step-07-training-fine-tuning-and-alignment/139-quantized-low-rank-adaptation-qlora.md) | 20 min | [link](https://outcomeschool.com/blog/quantized-low-rank-adaptation-qlora) |
-| 140 | [How does Prefix Tuning work?](step-07-training-fine-tuning-and-alignment/140-how-does-prefix-tuning-work.md) | 25 min | [link](https://outcomeschool.com/blog/how-does-prefix-tuning-work) |
-| 141 | [How does Knowledge Distillation work?](step-07-training-fine-tuning-and-alignment/141-how-does-knowledge-distillation-work.md) | 20 min | [link](https://outcomeschool.com/blog/how-does-knowledge-distillation-work) |
-| 142 | [How does Model Merging work?](step-07-training-fine-tuning-and-alignment/142-model-merging.md) | 18 min | [link](https://outcomeschool.com/blog/model-merging) |
-| 143 | [What is Continual Learning in LLMs? Solving Catastrophic Forgetting](step-07-training-fine-tuning-and-alignment/143-continual-learning-in-llms.md) | 14 min | [link](https://outcomeschool.com/blog/continual-learning-in-llms) |
-| 144 | [What is Deep RL from Human Preferences? The Paper That Started RLHF](step-07-training-fine-tuning-and-alignment/144-decoding-deep-rl-from-human-preferences.md) | 16 min | [link](https://outcomeschool.com/blog/decoding-deep-rl-from-human-preferences) |
-| 145 | [What is InstructGPT? How GPT-3 Learned to Follow Instructions](step-07-training-fine-tuning-and-alignment/145-decoding-instructgpt.md) | 17 min | [link](https://outcomeschool.com/blog/decoding-instructgpt) |
-| 146 | [What is RLHF? Reinforcement Learning from Human Feedback Explained](step-07-training-fine-tuning-and-alignment/146-reinforcement-learning-from-human-feedback-rlhf.md) | 21 min | [link](https://outcomeschool.com/blog/reinforcement-learning-from-human-feedback-rlhf) |
-| 147 | [What is a Reward Model and How Is It Trained?](step-07-training-fine-tuning-and-alignment/147-reward-model.md) | 17 min | [link](https://outcomeschool.com/blog/reward-model) |
-| 148 | [What is Reward Hacking in Reinforcement Learning and How Do We Prevent It?](step-07-training-fine-tuning-and-alignment/148-reward-hacking.md) | 16 min | [link](https://outcomeschool.com/blog/reward-hacking) |
-| 149 | [What is RLAIF? Reinforcement Learning from AI Feedback Explained](step-07-training-fine-tuning-and-alignment/149-reinforcement-learning-from-ai-feedback-rlaif.md) | 15 min | [link](https://outcomeschool.com/blog/reinforcement-learning-from-ai-feedback-rlaif) |
-| 150 | [What is Proximal Policy Optimization (PPO)?](step-07-training-fine-tuning-and-alignment/150-proximal-policy-optimization-ppo.md) | 13 min | [link](https://outcomeschool.com/blog/proximal-policy-optimization-ppo) |
-| 151 | [What is Direct Preference Optimization (DPO)?](step-07-training-fine-tuning-and-alignment/151-direct-preference-optimization-dpo.md) | 15 min | [link](https://outcomeschool.com/blog/direct-preference-optimization-dpo) |
-| 152 | [What is Group Relative Policy Optimization (GRPO)?](step-07-training-fine-tuning-and-alignment/152-group-relative-policy-optimization-grpo.md) | 17 min | [link](https://outcomeschool.com/blog/group-relative-policy-optimization-grpo) |
-| 153 | [What is Reinforcement Learning with Verifiable Rewards (RLVR)?](step-07-training-fine-tuning-and-alignment/153-reinforcement-learning-with-verifiable-rewards-rlvr.md) | 15 min | [link](https://outcomeschool.com/blog/reinforcement-learning-with-verifiable-rewards-rlvr) |
-| 154 | [How do Process Reward Models (PRMs) work?](step-07-training-fine-tuning-and-alignment/154-process-reward-model-prm.md) | 15 min | [link](https://outcomeschool.com/blog/process-reward-model-prm) |
-| 155 | [What is AI alignment?](step-07-training-fine-tuning-and-alignment/155-ai-alignment.md) | 17 min | [link](https://outcomeschool.com/blog/ai-alignment) |
+| 132 | [How does Pretraining work?](step-07-training-fine-tuning-and-alignment/132-llm-pretraining.md) | 16 min | [link](https://outcomeschool.com/blog/llm-pretraining) |
+| 133 | [What are the Chinchilla scaling laws?](step-07-training-fine-tuning-and-alignment/133-chinchilla-scaling-laws.md) | 16 min | [link](https://outcomeschool.com/blog/chinchilla-scaling-laws) |
+| 134 | [How does Model Collapse work?](step-07-training-fine-tuning-and-alignment/134-model-collapse.md) | 12 min | [link](https://outcomeschool.com/blog/model-collapse) |
+| 135 | [How does Synthetic Data train LLMs?](step-07-training-fine-tuning-and-alignment/135-synthetic-data-for-llms.md) | 15 min | [link](https://outcomeschool.com/blog/synthetic-data-for-llms) |
+| 136 | [How does Fine-Tuning work?](step-07-training-fine-tuning-and-alignment/136-how-does-fine-tuning-work.md) | 15 min | [link](https://outcomeschool.com/blog/how-does-fine-tuning-work) |
+| 137 | [RAG vs Fine-Tuning](step-07-training-fine-tuning-and-alignment/137-rag-vs-fine-tuning.md) | 13 min | [link](https://outcomeschool.com/blog/rag-vs-fine-tuning) |
+| 138 | [How does Instruction Tuning work?](step-07-training-fine-tuning-and-alignment/138-instruction-tuning.md) | 17 min | [link](https://outcomeschool.com/blog/instruction-tuning) |
+| 139 | [What is LoRA (Low-Rank Adaptation)?](step-07-training-fine-tuning-and-alignment/139-lora-low-rank-adaptation-of-llms.md) | 14 min | [link](https://outcomeschool.com/blog/lora-low-rank-adaptation-of-llms) |
+| 140 | [How does QLoRA fine-tune on one GPU?](step-07-training-fine-tuning-and-alignment/140-quantized-low-rank-adaptation-qlora.md) | 20 min | [link](https://outcomeschool.com/blog/quantized-low-rank-adaptation-qlora) |
+| 141 | [How does Prefix Tuning work?](step-07-training-fine-tuning-and-alignment/141-how-does-prefix-tuning-work.md) | 25 min | [link](https://outcomeschool.com/blog/how-does-prefix-tuning-work) |
+| 142 | [How does Knowledge Distillation work?](step-07-training-fine-tuning-and-alignment/142-how-does-knowledge-distillation-work.md) | 20 min | [link](https://outcomeschool.com/blog/how-does-knowledge-distillation-work) |
+| 143 | [How does Model Merging work?](step-07-training-fine-tuning-and-alignment/143-model-merging.md) | 18 min | [link](https://outcomeschool.com/blog/model-merging) |
+| 144 | [What is Continual Learning in LLMs? Solving Catastrophic Forgetting](step-07-training-fine-tuning-and-alignment/144-continual-learning-in-llms.md) | 14 min | [link](https://outcomeschool.com/blog/continual-learning-in-llms) |
+| 145 | [What is Deep RL from Human Preferences? The Paper That Started RLHF](step-07-training-fine-tuning-and-alignment/145-decoding-deep-rl-from-human-preferences.md) | 16 min | [link](https://outcomeschool.com/blog/decoding-deep-rl-from-human-preferences) |
+| 146 | [What is InstructGPT? How GPT-3 Learned to Follow Instructions](step-07-training-fine-tuning-and-alignment/146-decoding-instructgpt.md) | 17 min | [link](https://outcomeschool.com/blog/decoding-instructgpt) |
+| 147 | [What is RLHF? Reinforcement Learning from Human Feedback Explained](step-07-training-fine-tuning-and-alignment/147-reinforcement-learning-from-human-feedback-rlhf.md) | 21 min | [link](https://outcomeschool.com/blog/reinforcement-learning-from-human-feedback-rlhf) |
+| 148 | [What is a Reward Model and How Is It Trained?](step-07-training-fine-tuning-and-alignment/148-reward-model.md) | 17 min | [link](https://outcomeschool.com/blog/reward-model) |
+| 149 | [What is Reward Hacking in Reinforcement Learning and How Do We Prevent It?](step-07-training-fine-tuning-and-alignment/149-reward-hacking.md) | 16 min | [link](https://outcomeschool.com/blog/reward-hacking) |
+| 150 | [What is RLAIF? Reinforcement Learning from AI Feedback Explained](step-07-training-fine-tuning-and-alignment/150-reinforcement-learning-from-ai-feedback-rlaif.md) | 15 min | [link](https://outcomeschool.com/blog/reinforcement-learning-from-ai-feedback-rlaif) |
+| 151 | [What is Proximal Policy Optimization (PPO)?](step-07-training-fine-tuning-and-alignment/151-proximal-policy-optimization-ppo.md) | 13 min | [link](https://outcomeschool.com/blog/proximal-policy-optimization-ppo) |
+| 152 | [What is Direct Preference Optimization (DPO)?](step-07-training-fine-tuning-and-alignment/152-direct-preference-optimization-dpo.md) | 15 min | [link](https://outcomeschool.com/blog/direct-preference-optimization-dpo) |
+| 153 | [What is Group Relative Policy Optimization (GRPO)?](step-07-training-fine-tuning-and-alignment/153-group-relative-policy-optimization-grpo.md) | 17 min | [link](https://outcomeschool.com/blog/group-relative-policy-optimization-grpo) |
+| 154 | [What is Reinforcement Learning with Verifiable Rewards (RLVR)?](step-07-training-fine-tuning-and-alignment/154-reinforcement-learning-with-verifiable-rewards-rlvr.md) | 15 min | [link](https://outcomeschool.com/blog/reinforcement-learning-with-verifiable-rewards-rlvr) |
+| 155 | [How do Process Reward Models (PRMs) work?](step-07-training-fine-tuning-and-alignment/155-process-reward-model-prm.md) | 15 min | [link](https://outcomeschool.com/blog/process-reward-model-prm) |
+| 156 | [What is AI alignment?](step-07-training-fine-tuning-and-alignment/156-ai-alignment.md) | 17 min | [link](https://outcomeschool.com/blog/ai-alignment) |
 
 ## Step 8: Prompt Engineering and Context Engineering
 
 | # | Note | Read time | Original |
 |:-:|:--|:-:|:-:|
-| 156 | [How does Prompt Engineering work?](step-08-prompt-engineering-and-context-engineering/156-prompt-engineering.md) | 13 min | [link](https://outcomeschool.com/blog/prompt-engineering) |
-| 157 | [How does the System Prompt work?](step-08-prompt-engineering-and-context-engineering/157-system-prompt.md) | 15 min | [link](https://outcomeschool.com/blog/system-prompt) |
-| 158 | [How does In-Context Learning work?](step-08-prompt-engineering-and-context-engineering/158-in-context-learning.md) | 12 min | [link](https://outcomeschool.com/blog/in-context-learning) |
-| 159 | [How does Chain-of-Thought (CoT) Prompting work?](step-08-prompt-engineering-and-context-engineering/159-how-does-chain-of-thought-prompting-work.md) | 14 min | [link](https://outcomeschool.com/blog/how-does-chain-of-thought-prompting-work) |
-| 160 | [How does Self-Consistency Prompting work?](step-08-prompt-engineering-and-context-engineering/160-self-consistency-prompting.md) | 14 min | [link](https://outcomeschool.com/blog/self-consistency-prompting) |
-| 161 | [How does Tree of Thoughts work?](step-08-prompt-engineering-and-context-engineering/161-how-does-tree-of-thoughts-work.md) | 17 min | [link](https://outcomeschool.com/blog/how-does-tree-of-thoughts-work) |
-| 162 | [How does Prompt Chaining work?](step-08-prompt-engineering-and-context-engineering/162-how-does-prompt-chaining-work.md) | 16 min | [link](https://outcomeschool.com/blog/how-does-prompt-chaining-work) |
-| 163 | [How does Prompt Caching work?](step-08-prompt-engineering-and-context-engineering/163-how-does-prompt-caching-work.md) | 19 min | [link](https://outcomeschool.com/blog/how-does-prompt-caching-work) |
-| 164 | [What is Context Engineering?](step-08-prompt-engineering-and-context-engineering/164-context-engineering.md) | 21 min | [link](https://outcomeschool.com/blog/context-engineering) |
-| 165 | [Prompt Engineering vs Context Engineering](step-08-prompt-engineering-and-context-engineering/165-prompt-engineering-vs-context-engineering.md) | 12 min | [link](https://outcomeschool.com/blog/prompt-engineering-vs-context-engineering) |
-| 166 | [How does Context Compaction work?](step-08-prompt-engineering-and-context-engineering/166-how-does-context-compaction-work.md) | 17 min | [link](https://outcomeschool.com/blog/how-does-context-compaction-work) |
+| 157 | [How does Prompt Engineering work?](step-08-prompt-engineering-and-context-engineering/157-prompt-engineering.md) | 13 min | [link](https://outcomeschool.com/blog/prompt-engineering) |
+| 158 | [How does the System Prompt work?](step-08-prompt-engineering-and-context-engineering/158-system-prompt.md) | 15 min | [link](https://outcomeschool.com/blog/system-prompt) |
+| 159 | [How does In-Context Learning work?](step-08-prompt-engineering-and-context-engineering/159-in-context-learning.md) | 12 min | [link](https://outcomeschool.com/blog/in-context-learning) |
+| 160 | [How does Chain-of-Thought (CoT) Prompting work?](step-08-prompt-engineering-and-context-engineering/160-how-does-chain-of-thought-prompting-work.md) | 14 min | [link](https://outcomeschool.com/blog/how-does-chain-of-thought-prompting-work) |
+| 161 | [How does Self-Consistency Prompting work?](step-08-prompt-engineering-and-context-engineering/161-self-consistency-prompting.md) | 14 min | [link](https://outcomeschool.com/blog/self-consistency-prompting) |
+| 162 | [How does Tree of Thoughts work?](step-08-prompt-engineering-and-context-engineering/162-how-does-tree-of-thoughts-work.md) | 17 min | [link](https://outcomeschool.com/blog/how-does-tree-of-thoughts-work) |
+| 163 | [How does Prompt Chaining work?](step-08-prompt-engineering-and-context-engineering/163-how-does-prompt-chaining-work.md) | 16 min | [link](https://outcomeschool.com/blog/how-does-prompt-chaining-work) |
+| 164 | [How does Prompt Caching work?](step-08-prompt-engineering-and-context-engineering/164-how-does-prompt-caching-work.md) | 19 min | [link](https://outcomeschool.com/blog/how-does-prompt-caching-work) |
+| 165 | [What is Context Engineering?](step-08-prompt-engineering-and-context-engineering/165-context-engineering.md) | 21 min | [link](https://outcomeschool.com/blog/context-engineering) |
+| 166 | [Prompt Engineering vs Context Engineering](step-08-prompt-engineering-and-context-engineering/166-prompt-engineering-vs-context-engineering.md) | 12 min | [link](https://outcomeschool.com/blog/prompt-engineering-vs-context-engineering) |
+| 167 | [How does Context Compaction work?](step-08-prompt-engineering-and-context-engineering/167-how-does-context-compaction-work.md) | 17 min | [link](https://outcomeschool.com/blog/how-does-context-compaction-work) |
 
 ## Step 9: Vector Search and Retrieval-Augmented Generation (RAG)
 
 | # | Note | Read time | Original |
 |:-:|:--|:-:|:-:|
-| 167 | [How does an embedding model work?](step-09-vector-search-and-retrieval-augmented-generation-rag/167-embedding-model.md) | 17 min | [link](https://outcomeschool.com/blog/embedding-model) |
-| 168 | [How does Matryoshka Representation Learning work?](step-09-vector-search-and-retrieval-augmented-generation-rag/168-matryoshka-representation-learning.md) | 13 min | [link](https://outcomeschool.com/blog/matryoshka-representation-learning) |
-| 169 | [How does Cosine Similarity work?](step-09-vector-search-and-retrieval-augmented-generation-rag/169-cosine-similarity.md) | 14 min | [link](https://outcomeschool.com/blog/cosine-similarity) |
-| 170 | [How does a Vector Database work?](step-09-vector-search-and-retrieval-augmented-generation-rag/170-how-does-a-vector-database-work.md) | 31 min | [link](https://outcomeschool.com/blog/how-does-a-vector-database-work) |
-| 171 | [Vector Database vs Relational Database](step-09-vector-search-and-retrieval-augmented-generation-rag/171-vector-database-vs-relational-database.md) | 12 min | [link](https://outcomeschool.com/blog/vector-database-vs-relational-database) |
-| 172 | [How does Approximate Nearest Neighbor (ANN) Search work?](step-09-vector-search-and-retrieval-augmented-generation-rag/172-how-does-approximate-nearest-neighbor-ann-search-work.md) | 22 min | [link](https://outcomeschool.com/blog/how-does-approximate-nearest-neighbor-ann-search-work) |
-| 173 | [How does HNSW work?](step-09-vector-search-and-retrieval-augmented-generation-rag/173-hierarchical-navigable-small-world-hnsw.md) | 16 min | [link](https://outcomeschool.com/blog/hierarchical-navigable-small-world-hnsw) |
-| 174 | [How does Product Quantization work?](step-09-vector-search-and-retrieval-augmented-generation-rag/174-product-quantization.md) | 20 min | [link](https://outcomeschool.com/blog/product-quantization) |
-| 175 | [How does Semantic Search work?](step-09-vector-search-and-retrieval-augmented-generation-rag/175-how-does-semantic-search-work.md) | 21 min | [link](https://outcomeschool.com/blog/how-does-semantic-search-work) |
-| 176 | [How does an Inverted Index work?](step-09-vector-search-and-retrieval-augmented-generation-rag/176-inverted-index.md) | 17 min | [link](https://outcomeschool.com/blog/inverted-index) |
-| 177 | [How does BM25 work?](step-09-vector-search-and-retrieval-augmented-generation-rag/177-bm25.md) | 16 min | [link](https://outcomeschool.com/blog/bm25) |
-| 178 | [How do sparse and dense embeddings differ?](step-09-vector-search-and-retrieval-augmented-generation-rag/178-sparse-vs-dense-embeddings.md) | 21 min | [link](https://outcomeschool.com/blog/sparse-vs-dense-embeddings) |
-| 179 | [How does Hybrid Search work?](step-09-vector-search-and-retrieval-augmented-generation-rag/179-how-does-hybrid-search-work.md) | 20 min | [link](https://outcomeschool.com/blog/how-does-hybrid-search-work) |
-| 180 | [How does a Reranker work?](step-09-vector-search-and-retrieval-augmented-generation-rag/180-how-does-a-reranker-work.md) | 23 min | [link](https://outcomeschool.com/blog/how-does-a-reranker-work) |
-| 181 | [What is ColBERT? Late Interaction Retrieval Explained](step-09-vector-search-and-retrieval-augmented-generation-rag/181-decoding-colbert.md) | 19 min | [link](https://outcomeschool.com/blog/decoding-colbert) |
-| 182 | [How does RAG work?](step-09-vector-search-and-retrieval-augmented-generation-rag/182-retrieval-augmented-generation-rag.md) | 14 min | [link](https://outcomeschool.com/blog/retrieval-augmented-generation-rag) |
-| 183 | [How to Chunk Documents for RAG? Chunking Strategies Explained](step-09-vector-search-and-retrieval-augmented-generation-rag/183-chunking-strategies-for-rag.md) | 31 min | [link](https://outcomeschool.com/blog/chunking-strategies-for-rag) |
-| 184 | [How does Contextual Retrieval work?](step-09-vector-search-and-retrieval-augmented-generation-rag/184-how-does-contextual-retrieval-work.md) | 16 min | [link](https://outcomeschool.com/blog/how-does-contextual-retrieval-work) |
-| 185 | [How does HyDE work in RAG?](step-09-vector-search-and-retrieval-augmented-generation-rag/185-how-does-hyde-work.md) | 16 min | [link](https://outcomeschool.com/blog/how-does-hyde-work) |
-| 186 | [How do Query Rewriting and Multi-Query Retrieval work?](step-09-vector-search-and-retrieval-augmented-generation-rag/186-how-do-query-rewriting-and-multi-query-retrieval-work.md) | 15 min | [link](https://outcomeschool.com/blog/how-do-query-rewriting-and-multi-query-retrieval-work) |
-| 187 | [How does an Embedding Cache work?](step-09-vector-search-and-retrieval-augmented-generation-rag/187-how-does-an-embedding-cache-work.md) | 21 min | [link](https://outcomeschool.com/blog/how-does-an-embedding-cache-work) |
-| 188 | [How does Semantic Caching work?](step-09-vector-search-and-retrieval-augmented-generation-rag/188-how-does-semantic-caching-work.md) | 15 min | [link](https://outcomeschool.com/blog/how-does-semantic-caching-work) |
-| 189 | [What is Agentic RAG?](step-09-vector-search-and-retrieval-augmented-generation-rag/189-agentic-rag.md) | 15 min | [link](https://outcomeschool.com/blog/agentic-rag) |
-| 190 | [What is GraphRAG? How Knowledge Graphs Improve RAG](step-09-vector-search-and-retrieval-augmented-generation-rag/190-graphrag.md) | 14 min | [link](https://outcomeschool.com/blog/graphrag) |
-| 191 | [What is Vectorless RAG? RAG Without Embeddings or a Vector Database](step-09-vector-search-and-retrieval-augmented-generation-rag/191-vectorless-rag.md) | 21 min | [link](https://outcomeschool.com/blog/vectorless-rag) |
-| 192 | [How does Text-to-SQL work with LLMs?](step-09-vector-search-and-retrieval-augmented-generation-rag/192-text-to-sql.md) | 15 min | [link](https://outcomeschool.com/blog/text-to-sql) |
+| 168 | [How does an embedding model work?](step-09-vector-search-and-retrieval-augmented-generation-rag/168-embedding-model.md) | 17 min | [link](https://outcomeschool.com/blog/embedding-model) |
+| 169 | [How does Matryoshka Representation Learning work?](step-09-vector-search-and-retrieval-augmented-generation-rag/169-matryoshka-representation-learning.md) | 13 min | [link](https://outcomeschool.com/blog/matryoshka-representation-learning) |
+| 170 | [How does Cosine Similarity work?](step-09-vector-search-and-retrieval-augmented-generation-rag/170-cosine-similarity.md) | 14 min | [link](https://outcomeschool.com/blog/cosine-similarity) |
+| 171 | [How does a Vector Database work?](step-09-vector-search-and-retrieval-augmented-generation-rag/171-how-does-a-vector-database-work.md) | 31 min | [link](https://outcomeschool.com/blog/how-does-a-vector-database-work) |
+| 172 | [Vector Database vs Relational Database](step-09-vector-search-and-retrieval-augmented-generation-rag/172-vector-database-vs-relational-database.md) | 12 min | [link](https://outcomeschool.com/blog/vector-database-vs-relational-database) |
+| 173 | [How does Approximate Nearest Neighbor (ANN) Search work?](step-09-vector-search-and-retrieval-augmented-generation-rag/173-how-does-approximate-nearest-neighbor-ann-search-work.md) | 22 min | [link](https://outcomeschool.com/blog/how-does-approximate-nearest-neighbor-ann-search-work) |
+| 174 | [How does HNSW work?](step-09-vector-search-and-retrieval-augmented-generation-rag/174-hierarchical-navigable-small-world-hnsw.md) | 16 min | [link](https://outcomeschool.com/blog/hierarchical-navigable-small-world-hnsw) |
+| 175 | [How does Product Quantization work?](step-09-vector-search-and-retrieval-augmented-generation-rag/175-product-quantization.md) | 20 min | [link](https://outcomeschool.com/blog/product-quantization) |
+| 176 | [How does Semantic Search work?](step-09-vector-search-and-retrieval-augmented-generation-rag/176-how-does-semantic-search-work.md) | 21 min | [link](https://outcomeschool.com/blog/how-does-semantic-search-work) |
+| 177 | [How does an Inverted Index work?](step-09-vector-search-and-retrieval-augmented-generation-rag/177-inverted-index.md) | 17 min | [link](https://outcomeschool.com/blog/inverted-index) |
+| 178 | [How does BM25 work?](step-09-vector-search-and-retrieval-augmented-generation-rag/178-bm25.md) | 16 min | [link](https://outcomeschool.com/blog/bm25) |
+| 179 | [How do sparse and dense embeddings differ?](step-09-vector-search-and-retrieval-augmented-generation-rag/179-sparse-vs-dense-embeddings.md) | 21 min | [link](https://outcomeschool.com/blog/sparse-vs-dense-embeddings) |
+| 180 | [How does Hybrid Search work?](step-09-vector-search-and-retrieval-augmented-generation-rag/180-how-does-hybrid-search-work.md) | 20 min | [link](https://outcomeschool.com/blog/how-does-hybrid-search-work) |
+| 181 | [How does a Reranker work?](step-09-vector-search-and-retrieval-augmented-generation-rag/181-how-does-a-reranker-work.md) | 23 min | [link](https://outcomeschool.com/blog/how-does-a-reranker-work) |
+| 182 | [What is ColBERT? Late Interaction Retrieval Explained](step-09-vector-search-and-retrieval-augmented-generation-rag/182-decoding-colbert.md) | 19 min | [link](https://outcomeschool.com/blog/decoding-colbert) |
+| 183 | [How does RAG work?](step-09-vector-search-and-retrieval-augmented-generation-rag/183-retrieval-augmented-generation-rag.md) | 14 min | [link](https://outcomeschool.com/blog/retrieval-augmented-generation-rag) |
+| 184 | [How to Chunk Documents for RAG? Chunking Strategies Explained](step-09-vector-search-and-retrieval-augmented-generation-rag/184-chunking-strategies-for-rag.md) | 31 min | [link](https://outcomeschool.com/blog/chunking-strategies-for-rag) |
+| 185 | [How does Contextual Retrieval work?](step-09-vector-search-and-retrieval-augmented-generation-rag/185-how-does-contextual-retrieval-work.md) | 16 min | [link](https://outcomeschool.com/blog/how-does-contextual-retrieval-work) |
+| 186 | [How does HyDE work in RAG?](step-09-vector-search-and-retrieval-augmented-generation-rag/186-how-does-hyde-work.md) | 16 min | [link](https://outcomeschool.com/blog/how-does-hyde-work) |
+| 187 | [How do Query Rewriting and Multi-Query Retrieval work?](step-09-vector-search-and-retrieval-augmented-generation-rag/187-how-do-query-rewriting-and-multi-query-retrieval-work.md) | 15 min | [link](https://outcomeschool.com/blog/how-do-query-rewriting-and-multi-query-retrieval-work) |
+| 188 | [How does an Embedding Cache work?](step-09-vector-search-and-retrieval-augmented-generation-rag/188-how-does-an-embedding-cache-work.md) | 21 min | [link](https://outcomeschool.com/blog/how-does-an-embedding-cache-work) |
+| 189 | [How does Semantic Caching work?](step-09-vector-search-and-retrieval-augmented-generation-rag/189-how-does-semantic-caching-work.md) | 15 min | [link](https://outcomeschool.com/blog/how-does-semantic-caching-work) |
+| 190 | [What is Agentic RAG?](step-09-vector-search-and-retrieval-augmented-generation-rag/190-agentic-rag.md) | 15 min | [link](https://outcomeschool.com/blog/agentic-rag) |
+| 191 | [What is GraphRAG? How Knowledge Graphs Improve RAG](step-09-vector-search-and-retrieval-augmented-generation-rag/191-graphrag.md) | 14 min | [link](https://outcomeschool.com/blog/graphrag) |
+| 192 | [What is Vectorless RAG? RAG Without Embeddings or a Vector Database](step-09-vector-search-and-retrieval-augmented-generation-rag/192-vectorless-rag.md) | 21 min | [link](https://outcomeschool.com/blog/vectorless-rag) |
+| 193 | [How does Text-to-SQL work with LLMs?](step-09-vector-search-and-retrieval-augmented-generation-rag/193-text-to-sql.md) | 15 min | [link](https://outcomeschool.com/blog/text-to-sql) |
 
 ## Step 10: AI Agents and Agentic Systems
 
 | # | Note | Read time | Original |
 |:-:|:--|:-:|:-:|
-| 193 | [What is an AI Agent? How It Works](step-10-ai-agents-and-agentic-systems/193-ai-agent.md) | 22 min | [link](https://outcomeschool.com/blog/ai-agent) |
-| 194 | [What is Agentic AI? Agentic AI vs Generative AI Explained](step-10-ai-agents-and-agentic-systems/194-agentic-ai-vs-generative-ai.md) | 13 min | [link](https://outcomeschool.com/blog/agentic-ai-vs-generative-ai) |
-| 195 | [LLM vs AI Agent](step-10-ai-agents-and-agentic-systems/195-llm-vs-ai-agent.md) | 13 min | [link](https://outcomeschool.com/blog/llm-vs-ai-agent) |
-| 196 | [AI Agent vs Chatbot](step-10-ai-agents-and-agentic-systems/196-ai-agent-vs-chatbot.md) | 13 min | [link](https://outcomeschool.com/blog/ai-agent-vs-chatbot) |
-| 197 | [AI Agent vs Agentic AI](step-10-ai-agents-and-agentic-systems/197-ai-agent-vs-agentic-ai.md) | 12 min | [link](https://outcomeschool.com/blog/ai-agent-vs-agentic-ai) |
-| 198 | [How does Function Calling work in LLMs?](step-10-ai-agents-and-agentic-systems/198-how-does-function-calling-work-in-llms.md) | 20 min | [link](https://outcomeschool.com/blog/how-does-function-calling-work-in-llms) |
-| 199 | [What is an AI Agent Loop?](step-10-ai-agents-and-agentic-systems/199-ai-agent-loop.md) | 20 min | [link](https://outcomeschool.com/blog/ai-agent-loop) |
-| 200 | [What is a ReAct Agent?](step-10-ai-agents-and-agentic-systems/200-react-agent.md) | 19 min | [link](https://outcomeschool.com/blog/react-agent) |
-| 201 | [What is a Plan-and-Execute Agent?](step-10-ai-agents-and-agentic-systems/201-plan-and-execute-agent.md) | 15 min | [link](https://outcomeschool.com/blog/plan-and-execute-agent) |
-| 202 | [What is a Reflection Agent?](step-10-ai-agents-and-agentic-systems/202-reflection-agent.md) | 17 min | [link](https://outcomeschool.com/blog/reflection-agent) |
-| 203 | [How does AI Agent Memory work?](step-10-ai-agents-and-agentic-systems/203-ai-agent-memory.md) | 17 min | [link](https://outcomeschool.com/blog/ai-agent-memory) |
-| 204 | [How does ChatGPT remember you?](step-10-ai-agents-and-agentic-systems/204-how-does-chatgpt-remember-you.md) | 15 min | [link](https://outcomeschool.com/blog/how-does-chatgpt-remember-you) |
-| 205 | [What is MCP (Model Context Protocol)?](step-10-ai-agents-and-agentic-systems/205-what-is-mcp-model-context-protocol.md) | 16 min | [link](https://outcomeschool.com/blog/what-is-mcp-model-context-protocol) |
-| 206 | [MCP vs API](step-10-ai-agents-and-agentic-systems/206-mcp-vs-api.md) | 16 min | [link](https://outcomeschool.com/blog/mcp-vs-api) |
-| 207 | [What is an MCP Server and How Do You Build One?](step-10-ai-agents-and-agentic-systems/207-mcp-server.md) | 12 min | [link](https://outcomeschool.com/blog/mcp-server) |
-| 208 | [What are Agent Skills?](step-10-ai-agents-and-agentic-systems/208-what-are-agent-skills.md) | 20 min | [link](https://outcomeschool.com/blog/what-are-agent-skills) |
-| 209 | [What is OKF (Open Knowledge Format)?](step-10-ai-agents-and-agentic-systems/209-what-is-okf-open-knowledge-format.md) | 21 min | [link](https://outcomeschool.com/blog/what-is-okf-open-knowledge-format) |
-| 210 | [What are Multi-Agent Systems?](step-10-ai-agents-and-agentic-systems/210-multi-agent-systems.md) | 20 min | [link](https://outcomeschool.com/blog/multi-agent-systems) |
-| 211 | [What are AI SubAgents?](step-10-ai-agents-and-agentic-systems/211-ai-subagents.md) | 9 min | [link](https://outcomeschool.com/blog/ai-subagents) |
-| 212 | [How AI Agents Communicate](step-10-ai-agents-and-agentic-systems/212-how-ai-agents-communicate.md) | 19 min | [link](https://outcomeschool.com/blog/how-ai-agents-communicate) |
-| 213 | [How does the Agent-to-Agent (A2A) Protocol work?](step-10-ai-agents-and-agentic-systems/213-agent-to-agent-protocol-a2a.md) | 16 min | [link](https://outcomeschool.com/blog/agent-to-agent-protocol-a2a) |
-| 214 | [What is AI Orchestration?](step-10-ai-agents-and-agentic-systems/214-ai-orchestration.md) | 18 min | [link](https://outcomeschool.com/blog/ai-orchestration) |
-| 215 | [What is Sakana Fugu? The Technical Report Explained](step-10-ai-agents-and-agentic-systems/215-decoding-sakana-fugu.md) | 33 min | [link](https://outcomeschool.com/blog/decoding-sakana-fugu) |
-| 216 | [How do Computer-Use Agents work?](step-10-ai-agents-and-agentic-systems/216-how-do-computer-use-agents-work.md) | 17 min | [link](https://outcomeschool.com/blog/how-do-computer-use-agents-work) |
-| 217 | [How do Browser Agents work?](step-10-ai-agents-and-agentic-systems/217-how-do-browser-agents-work.md) | 14 min | [link](https://outcomeschool.com/blog/how-do-browser-agents-work) |
-| 218 | [How does a deep research agent work?](step-10-ai-agents-and-agentic-systems/218-deep-research-agent.md) | 14 min | [link](https://outcomeschool.com/blog/deep-research-agent) |
-| 219 | [How do Human-in-the-Loop agents work?](step-10-ai-agents-and-agentic-systems/219-human-in-the-loop-agents.md) | 13 min | [link](https://outcomeschool.com/blog/human-in-the-loop-agents) |
+| 194 | [What is an AI Agent? How It Works](step-10-ai-agents-and-agentic-systems/194-ai-agent.md) | 22 min | [link](https://outcomeschool.com/blog/ai-agent) |
+| 195 | [What is Agentic AI? Agentic AI vs Generative AI Explained](step-10-ai-agents-and-agentic-systems/195-agentic-ai-vs-generative-ai.md) | 13 min | [link](https://outcomeschool.com/blog/agentic-ai-vs-generative-ai) |
+| 196 | [LLM vs AI Agent](step-10-ai-agents-and-agentic-systems/196-llm-vs-ai-agent.md) | 13 min | [link](https://outcomeschool.com/blog/llm-vs-ai-agent) |
+| 197 | [AI Agent vs Chatbot](step-10-ai-agents-and-agentic-systems/197-ai-agent-vs-chatbot.md) | 13 min | [link](https://outcomeschool.com/blog/ai-agent-vs-chatbot) |
+| 198 | [AI Agent vs Agentic AI](step-10-ai-agents-and-agentic-systems/198-ai-agent-vs-agentic-ai.md) | 12 min | [link](https://outcomeschool.com/blog/ai-agent-vs-agentic-ai) |
+| 199 | [What is an Agentic Workflow? AI Agent vs Workflow Explained](step-10-ai-agents-and-agentic-systems/199-agentic-workflow.md) | 11 min | [link](https://outcomeschool.com/blog/agentic-workflow) |
+| 200 | [How does Function Calling work in LLMs?](step-10-ai-agents-and-agentic-systems/200-how-does-function-calling-work-in-llms.md) | 20 min | [link](https://outcomeschool.com/blog/how-does-function-calling-work-in-llms) |
+| 201 | [What is an AI Agent Loop?](step-10-ai-agents-and-agentic-systems/201-ai-agent-loop.md) | 20 min | [link](https://outcomeschool.com/blog/ai-agent-loop) |
+| 202 | [What is a ReAct Agent?](step-10-ai-agents-and-agentic-systems/202-react-agent.md) | 19 min | [link](https://outcomeschool.com/blog/react-agent) |
+| 203 | [What is a Plan-and-Execute Agent?](step-10-ai-agents-and-agentic-systems/203-plan-and-execute-agent.md) | 15 min | [link](https://outcomeschool.com/blog/plan-and-execute-agent) |
+| 204 | [What is a Reflection Agent?](step-10-ai-agents-and-agentic-systems/204-reflection-agent.md) | 17 min | [link](https://outcomeschool.com/blog/reflection-agent) |
+| 205 | [How does AI Agent Memory work?](step-10-ai-agents-and-agentic-systems/205-ai-agent-memory.md) | 17 min | [link](https://outcomeschool.com/blog/ai-agent-memory) |
+| 206 | [How does ChatGPT remember you?](step-10-ai-agents-and-agentic-systems/206-how-does-chatgpt-remember-you.md) | 15 min | [link](https://outcomeschool.com/blog/how-does-chatgpt-remember-you) |
+| 207 | [What is MCP (Model Context Protocol)?](step-10-ai-agents-and-agentic-systems/207-what-is-mcp-model-context-protocol.md) | 16 min | [link](https://outcomeschool.com/blog/what-is-mcp-model-context-protocol) |
+| 208 | [MCP vs API](step-10-ai-agents-and-agentic-systems/208-mcp-vs-api.md) | 16 min | [link](https://outcomeschool.com/blog/mcp-vs-api) |
+| 209 | [What is an MCP Server and How Do You Build One?](step-10-ai-agents-and-agentic-systems/209-mcp-server.md) | 12 min | [link](https://outcomeschool.com/blog/mcp-server) |
+| 210 | [What are Agent Skills?](step-10-ai-agents-and-agentic-systems/210-what-are-agent-skills.md) | 20 min | [link](https://outcomeschool.com/blog/what-are-agent-skills) |
+| 211 | [What is OKF (Open Knowledge Format)?](step-10-ai-agents-and-agentic-systems/211-what-is-okf-open-knowledge-format.md) | 21 min | [link](https://outcomeschool.com/blog/what-is-okf-open-knowledge-format) |
+| 212 | [What are Multi-Agent Systems?](step-10-ai-agents-and-agentic-systems/212-multi-agent-systems.md) | 20 min | [link](https://outcomeschool.com/blog/multi-agent-systems) |
+| 213 | [What are AI SubAgents?](step-10-ai-agents-and-agentic-systems/213-ai-subagents.md) | 9 min | [link](https://outcomeschool.com/blog/ai-subagents) |
+| 214 | [How AI Agents Communicate](step-10-ai-agents-and-agentic-systems/214-how-ai-agents-communicate.md) | 19 min | [link](https://outcomeschool.com/blog/how-ai-agents-communicate) |
+| 215 | [How does the Agent-to-Agent (A2A) Protocol work?](step-10-ai-agents-and-agentic-systems/215-agent-to-agent-protocol-a2a.md) | 16 min | [link](https://outcomeschool.com/blog/agent-to-agent-protocol-a2a) |
+| 216 | [What is AI Orchestration?](step-10-ai-agents-and-agentic-systems/216-ai-orchestration.md) | 18 min | [link](https://outcomeschool.com/blog/ai-orchestration) |
+| 217 | [What is Sakana Fugu? The Technical Report Explained](step-10-ai-agents-and-agentic-systems/217-decoding-sakana-fugu.md) | 33 min | [link](https://outcomeschool.com/blog/decoding-sakana-fugu) |
+| 218 | [How do Computer-Use Agents work?](step-10-ai-agents-and-agentic-systems/218-how-do-computer-use-agents-work.md) | 17 min | [link](https://outcomeschool.com/blog/how-do-computer-use-agents-work) |
+| 219 | [How do Browser Agents work?](step-10-ai-agents-and-agentic-systems/219-how-do-browser-agents-work.md) | 14 min | [link](https://outcomeschool.com/blog/how-do-browser-agents-work) |
+| 220 | [How does a deep research agent work?](step-10-ai-agents-and-agentic-systems/220-deep-research-agent.md) | 14 min | [link](https://outcomeschool.com/blog/deep-research-agent) |
+| 221 | [How do Human-in-the-Loop agents work?](step-10-ai-agents-and-agentic-systems/221-human-in-the-loop-agents.md) | 13 min | [link](https://outcomeschool.com/blog/human-in-the-loop-agents) |
 
 ## Step 11: Agentic Engineering and Agent Frameworks
 
 | # | Note | Read time | Original |
 |:-:|:--|:-:|:-:|
-| 220 | [What is Harness Engineering?](step-11-agentic-engineering-and-agent-frameworks/220-harness-engineering-in-ai.md) | 12 min | [link](https://outcomeschool.com/blog/harness-engineering-in-ai) |
-| 221 | [What is Loop Engineering?](step-11-agentic-engineering-and-agent-frameworks/221-what-is-loop-engineering.md) | 21 min | [link](https://outcomeschool.com/blog/what-is-loop-engineering) |
-| 222 | [What is Graph Engineering?](step-11-agentic-engineering-and-agent-frameworks/222-what-is-graph-engineering.md) | 27 min | [link](https://outcomeschool.com/blog/what-is-graph-engineering) |
-| 223 | [AI Is Only as Good as Our Definition of Done](step-11-agentic-engineering-and-agent-frameworks/223-ai-is-only-as-good-as-our-definition-of-done.md) | 11 min | [link](https://outcomeschool.com/blog/ai-is-only-as-good-as-our-definition-of-done) |
-| 224 | [How does LangChain work?](step-11-agentic-engineering-and-agent-frameworks/224-how-does-langchain-work.md) | 20 min | [link](https://outcomeschool.com/blog/how-does-langchain-work) |
-| 225 | [How does LangGraph work?](step-11-agentic-engineering-and-agent-frameworks/225-how-does-langgraph-work.md) | 22 min | [link](https://outcomeschool.com/blog/how-does-langgraph-work) |
-| 226 | [LangChain vs LangGraph vs LangSmith](step-11-agentic-engineering-and-agent-frameworks/226-langchain-vs-langgraph-vs-langsmith.md) | 14 min | [link](https://outcomeschool.com/blog/langchain-vs-langgraph-vs-langsmith) |
-| 227 | [How does Claude Code work?](step-11-agentic-engineering-and-agent-frameworks/227-how-does-claude-code-work.md) | 20 min | [link](https://outcomeschool.com/blog/how-does-claude-code-work) |
-| 228 | [How does Cursor work?](step-11-agentic-engineering-and-agent-frameworks/228-how-does-cursor-work.md) | 18 min | [link](https://outcomeschool.com/blog/how-does-cursor-work) |
+| 222 | [What is Harness Engineering?](step-11-agentic-engineering-and-agent-frameworks/222-harness-engineering-in-ai.md) | 12 min | [link](https://outcomeschool.com/blog/harness-engineering-in-ai) |
+| 223 | [What is Loop Engineering?](step-11-agentic-engineering-and-agent-frameworks/223-what-is-loop-engineering.md) | 21 min | [link](https://outcomeschool.com/blog/what-is-loop-engineering) |
+| 224 | [What is Graph Engineering?](step-11-agentic-engineering-and-agent-frameworks/224-what-is-graph-engineering.md) | 27 min | [link](https://outcomeschool.com/blog/what-is-graph-engineering) |
+| 225 | [AI Is Only as Good as Our Definition of Done](step-11-agentic-engineering-and-agent-frameworks/225-ai-is-only-as-good-as-our-definition-of-done.md) | 11 min | [link](https://outcomeschool.com/blog/ai-is-only-as-good-as-our-definition-of-done) |
+| 226 | [How does LangChain work?](step-11-agentic-engineering-and-agent-frameworks/226-how-does-langchain-work.md) | 20 min | [link](https://outcomeschool.com/blog/how-does-langchain-work) |
+| 227 | [How does LangGraph work?](step-11-agentic-engineering-and-agent-frameworks/227-how-does-langgraph-work.md) | 22 min | [link](https://outcomeschool.com/blog/how-does-langgraph-work) |
+| 228 | [LangChain vs LangGraph vs LangSmith](step-11-agentic-engineering-and-agent-frameworks/228-langchain-vs-langgraph-vs-langsmith.md) | 14 min | [link](https://outcomeschool.com/blog/langchain-vs-langgraph-vs-langsmith) |
+| 229 | [How does Claude Code work?](step-11-agentic-engineering-and-agent-frameworks/229-how-does-claude-code-work.md) | 20 min | [link](https://outcomeschool.com/blog/how-does-claude-code-work) |
+| 230 | [How does Cursor work?](step-11-agentic-engineering-and-agent-frameworks/230-how-does-cursor-work.md) | 18 min | [link](https://outcomeschool.com/blog/how-does-cursor-work) |
 
 ## Step 12: LLM Inference Engineering
 
 | # | Note | Read time | Original |
 |:-:|:--|:-:|:-:|
-| 229 | [LLM Inference Optimization](step-12-llm-inference-engineering/229-llm-inference-optimization.md) | 13 min | [link](https://outcomeschool.com/blog/llm-inference-optimization) |
-| 230 | [Prefill vs Decode: LLM Inference Optimization](step-12-llm-inference-engineering/230-prefill-vs-decode-llm-inference-optimization.md) | 35 min | [link](https://outcomeschool.com/blog/prefill-vs-decode-llm-inference-optimization) |
-| 231 | [What is Prefill-Decode Disaggregation in LLM Inference?](step-12-llm-inference-engineering/231-prefill-decode-disaggregation.md) | 22 min | [link](https://outcomeschool.com/blog/prefill-decode-disaggregation) |
-| 232 | [What is KV Cache in LLMs?](step-12-llm-inference-engineering/232-kv-cache-in-llms.md) | 12 min | [link](https://outcomeschool.com/blog/kv-cache-in-llms) |
-| 233 | [What is KV Cache Compression?](step-12-llm-inference-engineering/233-kv-cache-compression.md) | 21 min | [link](https://outcomeschool.com/blog/kv-cache-compression) |
-| 234 | [How does an LLM use GPU memory?](step-12-llm-inference-engineering/234-llm-gpu-memory.md) | 14 min | [link](https://outcomeschool.com/blog/llm-gpu-memory) |
-| 235 | [What is Paged Attention in LLMs?](step-12-llm-inference-engineering/235-paged-attention-in-llms.md) | 12 min | [link](https://outcomeschool.com/blog/paged-attention-in-llms) |
-| 236 | [What is Continuous Batching in LLMs?](step-12-llm-inference-engineering/236-continuous-batching-in-llms.md) | 20 min | [link](https://outcomeschool.com/blog/continuous-batching-in-llms) |
-| 237 | [What is Speculative Decoding?](step-12-llm-inference-engineering/237-speculative-decoding.md) | 20 min | [link](https://outcomeschool.com/blog/speculative-decoding) |
-| 238 | [What is N-gram Speculation in LLMs?](step-12-llm-inference-engineering/238-n-gram-speculation-in-llms.md) | 20 min | [link](https://outcomeschool.com/blog/n-gram-speculation-in-llms) |
-| 239 | [What is Medusa? Multi-Head Speculative Decoding Explained](step-12-llm-inference-engineering/239-decoding-medusa.md) | 11 min | [link](https://outcomeschool.com/blog/decoding-medusa) |
-| 240 | [What is EAGLE? Feature-Level Speculative Decoding Explained](step-12-llm-inference-engineering/240-decoding-eagle.md) | 9 min | [link](https://outcomeschool.com/blog/decoding-eagle) |
-| 241 | [Multi-Token Prediction (MTP)](step-12-llm-inference-engineering/241-multi-token-prediction-mtp.md) | 15 min | [link](https://outcomeschool.com/blog/multi-token-prediction-mtp) |
-| 242 | [How does Model Quantization work?](step-12-llm-inference-engineering/242-how-does-model-quantization-work.md) | 22 min | [link](https://outcomeschool.com/blog/how-does-model-quantization-work) |
-| 243 | [How does Model Pruning work?](step-12-llm-inference-engineering/243-model-pruning.md) | 14 min | [link](https://outcomeschool.com/blog/model-pruning) |
-| 244 | [How does GGUF work?](step-12-llm-inference-engineering/244-how-does-gguf-work.md) | 21 min | [link](https://outcomeschool.com/blog/how-does-gguf-work) |
-| 245 | [How does llama.cpp run LLMs on everyday hardware?](step-12-llm-inference-engineering/245-how-does-llama-cpp-run-llms-on-everyday-hardware.md) | 19 min | [link](https://outcomeschool.com/blog/how-does-llama-cpp-run-llms-on-everyday-hardware) |
-| 246 | [How does Ollama work?](step-12-llm-inference-engineering/246-how-does-ollama-work.md) | 18 min | [link](https://outcomeschool.com/blog/how-does-ollama-work) |
-| 247 | [How does vLLM work?](step-12-llm-inference-engineering/247-how-does-vllm-work.md) | 22 min | [link](https://outcomeschool.com/blog/how-does-vllm-work) |
-| 248 | [How does SGLang work?](step-12-llm-inference-engineering/248-how-does-sglang-work.md) | 25 min | [link](https://outcomeschool.com/blog/how-does-sglang-work) |
-| 249 | [How does TensorRT-LLM work?](step-12-llm-inference-engineering/249-how-does-tensorrt-llm-work.md) | 47 min | [link](https://outcomeschool.com/blog/how-does-tensorrt-llm-work) |
+| 231 | [LLM Inference Optimization](step-12-llm-inference-engineering/231-llm-inference-optimization.md) | 13 min | [link](https://outcomeschool.com/blog/llm-inference-optimization) |
+| 232 | [Prefill vs Decode: LLM Inference Optimization](step-12-llm-inference-engineering/232-prefill-vs-decode-llm-inference-optimization.md) | 35 min | [link](https://outcomeschool.com/blog/prefill-vs-decode-llm-inference-optimization) |
+| 233 | [What is Prefill-Decode Disaggregation in LLM Inference?](step-12-llm-inference-engineering/233-prefill-decode-disaggregation.md) | 22 min | [link](https://outcomeschool.com/blog/prefill-decode-disaggregation) |
+| 234 | [What is KV Cache in LLMs?](step-12-llm-inference-engineering/234-kv-cache-in-llms.md) | 12 min | [link](https://outcomeschool.com/blog/kv-cache-in-llms) |
+| 235 | [What is KV Cache Compression?](step-12-llm-inference-engineering/235-kv-cache-compression.md) | 21 min | [link](https://outcomeschool.com/blog/kv-cache-compression) |
+| 236 | [How does an LLM use GPU memory?](step-12-llm-inference-engineering/236-llm-gpu-memory.md) | 14 min | [link](https://outcomeschool.com/blog/llm-gpu-memory) |
+| 237 | [What is Paged Attention in LLMs?](step-12-llm-inference-engineering/237-paged-attention-in-llms.md) | 12 min | [link](https://outcomeschool.com/blog/paged-attention-in-llms) |
+| 238 | [What is Continuous Batching in LLMs?](step-12-llm-inference-engineering/238-continuous-batching-in-llms.md) | 20 min | [link](https://outcomeschool.com/blog/continuous-batching-in-llms) |
+| 239 | [What is Speculative Decoding?](step-12-llm-inference-engineering/239-speculative-decoding.md) | 20 min | [link](https://outcomeschool.com/blog/speculative-decoding) |
+| 240 | [What is N-gram Speculation in LLMs?](step-12-llm-inference-engineering/240-n-gram-speculation-in-llms.md) | 20 min | [link](https://outcomeschool.com/blog/n-gram-speculation-in-llms) |
+| 241 | [What is Medusa? Multi-Head Speculative Decoding Explained](step-12-llm-inference-engineering/241-decoding-medusa.md) | 11 min | [link](https://outcomeschool.com/blog/decoding-medusa) |
+| 242 | [What is EAGLE? Feature-Level Speculative Decoding Explained](step-12-llm-inference-engineering/242-decoding-eagle.md) | 9 min | [link](https://outcomeschool.com/blog/decoding-eagle) |
+| 243 | [Multi-Token Prediction (MTP)](step-12-llm-inference-engineering/243-multi-token-prediction-mtp.md) | 15 min | [link](https://outcomeschool.com/blog/multi-token-prediction-mtp) |
+| 244 | [How does Model Quantization work?](step-12-llm-inference-engineering/244-how-does-model-quantization-work.md) | 22 min | [link](https://outcomeschool.com/blog/how-does-model-quantization-work) |
+| 245 | [How does Model Pruning work?](step-12-llm-inference-engineering/245-model-pruning.md) | 14 min | [link](https://outcomeschool.com/blog/model-pruning) |
+| 246 | [How does GGUF work?](step-12-llm-inference-engineering/246-how-does-gguf-work.md) | 21 min | [link](https://outcomeschool.com/blog/how-does-gguf-work) |
+| 247 | [How does llama.cpp run LLMs on everyday hardware?](step-12-llm-inference-engineering/247-how-does-llama-cpp-run-llms-on-everyday-hardware.md) | 19 min | [link](https://outcomeschool.com/blog/how-does-llama-cpp-run-llms-on-everyday-hardware) |
+| 248 | [How does Ollama work?](step-12-llm-inference-engineering/248-how-does-ollama-work.md) | 18 min | [link](https://outcomeschool.com/blog/how-does-ollama-work) |
+| 249 | [How does vLLM work?](step-12-llm-inference-engineering/249-how-does-vllm-work.md) | 22 min | [link](https://outcomeschool.com/blog/how-does-vllm-work) |
+| 250 | [How does SGLang work?](step-12-llm-inference-engineering/250-how-does-sglang-work.md) | 25 min | [link](https://outcomeschool.com/blog/how-does-sglang-work) |
+| 251 | [How does TensorRT-LLM work?](step-12-llm-inference-engineering/251-how-does-tensorrt-llm-work.md) | 47 min | [link](https://outcomeschool.com/blog/how-does-tensorrt-llm-work) |
 
 ## Step 13: Evaluation and Observability
 
 | # | Note | Read time | Original |
 |:-:|:--|:-:|:-:|
-| 250 | [What is LLM Evaluation? Metrics, Benchmarks, and Methods Explained](step-13-evaluation-and-observability/250-llm-evaluation.md) | 20 min | [link](https://outcomeschool.com/blog/llm-evaluation) |
-| 251 | [What is perplexity in a language model?](step-13-evaluation-and-observability/251-perplexity-in-language-models.md) | 9 min | [link](https://outcomeschool.com/blog/perplexity-in-language-models) |
-| 252 | [What is LLM as a Judge?](step-13-evaluation-and-observability/252-llm-as-a-judge.md) | 20 min | [link](https://outcomeschool.com/blog/llm-as-a-judge) |
-| 253 | [How do you evaluate a RAG system?](step-13-evaluation-and-observability/253-rag-evaluation.md) | 16 min | [link](https://outcomeschool.com/blog/rag-evaluation) |
-| 254 | [How to Evaluate AI Agents? Metrics, Methods, and Best Practices](step-13-evaluation-and-observability/254-ai-agent-evaluation.md) | 22 min | [link](https://outcomeschool.com/blog/ai-agent-evaluation) |
-| 255 | [What is AI Agent Observability? Traces, Spans, and Metrics Explained](step-13-evaluation-and-observability/255-ai-agent-observability.md) | 21 min | [link](https://outcomeschool.com/blog/ai-agent-observability) |
+| 252 | [What is LLM Evaluation? Metrics, Benchmarks, and Methods Explained](step-13-evaluation-and-observability/252-llm-evaluation.md) | 20 min | [link](https://outcomeschool.com/blog/llm-evaluation) |
+| 253 | [What is perplexity in a language model?](step-13-evaluation-and-observability/253-perplexity-in-language-models.md) | 9 min | [link](https://outcomeschool.com/blog/perplexity-in-language-models) |
+| 254 | [What is LLM as a Judge?](step-13-evaluation-and-observability/254-llm-as-a-judge.md) | 20 min | [link](https://outcomeschool.com/blog/llm-as-a-judge) |
+| 255 | [How do you evaluate a RAG system?](step-13-evaluation-and-observability/255-rag-evaluation.md) | 16 min | [link](https://outcomeschool.com/blog/rag-evaluation) |
+| 256 | [How to Evaluate AI Agents? Metrics, Methods, and Best Practices](step-13-evaluation-and-observability/256-ai-agent-evaluation.md) | 22 min | [link](https://outcomeschool.com/blog/ai-agent-evaluation) |
+| 257 | [What is AI Agent Observability? Traces, Spans, and Metrics Explained](step-13-evaluation-and-observability/257-ai-agent-observability.md) | 21 min | [link](https://outcomeschool.com/blog/ai-agent-observability) |
 
 ## Step 14: AI Safety and Security
 
 | # | Note | Read time | Original |
 |:-:|:--|:-:|:-:|
-| 256 | [How do LLM Guardrails work?](step-14-ai-safety-and-security/256-how-do-llm-guardrails-work.md) | 14 min | [link](https://outcomeschool.com/blog/how-do-llm-guardrails-work) |
-| 257 | [What is Prompt Injection in LLMs and How Do We Defend Against It?](step-14-ai-safety-and-security/257-prompt-injection-in-llms.md) | 34 min | [link](https://outcomeschool.com/blog/prompt-injection-in-llms) |
-| 258 | [What is jailbreaking in LLMs?](step-14-ai-safety-and-security/258-jailbreaking-in-llms.md) | 18 min | [link](https://outcomeschool.com/blog/jailbreaking-in-llms) |
-| 259 | [How do we secure AI Agents? Tool Poisoning, Sandboxing, and Least Privilege Explained](step-14-ai-safety-and-security/259-ai-agent-security.md) | 17 min | [link](https://outcomeschool.com/blog/ai-agent-security) |
-| 260 | [What is data poisoning in AI?](step-14-ai-safety-and-security/260-data-poisoning.md) | 16 min | [link](https://outcomeschool.com/blog/data-poisoning) |
-| 261 | [How does LLM Watermarking work?](step-14-ai-safety-and-security/261-how-does-llm-watermarking-work.md) | 24 min | [link](https://outcomeschool.com/blog/how-does-llm-watermarking-work) |
+| 258 | [How do LLM Guardrails work?](step-14-ai-safety-and-security/258-how-do-llm-guardrails-work.md) | 14 min | [link](https://outcomeschool.com/blog/how-do-llm-guardrails-work) |
+| 259 | [What is Prompt Injection in LLMs and How Do We Defend Against It?](step-14-ai-safety-and-security/259-prompt-injection-in-llms.md) | 34 min | [link](https://outcomeschool.com/blog/prompt-injection-in-llms) |
+| 260 | [What is jailbreaking in LLMs?](step-14-ai-safety-and-security/260-jailbreaking-in-llms.md) | 18 min | [link](https://outcomeschool.com/blog/jailbreaking-in-llms) |
+| 261 | [How do we secure AI Agents? Tool Poisoning, Sandboxing, and Least Privilege Explained](step-14-ai-safety-and-security/261-ai-agent-security.md) | 17 min | [link](https://outcomeschool.com/blog/ai-agent-security) |
+| 262 | [What is data poisoning in AI?](step-14-ai-safety-and-security/262-data-poisoning.md) | 16 min | [link](https://outcomeschool.com/blog/data-poisoning) |
+| 263 | [How does LLM Watermarking work?](step-14-ai-safety-and-security/263-how-does-llm-watermarking-work.md) | 24 min | [link](https://outcomeschool.com/blog/how-does-llm-watermarking-work) |
 
 ## Step 15: Multimodal AI and Generative Models
 
 | # | Note | Read time | Original |
 |:-:|:--|:-:|:-:|
-| 262 | [What is Multimodal AI?](step-15-multimodal-ai-and-generative-models/262-multimodal-ai.md) | 15 min | [link](https://outcomeschool.com/blog/multimodal-ai) |
-| 263 | [What is a Vision Transformer (ViT)?](step-15-multimodal-ai-and-generative-models/263-decoding-vision-transformer-vit.md) | 15 min | [link](https://outcomeschool.com/blog/decoding-vision-transformer-vit) |
-| 264 | [How do Image Embeddings work?](step-15-multimodal-ai-and-generative-models/264-how-do-image-embeddings-work.md) | 16 min | [link](https://outcomeschool.com/blog/how-do-image-embeddings-work) |
-| 265 | [How does CLIP work? Connecting Images and Text](step-15-multimodal-ai-and-generative-models/265-contrastive-language-image-pretraining-clip.md) | 14 min | [link](https://outcomeschool.com/blog/contrastive-language-image-pretraining-clip) |
-| 266 | [How does a Vision-Language Model (VLM) work?](step-15-multimodal-ai-and-generative-models/266-vision-language-model-vlm.md) | 16 min | [link](https://outcomeschool.com/blog/vision-language-model-vlm) |
-| 267 | [What are Vision-Language-Action (VLA) Models and How Do They Work?](step-15-multimodal-ai-and-generative-models/267-vision-language-action-model-vla.md) | 15 min | [link](https://outcomeschool.com/blog/vision-language-action-model-vla) |
-| 268 | [What are Diffusion Models and How Do They Generate Images?](step-15-multimodal-ai-and-generative-models/268-diffusion-models.md) | 18 min | [link](https://outcomeschool.com/blog/diffusion-models) |
-| 269 | [How does flow matching train a generative model?](step-15-multimodal-ai-and-generative-models/269-flow-matching.md) | 17 min | [link](https://outcomeschool.com/blog/flow-matching) |
-| 270 | [How does text-to-video generation work?](step-15-multimodal-ai-and-generative-models/270-text-to-video-generation.md) | 17 min | [link](https://outcomeschool.com/blog/text-to-video-generation) |
-| 271 | [What are Generative Adversarial Networks (GANs)?](step-15-multimodal-ai-and-generative-models/271-generative-adversarial-networks.md) | 18 min | [link](https://outcomeschool.com/blog/generative-adversarial-networks) |
-| 272 | [What are Variational Autoencoders (VAEs)?](step-15-multimodal-ai-and-generative-models/272-variational-autoencoders.md) | 19 min | [link](https://outcomeschool.com/blog/variational-autoencoders) |
-| 273 | [How does Super-Resolution work?](step-15-multimodal-ai-and-generative-models/273-super-resolution.md) | 12 min | [link](https://outcomeschool.com/blog/super-resolution) |
-| 274 | [How does NeRF (Neural Radiance Fields) work?](step-15-multimodal-ai-and-generative-models/274-neural-radiance-fields-nerf.md) | 17 min | [link](https://outcomeschool.com/blog/neural-radiance-fields-nerf) |
-| 275 | [How does deepfake detection spot AI-generated video?](step-15-multimodal-ai-and-generative-models/275-deepfake-detection.md) | 16 min | [link](https://outcomeschool.com/blog/deepfake-detection) |
+| 264 | [What is Multimodal AI?](step-15-multimodal-ai-and-generative-models/264-multimodal-ai.md) | 15 min | [link](https://outcomeschool.com/blog/multimodal-ai) |
+| 265 | [What is a Vision Transformer (ViT)?](step-15-multimodal-ai-and-generative-models/265-decoding-vision-transformer-vit.md) | 15 min | [link](https://outcomeschool.com/blog/decoding-vision-transformer-vit) |
+| 266 | [How do Image Embeddings work?](step-15-multimodal-ai-and-generative-models/266-how-do-image-embeddings-work.md) | 16 min | [link](https://outcomeschool.com/blog/how-do-image-embeddings-work) |
+| 267 | [How does CLIP work? Connecting Images and Text](step-15-multimodal-ai-and-generative-models/267-contrastive-language-image-pretraining-clip.md) | 14 min | [link](https://outcomeschool.com/blog/contrastive-language-image-pretraining-clip) |
+| 268 | [How does a Vision-Language Model (VLM) work?](step-15-multimodal-ai-and-generative-models/268-vision-language-model-vlm.md) | 16 min | [link](https://outcomeschool.com/blog/vision-language-model-vlm) |
+| 269 | [What are Vision-Language-Action (VLA) Models and How Do They Work?](step-15-multimodal-ai-and-generative-models/269-vision-language-action-model-vla.md) | 15 min | [link](https://outcomeschool.com/blog/vision-language-action-model-vla) |
+| 270 | [What are Diffusion Models and How Do They Generate Images?](step-15-multimodal-ai-and-generative-models/270-diffusion-models.md) | 18 min | [link](https://outcomeschool.com/blog/diffusion-models) |
+| 271 | [How does flow matching train a generative model?](step-15-multimodal-ai-and-generative-models/271-flow-matching.md) | 17 min | [link](https://outcomeschool.com/blog/flow-matching) |
+| 272 | [How does text-to-video generation work?](step-15-multimodal-ai-and-generative-models/272-text-to-video-generation.md) | 17 min | [link](https://outcomeschool.com/blog/text-to-video-generation) |
+| 273 | [What are Generative Adversarial Networks (GANs)?](step-15-multimodal-ai-and-generative-models/273-generative-adversarial-networks.md) | 18 min | [link](https://outcomeschool.com/blog/generative-adversarial-networks) |
+| 274 | [What are Variational Autoencoders (VAEs)?](step-15-multimodal-ai-and-generative-models/274-variational-autoencoders.md) | 19 min | [link](https://outcomeschool.com/blog/variational-autoencoders) |
+| 275 | [How does Super-Resolution work?](step-15-multimodal-ai-and-generative-models/275-super-resolution.md) | 12 min | [link](https://outcomeschool.com/blog/super-resolution) |
+| 276 | [How does NeRF (Neural Radiance Fields) work?](step-15-multimodal-ai-and-generative-models/276-neural-radiance-fields-nerf.md) | 17 min | [link](https://outcomeschool.com/blog/neural-radiance-fields-nerf) |
+| 277 | [How does deepfake detection spot AI-generated video?](step-15-multimodal-ai-and-generative-models/277-deepfake-detection.md) | 16 min | [link](https://outcomeschool.com/blog/deepfake-detection) |
 
 ## Step 16: AI Infrastructure, Deployment, and System Design
 
 | # | Note | Read time | Original |
 |:-:|:--|:-:|:-:|
-| 276 | [How does a GPU work for Deep Learning?](step-16-ai-infrastructure-deployment-and-system-design/276-how-does-a-gpu-work-for-deep-learning.md) | 24 min | [link](https://outcomeschool.com/blog/how-does-a-gpu-work-for-deep-learning) |
-| 277 | [How do CUDA Kernels work?](step-16-ai-infrastructure-deployment-and-system-design/277-how-do-cuda-kernels-work.md) | 23 min | [link](https://outcomeschool.com/blog/how-do-cuda-kernels-work) |
-| 278 | [How does a Google TPU work?](step-16-ai-infrastructure-deployment-and-system-design/278-how-does-a-google-tpu-work.md) | 16 min | [link](https://outcomeschool.com/blog/how-does-a-google-tpu-work) |
-| 279 | [How does an LPU work?](step-16-ai-infrastructure-deployment-and-system-design/279-how-does-an-lpu-work.md) | 26 min | [link](https://outcomeschool.com/blog/how-does-an-lpu-work) |
-| 280 | [How does an NPU work?](step-16-ai-infrastructure-deployment-and-system-design/280-neural-processing-unit-npu.md) | 16 min | [link](https://outcomeschool.com/blog/neural-processing-unit-npu) |
-| 281 | [How does distributed training work?](step-16-ai-infrastructure-deployment-and-system-design/281-distributed-training.md) | 19 min | [link](https://outcomeschool.com/blog/distributed-training) |
-| 282 | [How does Mixed Precision Training work?](step-16-ai-infrastructure-deployment-and-system-design/282-mixed-precision-training.md) | 16 min | [link](https://outcomeschool.com/blog/mixed-precision-training) |
-| 283 | [How does Gradient Checkpointing trade compute for memory?](step-16-ai-infrastructure-deployment-and-system-design/283-gradient-checkpointing.md) | 14 min | [link](https://outcomeschool.com/blog/gradient-checkpointing) |
-| 284 | [Cloud vs On-device Model Deployment](step-16-ai-infrastructure-deployment-and-system-design/284-cloud-vs-on-device-model-deployment.md) | 29 min | [link](https://outcomeschool.com/blog/cloud-vs-on-device-model-deployment) |
-| 285 | [How does Federated Learning train without raw data?](step-16-ai-infrastructure-deployment-and-system-design/285-federated-learning.md) | 13 min | [link](https://outcomeschool.com/blog/federated-learning) |
-| 286 | [How does Model Serving work?](step-16-ai-infrastructure-deployment-and-system-design/286-model-serving.md) | 17 min | [link](https://outcomeschool.com/blog/model-serving) |
-| 287 | [How does a Model Registry work?](step-16-ai-infrastructure-deployment-and-system-design/287-model-registry.md) | 15 min | [link](https://outcomeschool.com/blog/model-registry) |
-| 288 | [How does a feature store work?](step-16-ai-infrastructure-deployment-and-system-design/288-feature-store.md) | 15 min | [link](https://outcomeschool.com/blog/feature-store) |
-| 289 | [How do data drift and concept drift differ?](step-16-ai-infrastructure-deployment-and-system-design/289-data-drift-vs-concept-drift.md) | 12 min | [link](https://outcomeschool.com/blog/data-drift-vs-concept-drift) |
-| 290 | [How does shadow deployment work?](step-16-ai-infrastructure-deployment-and-system-design/290-shadow-deployment.md) | 12 min | [link](https://outcomeschool.com/blog/shadow-deployment) |
-| 291 | [How do LLMOps and MLOps differ?](step-16-ai-infrastructure-deployment-and-system-design/291-llmops-vs-mlops.md) | 15 min | [link](https://outcomeschool.com/blog/llmops-vs-mlops) |
-| 292 | [Android TensorFlow Lite Machine Learning Example](step-16-ai-infrastructure-deployment-and-system-design/292-android-tensorflow-lite-machine-learning-example.md) | 3 min | [link](https://outcomeschool.com/blog/android-tensorflow-lite-machine-learning-example) |
-| 293 | [What is LLM Routing? How to Send Each Query to the Right LLM](step-16-ai-infrastructure-deployment-and-system-design/293-llm-routing.md) | 16 min | [link](https://outcomeschool.com/blog/llm-routing) |
-| 294 | [How does an LLM Gateway work?](step-16-ai-infrastructure-deployment-and-system-design/294-llm-gateway.md) | 17 min | [link](https://outcomeschool.com/blog/llm-gateway) |
-| 295 | [How to Deploy an LLM in Production?](step-16-ai-infrastructure-deployment-and-system-design/295-llm-deployment-in-production.md) | 13 min | [link](https://outcomeschool.com/blog/llm-deployment-in-production) |
-| 296 | [Design a Real-Time Voice AI Agent](step-16-ai-infrastructure-deployment-and-system-design/296-design-a-real-time-voice-ai-agent.md) | 68 min | [link](https://outcomeschool.com/blog/design-a-real-time-voice-ai-agent) |
-| 297 | [What is turn-taking in a voice AI agent?](step-16-ai-infrastructure-deployment-and-system-design/297-what-is-turn-taking-in-a-voice-ai-agent.md) | 17 min | [link](https://outcomeschool.com/blog/what-is-turn-taking-in-a-voice-ai-agent) |
-| 298 | [How does endpointing decide when the user has finished speaking?](step-16-ai-infrastructure-deployment-and-system-design/298-endpointing-in-voice-agents.md) | 17 min | [link](https://outcomeschool.com/blog/endpointing-in-voice-agents) |
-| 299 | [How do silence-based and model-based turn detection differ?](step-16-ai-infrastructure-deployment-and-system-design/299-silence-vs-model-based-turn-detection.md) | 17 min | [link](https://outcomeschool.com/blog/silence-vs-model-based-turn-detection) |
-| 300 | [How does Voice Activity Projection (VAP) predict who speaks next?](step-16-ai-infrastructure-deployment-and-system-design/300-voice-activity-projection-vap.md) | 19 min | [link](https://outcomeschool.com/blog/voice-activity-projection-vap) |
-| 301 | [How do you train a turn detection model on conversation data?](step-16-ai-infrastructure-deployment-and-system-design/301-turn-detection-model-training.md) | 19 min | [link](https://outcomeschool.com/blog/turn-detection-model-training) |
-| 302 | [How does dynamic endpointing adapt to how fast a user talks?](step-16-ai-infrastructure-deployment-and-system-design/302-dynamic-endpointing.md) | 17 min | [link](https://outcomeschool.com/blog/dynamic-endpointing) |
-| 303 | [How does a voice agent handle long pauses when the user is thinking?](step-16-ai-infrastructure-deployment-and-system-design/303-long-pauses-in-voice-agents.md) | 17 min | [link](https://outcomeschool.com/blog/long-pauses-in-voice-agents) |
-| 304 | [How does a voice agent know a phone number or email is not finished yet?](step-16-ai-infrastructure-deployment-and-system-design/304-unfinished-input-in-voice-agents.md) | 17 min | [link](https://outcomeschool.com/blog/unfinished-input-in-voice-agents) |
-| 305 | [Why does a voice agent cut people off mid-sentence?](step-16-ai-infrastructure-deployment-and-system-design/305-voice-agents-cutting-users-off.md) | 15 min | [link](https://outcomeschool.com/blog/voice-agents-cutting-users-off) |
-| 306 | [What is barge-in in a voice AI agent?](step-16-ai-infrastructure-deployment-and-system-design/306-what-is-barge-in-in-a-voice-ai-agent.md) | 17 min | [link](https://outcomeschool.com/blog/what-is-barge-in-in-a-voice-ai-agent) |
-| 307 | [Cascaded vs Speech-to-Speech: How to choose the right voice agent architecture?](step-16-ai-infrastructure-deployment-and-system-design/307-cascaded-vs-speech-to-speech.md) | 16 min | [link](https://outcomeschool.com/blog/cascaded-vs-speech-to-speech) |
-| 308 | [How do half-duplex and full-duplex voice agents differ?](step-16-ai-infrastructure-deployment-and-system-design/308-half-duplex-vs-full-duplex-voice-agents.md) | 16 min | [link](https://outcomeschool.com/blog/half-duplex-vs-full-duplex-voice-agents) |
-| 309 | [How does a voice agent tell a real interruption from a cough or background noise?](step-16-ai-infrastructure-deployment-and-system-design/309-interruption-vs-background-noise.md) | 16 min | [link](https://outcomeschool.com/blog/interruption-vs-background-noise) |
-| 310 | [What are backchannels, and why should "mm-hmm" not stop the agent?](step-16-ai-infrastructure-deployment-and-system-design/310-backchannels-in-voice-agents.md) | 16 min | [link](https://outcomeschool.com/blog/backchannels-in-voice-agents) |
-| 311 | [How does a voice agent stop speaking instantly when interrupted?](step-16-ai-infrastructure-deployment-and-system-design/311-stopping-speech-on-interruption.md) | 17 min | [link](https://outcomeschool.com/blog/stopping-speech-on-interruption) |
-| 312 | [Why does TTS audio buffering make interruptions slow?](step-16-ai-infrastructure-deployment-and-system-design/312-tts-audio-buffering.md) | 17 min | [link](https://outcomeschool.com/blog/tts-audio-buffering) |
-| 313 | [How does a voice agent truncate its memory to only what the user actually heard?](step-16-ai-infrastructure-deployment-and-system-design/313-truncating-context-on-interruption.md) | 17 min | [link](https://outcomeschool.com/blog/truncating-context-on-interruption) |
-| 314 | [How does a voice agent recover from a false interruption?](step-16-ai-infrastructure-deployment-and-system-design/314-false-interruption-recovery.md) | 15 min | [link](https://outcomeschool.com/blog/false-interruption-recovery) |
-| 315 | [How does a voice agent handle the user and agent talking at the same time?](step-16-ai-infrastructure-deployment-and-system-design/315-overlapping-speech-in-voice-agents.md) | 17 min | [link](https://outcomeschool.com/blog/overlapping-speech-in-voice-agents) |
-| 316 | [How does a voice agent add its own backchannels like "okay" and "got it"?](step-16-ai-infrastructure-deployment-and-system-design/316-agent-side-backchannels.md) | 16 min | [link](https://outcomeschool.com/blog/agent-side-backchannels) |
-| 317 | [How does a full-duplex model learn to stay silent?](step-16-ai-infrastructure-deployment-and-system-design/317-silence-in-full-duplex-models.md) | 17 min | [link](https://outcomeschool.com/blog/silence-in-full-duplex-models) |
-| 318 | [How do speech models predict backchannels like "mm-hmm"?](step-16-ai-infrastructure-deployment-and-system-design/318-backchannel-prediction.md) | 17 min | [link](https://outcomeschool.com/blog/backchannel-prediction) |
-| 319 | [How does GRPO reinforcement learning improve a full-duplex speech model?](step-16-ai-infrastructure-deployment-and-system-design/319-grpo-for-full-duplex-speech-models.md) | 17 min | [link](https://outcomeschool.com/blog/grpo-for-full-duplex-speech-models) |
-| 320 | [How do you benchmark a full-duplex speech model?](step-16-ai-infrastructure-deployment-and-system-design/320-full-duplex-model-benchmarks.md) | 16 min | [link](https://outcomeschool.com/blog/full-duplex-model-benchmarks) |
-| 321 | [How do you build a latency budget for a voice AI agent?](step-16-ai-infrastructure-deployment-and-system-design/321-voice-agent-latency-budget.md) | 17 min | [link](https://outcomeschool.com/blog/voice-agent-latency-budget) |
-| 322 | [How does the voice-to-voice latency of a voice agent get measured?](step-16-ai-infrastructure-deployment-and-system-design/322-voice-to-voice-latency.md) | 17 min | [link](https://outcomeschool.com/blog/voice-to-voice-latency) |
-| 323 | [Why does the time-to-first-audio matter more than total response time?](step-16-ai-infrastructure-deployment-and-system-design/323-time-to-first-audio.md) | 14 min | [link](https://outcomeschool.com/blog/time-to-first-audio) |
-| 324 | [How does sentence chunking feed LLM output into TTS faster?](step-16-ai-infrastructure-deployment-and-system-design/324-sentence-chunking-for-tts.md) | 18 min | [link](https://outcomeschool.com/blog/sentence-chunking-for-tts) |
-| 325 | [How does a TTS model start speaking before the full sentence arrives?](step-16-ai-infrastructure-deployment-and-system-design/325-streaming-tts.md) | 17 min | [link](https://outcomeschool.com/blog/streaming-tts) |
-| 326 | [How does speculative LLM generation start replying before the user finishes?](step-16-ai-infrastructure-deployment-and-system-design/326-speculative-generation-in-voice-agents.md) | 16 min | [link](https://outcomeschool.com/blog/speculative-generation-in-voice-agents) |
-| 327 | [How do filler phrases hide latency in a voice agent?](step-16-ai-infrastructure-deployment-and-system-design/327-filler-phrases-in-voice-agents.md) | 16 min | [link](https://outcomeschool.com/blog/filler-phrases-in-voice-agents) |
-| 328 | [How does a voice agent hide the delay of a slow tool call?](step-16-ai-infrastructure-deployment-and-system-design/328-slow-tool-calls-in-voice-agents.md) | 17 min | [link](https://outcomeschool.com/blog/slow-tool-calls-in-voice-agents) |
-| 329 | [What are audio frames and chunk sizes in a real-time voice pipeline?](step-16-ai-infrastructure-deployment-and-system-design/329-audio-frames-and-chunk-sizes.md) | 16 min | [link](https://outcomeschool.com/blog/audio-frames-and-chunk-sizes) |
-| 330 | [Why do sample rates like 8 kHz, 16 kHz, and 24 kHz matter for voice agents?](step-16-ai-infrastructure-deployment-and-system-design/330-sample-rates-for-voice-agents.md) | 17 min | [link](https://outcomeschool.com/blog/sample-rates-for-voice-agents) |
-| 331 | [How do WebRTC and WebSocket differ for voice AI agents?](step-16-ai-infrastructure-deployment-and-system-design/331-webrtc-vs-websocket-for-voice-ai.md) | 16 min | [link](https://outcomeschool.com/blog/webrtc-vs-websocket-for-voice-ai) |
-| 332 | [How does the Opus codec compress voice for real-time calls?](step-16-ai-infrastructure-deployment-and-system-design/332-opus-codec.md) | 16 min | [link](https://outcomeschool.com/blog/opus-codec) |
-| 333 | [How does a jitter buffer keep voice audio smooth over a bad network?](step-16-ai-infrastructure-deployment-and-system-design/333-jitter-buffer.md) | 16 min | [link](https://outcomeschool.com/blog/jitter-buffer) |
-| 334 | [How does packet loss concealment hide missing audio?](step-16-ai-infrastructure-deployment-and-system-design/334-packet-loss-concealment.md) | 17 min | [link](https://outcomeschool.com/blog/packet-loss-concealment) |
-| 335 | [How does a voice AI agent answer a phone call?](step-16-ai-infrastructure-deployment-and-system-design/335-phone-calls-in-voice-agents.md) | 17 min | [link](https://outcomeschool.com/blog/phone-calls-in-voice-agents) |
-| 336 | [How do SIP and RTP carry a phone call to a voice agent?](step-16-ai-infrastructure-deployment-and-system-design/336-sip-and-rtp.md) | 16 min | [link](https://outcomeschool.com/blog/sip-and-rtp) |
-| 337 | [Why does phone audio make speech recognition worse?](step-16-ai-infrastructure-deployment-and-system-design/337-phone-audio-and-speech-recognition.md) | 17 min | [link](https://outcomeschool.com/blog/phone-audio-and-speech-recognition) |
-| 338 | [How does DTMF keypad input work in a voice agent?](step-16-ai-infrastructure-deployment-and-system-design/338-dtmf-in-voice-agents.md) | 16 min | [link](https://outcomeschool.com/blog/dtmf-in-voice-agents) |
-| 339 | [How does voicemail and answering machine detection work?](step-16-ai-infrastructure-deployment-and-system-design/339-answering-machine-detection.md) | 16 min | [link](https://outcomeschool.com/blog/answering-machine-detection) |
-| 340 | [How does an outbound calling voice agent work?](step-16-ai-infrastructure-deployment-and-system-design/340-outbound-calling-voice-agent.md) | 16 min | [link](https://outcomeschool.com/blog/outbound-calling-voice-agent) |
-| 341 | [How does a voice agent transfer a call to a human with context?](step-16-ai-infrastructure-deployment-and-system-design/341-call-transfer-with-context.md) | 18 min | [link](https://outcomeschool.com/blog/call-transfer-with-context) |
-| 342 | [How do you write a system prompt for a voice agent, not a chat bot?](step-16-ai-infrastructure-deployment-and-system-design/342-voice-agent-system-prompt.md) | 17 min | [link](https://outcomeschool.com/blog/voice-agent-system-prompt) |
-| 343 | [How does function calling work in a voice AI agent?](step-16-ai-infrastructure-deployment-and-system-design/343-function-calling-in-voice-agents.md) | 17 min | [link](https://outcomeschool.com/blog/function-calling-in-voice-agents) |
-| 344 | [How does a voice agent handle structured inputs like dates, numbers, and addresses?](step-16-ai-infrastructure-deployment-and-system-design/344-structured-inputs-in-voice-agents.md) | 17 min | [link](https://outcomeschool.com/blog/structured-inputs-in-voice-agents) |
-| 345 | [How does a voice agent confirm and correct misheard information?](step-16-ai-infrastructure-deployment-and-system-design/345-confirm-and-correct-in-voice-agents.md) | 18 min | [link](https://outcomeschool.com/blog/confirm-and-correct-in-voice-agents) |
-| 346 | [How does a voice agent manage conversation state across a long call?](step-16-ai-infrastructure-deployment-and-system-design/346-conversation-state-in-voice-agents.md) | 17 min | [link](https://outcomeschool.com/blog/conversation-state-in-voice-agents) |
-| 347 | [How do multi-agent handoffs work in a voice AI system?](step-16-ai-infrastructure-deployment-and-system-design/347-multi-agent-handoffs-in-voice-ai.md) | 17 min | [link](https://outcomeschool.com/blog/multi-agent-handoffs-in-voice-ai) |
-| 348 | [How does a voice agent decide when to end the call?](step-16-ai-infrastructure-deployment-and-system-design/348-call-ending-in-voice-agents.md) | 17 min | [link](https://outcomeschool.com/blog/call-ending-in-voice-agents) |
-| 349 | [How does SSML control how a voice agent speaks?](step-16-ai-infrastructure-deployment-and-system-design/349-speech-synthesis-markup-language-ssml.md) | 18 min | [link](https://outcomeschool.com/blog/speech-synthesis-markup-language-ssml) |
-| 350 | [How do pronunciation dictionaries fix how TTS says names and brands?](step-16-ai-infrastructure-deployment-and-system-design/350-pronunciation-dictionaries-for-tts.md) | 16 min | [link](https://outcomeschool.com/blog/pronunciation-dictionaries-for-tts) |
-| 351 | [How does a TTS model control emotion, speed, and style from a text prompt?](step-16-ai-infrastructure-deployment-and-system-design/351-tts-emotion-and-style-control.md) | 16 min | [link](https://outcomeschool.com/blog/tts-emotion-and-style-control) |
-| 352 | [How do you fine-tune a TTS model on a new voice?](step-16-ai-infrastructure-deployment-and-system-design/352-tts-voice-fine-tuning.md) | 16 min | [link](https://outcomeschool.com/blog/tts-voice-fine-tuning) |
-| 353 | [How does preference optimization (DPO) fix TTS mistakes?](step-16-ai-infrastructure-deployment-and-system-design/353-dpo-for-tts.md) | 16 min | [link](https://outcomeschool.com/blog/dpo-for-tts) |
-| 354 | [How does an ASR model produce partial and final transcripts?](step-16-ai-infrastructure-deployment-and-system-design/354-partial-and-final-transcripts.md) | 15 min | [link](https://outcomeschool.com/blog/partial-and-final-transcripts) |
-| 355 | [How does keyword boosting help ASR recognize domain words?](step-16-ai-infrastructure-deployment-and-system-design/355-keyword-boosting-in-asr.md) | 17 min | [link](https://outcomeschool.com/blog/keyword-boosting-in-asr) |
-| 356 | [How does contextual biasing teach ASR to recognize rare words?](step-16-ai-infrastructure-deployment-and-system-design/356-contextual-biasing-in-asr.md) | 17 min | [link](https://outcomeschool.com/blog/contextual-biasing-in-asr) |
-| 357 | [How do you fine-tune an ASR model on a new domain or accent?](step-16-ai-infrastructure-deployment-and-system-design/357-asr-fine-tuning.md) | 17 min | [link](https://outcomeschool.com/blog/asr-fine-tuning) |
-| 358 | [How does chunked attention make a speech encoder stream?](step-16-ai-infrastructure-deployment-and-system-design/358-chunked-attention-in-speech-encoders.md) | 19 min | [link](https://outcomeschool.com/blog/chunked-attention-in-speech-encoders) |
-| 359 | [How does the Token-and-Duration Transducer (TDT) speed up speech recognition?](step-16-ai-infrastructure-deployment-and-system-design/359-token-and-duration-transducer-tdt.md) | 16 min | [link](https://outcomeschool.com/blog/token-and-duration-transducer-tdt) |
-| 360 | [What is a Spoken Language Model?](step-16-ai-infrastructure-deployment-and-system-design/360-spoken-language-model.md) | 15 min | [link](https://outcomeschool.com/blog/spoken-language-model) |
-| 361 | [How does an LLM learn to understand speech with an audio encoder and adapter?](step-16-ai-infrastructure-deployment-and-system-design/361-audio-encoder-and-adapter.md) | 16 min | [link](https://outcomeschool.com/blog/audio-encoder-and-adapter) |
-| 362 | [Why do speech LLMs lose reasoning ability compared to text LLMs?](step-16-ai-infrastructure-deployment-and-system-design/362-speech-llm-reasoning-gap.md) | 16 min | [link](https://outcomeschool.com/blog/speech-llm-reasoning-gap) |
-| 363 | [Why do low frame-rate codecs make speech LLMs faster?](step-16-ai-infrastructure-deployment-and-system-design/363-low-frame-rate-codecs.md) | 14 min | [link](https://outcomeschool.com/blog/low-frame-rate-codecs) |
-| 364 | [How does finite scalar quantization (FSQ) work for speech tokens?](step-16-ai-infrastructure-deployment-and-system-design/364-finite-scalar-quantization-fsq.md) | 16 min | [link](https://outcomeschool.com/blog/finite-scalar-quantization-fsq) |
-| 365 | [How does a streaming codec decode audio with low latency?](step-16-ai-infrastructure-deployment-and-system-design/365-streaming-audio-codecs.md) | 16 min | [link](https://outcomeschool.com/blog/streaming-audio-codecs) |
-| 366 | [How do you build training data for a speech-to-speech model?](step-16-ai-infrastructure-deployment-and-system-design/366-speech-to-speech-training-data.md) | 15 min | [link](https://outcomeschool.com/blog/speech-to-speech-training-data) |
-| 367 | [How does a voice agent handle accents and noisy environments?](step-16-ai-infrastructure-deployment-and-system-design/367-accents-and-noise-in-voice-agents.md) | 16 min | [link](https://outcomeschool.com/blog/accents-and-noise-in-voice-agents) |
-| 368 | [How does a voice agent detect and switch the user's language mid-call?](step-16-ai-infrastructure-deployment-and-system-design/368-language-switching-in-voice-agents.md) | 16 min | [link](https://outcomeschool.com/blog/language-switching-in-voice-agents) |
-| 369 | [How does a voice agent match its tone and emotion to the user?](step-16-ai-infrastructure-deployment-and-system-design/369-emotion-matching-in-voice-agents.md) | 18 min | [link](https://outcomeschool.com/blog/emotion-matching-in-voice-agents) |
-| 370 | [How do you evaluate a voice AI agent?](step-16-ai-infrastructure-deployment-and-system-design/370-voice-agent-evaluation.md) | 17 min | [link](https://outcomeschool.com/blog/voice-agent-evaluation) |
-| 371 | [How do simulated callers test a voice agent automatically?](step-16-ai-infrastructure-deployment-and-system-design/371-simulated-caller-testing.md) | 17 min | [link](https://outcomeschool.com/blog/simulated-caller-testing) |
-| 372 | [What metrics matter for a production voice agent?](step-16-ai-infrastructure-deployment-and-system-design/372-voice-agent-metrics.md) | 17 min | [link](https://outcomeschool.com/blog/voice-agent-metrics) |
-| 373 | [How do you debug a bad voice agent call with traces and recordings?](step-16-ai-infrastructure-deployment-and-system-design/373-debugging-voice-agent-calls.md) | 17 min | [link](https://outcomeschool.com/blog/debugging-voice-agent-calls) |
-| 374 | [How do guardrails keep a voice agent safe on live calls?](step-16-ai-infrastructure-deployment-and-system-design/374-voice-agent-guardrails.md) | 17 min | [link](https://outcomeschool.com/blog/voice-agent-guardrails) |
-| 375 | [How do you scale a voice AI agent to thousands of concurrent calls?](step-16-ai-infrastructure-deployment-and-system-design/375-scaling-voice-agents.md) | 17 min | [link](https://outcomeschool.com/blog/scaling-voice-agents) |
-| 376 | [How do you serve a speech LLM with low latency?](step-16-ai-infrastructure-deployment-and-system-design/376-speech-llm-serving.md) | 17 min | [link](https://outcomeschool.com/blog/speech-llm-serving) |
-| 377 | [How does speculative decoding speed up speech token generation?](step-16-ai-infrastructure-deployment-and-system-design/377-speculative-decoding-for-speech-tokens.md) | 14 min | [link](https://outcomeschool.com/blog/speculative-decoding-for-speech-tokens) |
-| 378 | [What drives the cost per minute of a voice AI agent?](step-16-ai-infrastructure-deployment-and-system-design/378-voice-agent-cost-per-minute.md) | 17 min | [link](https://outcomeschool.com/blog/voice-agent-cost-per-minute) |
+| 278 | [How does a GPU work for Deep Learning?](step-16-ai-infrastructure-deployment-and-system-design/278-how-does-a-gpu-work-for-deep-learning.md) | 24 min | [link](https://outcomeschool.com/blog/how-does-a-gpu-work-for-deep-learning) |
+| 279 | [How do CUDA Kernels work?](step-16-ai-infrastructure-deployment-and-system-design/279-how-do-cuda-kernels-work.md) | 23 min | [link](https://outcomeschool.com/blog/how-do-cuda-kernels-work) |
+| 280 | [How does a Google TPU work?](step-16-ai-infrastructure-deployment-and-system-design/280-how-does-a-google-tpu-work.md) | 16 min | [link](https://outcomeschool.com/blog/how-does-a-google-tpu-work) |
+| 281 | [How does an LPU work?](step-16-ai-infrastructure-deployment-and-system-design/281-how-does-an-lpu-work.md) | 26 min | [link](https://outcomeschool.com/blog/how-does-an-lpu-work) |
+| 282 | [How does an NPU work?](step-16-ai-infrastructure-deployment-and-system-design/282-neural-processing-unit-npu.md) | 16 min | [link](https://outcomeschool.com/blog/neural-processing-unit-npu) |
+| 283 | [How does distributed training work?](step-16-ai-infrastructure-deployment-and-system-design/283-distributed-training.md) | 19 min | [link](https://outcomeschool.com/blog/distributed-training) |
+| 284 | [How does Mixed Precision Training work?](step-16-ai-infrastructure-deployment-and-system-design/284-mixed-precision-training.md) | 16 min | [link](https://outcomeschool.com/blog/mixed-precision-training) |
+| 285 | [How does Gradient Checkpointing trade compute for memory?](step-16-ai-infrastructure-deployment-and-system-design/285-gradient-checkpointing.md) | 14 min | [link](https://outcomeschool.com/blog/gradient-checkpointing) |
+| 286 | [Cloud vs On-device Model Deployment](step-16-ai-infrastructure-deployment-and-system-design/286-cloud-vs-on-device-model-deployment.md) | 29 min | [link](https://outcomeschool.com/blog/cloud-vs-on-device-model-deployment) |
+| 287 | [How does Federated Learning train without raw data?](step-16-ai-infrastructure-deployment-and-system-design/287-federated-learning.md) | 13 min | [link](https://outcomeschool.com/blog/federated-learning) |
+| 288 | [How does Model Serving work?](step-16-ai-infrastructure-deployment-and-system-design/288-model-serving.md) | 17 min | [link](https://outcomeschool.com/blog/model-serving) |
+| 289 | [How does a Model Registry work?](step-16-ai-infrastructure-deployment-and-system-design/289-model-registry.md) | 15 min | [link](https://outcomeschool.com/blog/model-registry) |
+| 290 | [How does a feature store work?](step-16-ai-infrastructure-deployment-and-system-design/290-feature-store.md) | 15 min | [link](https://outcomeschool.com/blog/feature-store) |
+| 291 | [How do data drift and concept drift differ?](step-16-ai-infrastructure-deployment-and-system-design/291-data-drift-vs-concept-drift.md) | 12 min | [link](https://outcomeschool.com/blog/data-drift-vs-concept-drift) |
+| 292 | [How does shadow deployment work?](step-16-ai-infrastructure-deployment-and-system-design/292-shadow-deployment.md) | 12 min | [link](https://outcomeschool.com/blog/shadow-deployment) |
+| 293 | [How do LLMOps and MLOps differ?](step-16-ai-infrastructure-deployment-and-system-design/293-llmops-vs-mlops.md) | 15 min | [link](https://outcomeschool.com/blog/llmops-vs-mlops) |
+| 294 | [Android TensorFlow Lite Machine Learning Example](step-16-ai-infrastructure-deployment-and-system-design/294-android-tensorflow-lite-machine-learning-example.md) | 3 min | [link](https://outcomeschool.com/blog/android-tensorflow-lite-machine-learning-example) |
+| 295 | [What is LLM Routing? How to Send Each Query to the Right LLM](step-16-ai-infrastructure-deployment-and-system-design/295-llm-routing.md) | 16 min | [link](https://outcomeschool.com/blog/llm-routing) |
+| 296 | [How does an LLM Gateway work?](step-16-ai-infrastructure-deployment-and-system-design/296-llm-gateway.md) | 17 min | [link](https://outcomeschool.com/blog/llm-gateway) |
+| 297 | [How to Deploy an LLM in Production?](step-16-ai-infrastructure-deployment-and-system-design/297-llm-deployment-in-production.md) | 13 min | [link](https://outcomeschool.com/blog/llm-deployment-in-production) |
+| 298 | [Design a Real-Time Voice AI Agent](step-16-ai-infrastructure-deployment-and-system-design/298-design-a-real-time-voice-ai-agent.md) | 68 min | [link](https://outcomeschool.com/blog/design-a-real-time-voice-ai-agent) |
+| 299 | [What is turn-taking in a voice AI agent?](step-16-ai-infrastructure-deployment-and-system-design/299-what-is-turn-taking-in-a-voice-ai-agent.md) | 17 min | [link](https://outcomeschool.com/blog/what-is-turn-taking-in-a-voice-ai-agent) |
+| 300 | [How does endpointing decide when the user has finished speaking?](step-16-ai-infrastructure-deployment-and-system-design/300-endpointing-in-voice-agents.md) | 17 min | [link](https://outcomeschool.com/blog/endpointing-in-voice-agents) |
+| 301 | [How do silence-based and model-based turn detection differ?](step-16-ai-infrastructure-deployment-and-system-design/301-silence-vs-model-based-turn-detection.md) | 17 min | [link](https://outcomeschool.com/blog/silence-vs-model-based-turn-detection) |
+| 302 | [How does Voice Activity Projection (VAP) predict who speaks next?](step-16-ai-infrastructure-deployment-and-system-design/302-voice-activity-projection-vap.md) | 19 min | [link](https://outcomeschool.com/blog/voice-activity-projection-vap) |
+| 303 | [How do you train a turn detection model on conversation data?](step-16-ai-infrastructure-deployment-and-system-design/303-turn-detection-model-training.md) | 19 min | [link](https://outcomeschool.com/blog/turn-detection-model-training) |
+| 304 | [How does dynamic endpointing adapt to how fast a user talks?](step-16-ai-infrastructure-deployment-and-system-design/304-dynamic-endpointing.md) | 17 min | [link](https://outcomeschool.com/blog/dynamic-endpointing) |
+| 305 | [How does a voice agent handle long pauses when the user is thinking?](step-16-ai-infrastructure-deployment-and-system-design/305-long-pauses-in-voice-agents.md) | 17 min | [link](https://outcomeschool.com/blog/long-pauses-in-voice-agents) |
+| 306 | [How does a voice agent know a phone number or email is not finished yet?](step-16-ai-infrastructure-deployment-and-system-design/306-unfinished-input-in-voice-agents.md) | 17 min | [link](https://outcomeschool.com/blog/unfinished-input-in-voice-agents) |
+| 307 | [Why does a voice agent cut people off mid-sentence?](step-16-ai-infrastructure-deployment-and-system-design/307-voice-agents-cutting-users-off.md) | 15 min | [link](https://outcomeschool.com/blog/voice-agents-cutting-users-off) |
+| 308 | [What is barge-in in a voice AI agent?](step-16-ai-infrastructure-deployment-and-system-design/308-what-is-barge-in-in-a-voice-ai-agent.md) | 17 min | [link](https://outcomeschool.com/blog/what-is-barge-in-in-a-voice-ai-agent) |
+| 309 | [Cascaded vs Speech-to-Speech: How to choose the right voice agent architecture?](step-16-ai-infrastructure-deployment-and-system-design/309-cascaded-vs-speech-to-speech.md) | 16 min | [link](https://outcomeschool.com/blog/cascaded-vs-speech-to-speech) |
+| 310 | [How do half-duplex and full-duplex voice agents differ?](step-16-ai-infrastructure-deployment-and-system-design/310-half-duplex-vs-full-duplex-voice-agents.md) | 16 min | [link](https://outcomeschool.com/blog/half-duplex-vs-full-duplex-voice-agents) |
+| 311 | [How does a voice agent tell a real interruption from a cough or background noise?](step-16-ai-infrastructure-deployment-and-system-design/311-interruption-vs-background-noise.md) | 16 min | [link](https://outcomeschool.com/blog/interruption-vs-background-noise) |
+| 312 | [What are backchannels, and why should "mm-hmm" not stop the agent?](step-16-ai-infrastructure-deployment-and-system-design/312-backchannels-in-voice-agents.md) | 16 min | [link](https://outcomeschool.com/blog/backchannels-in-voice-agents) |
+| 313 | [How does a voice agent stop speaking instantly when interrupted?](step-16-ai-infrastructure-deployment-and-system-design/313-stopping-speech-on-interruption.md) | 17 min | [link](https://outcomeschool.com/blog/stopping-speech-on-interruption) |
+| 314 | [Why does TTS audio buffering make interruptions slow?](step-16-ai-infrastructure-deployment-and-system-design/314-tts-audio-buffering.md) | 17 min | [link](https://outcomeschool.com/blog/tts-audio-buffering) |
+| 315 | [How does a voice agent truncate its memory to only what the user actually heard?](step-16-ai-infrastructure-deployment-and-system-design/315-truncating-context-on-interruption.md) | 17 min | [link](https://outcomeschool.com/blog/truncating-context-on-interruption) |
+| 316 | [How does a voice agent recover from a false interruption?](step-16-ai-infrastructure-deployment-and-system-design/316-false-interruption-recovery.md) | 15 min | [link](https://outcomeschool.com/blog/false-interruption-recovery) |
+| 317 | [How does a voice agent handle the user and agent talking at the same time?](step-16-ai-infrastructure-deployment-and-system-design/317-overlapping-speech-in-voice-agents.md) | 17 min | [link](https://outcomeschool.com/blog/overlapping-speech-in-voice-agents) |
+| 318 | [How does a voice agent add its own backchannels like "okay" and "got it"?](step-16-ai-infrastructure-deployment-and-system-design/318-agent-side-backchannels.md) | 16 min | [link](https://outcomeschool.com/blog/agent-side-backchannels) |
+| 319 | [How does a full-duplex model learn to stay silent?](step-16-ai-infrastructure-deployment-and-system-design/319-silence-in-full-duplex-models.md) | 17 min | [link](https://outcomeschool.com/blog/silence-in-full-duplex-models) |
+| 320 | [How do speech models predict backchannels like "mm-hmm"?](step-16-ai-infrastructure-deployment-and-system-design/320-backchannel-prediction.md) | 17 min | [link](https://outcomeschool.com/blog/backchannel-prediction) |
+| 321 | [How does GRPO reinforcement learning improve a full-duplex speech model?](step-16-ai-infrastructure-deployment-and-system-design/321-grpo-for-full-duplex-speech-models.md) | 17 min | [link](https://outcomeschool.com/blog/grpo-for-full-duplex-speech-models) |
+| 322 | [How do you benchmark a full-duplex speech model?](step-16-ai-infrastructure-deployment-and-system-design/322-full-duplex-model-benchmarks.md) | 16 min | [link](https://outcomeschool.com/blog/full-duplex-model-benchmarks) |
+| 323 | [How do you build a latency budget for a voice AI agent?](step-16-ai-infrastructure-deployment-and-system-design/323-voice-agent-latency-budget.md) | 17 min | [link](https://outcomeschool.com/blog/voice-agent-latency-budget) |
+| 324 | [How does the voice-to-voice latency of a voice agent get measured?](step-16-ai-infrastructure-deployment-and-system-design/324-voice-to-voice-latency.md) | 17 min | [link](https://outcomeschool.com/blog/voice-to-voice-latency) |
+| 325 | [Why does the time-to-first-audio matter more than total response time?](step-16-ai-infrastructure-deployment-and-system-design/325-time-to-first-audio.md) | 14 min | [link](https://outcomeschool.com/blog/time-to-first-audio) |
+| 326 | [How does sentence chunking feed LLM output into TTS faster?](step-16-ai-infrastructure-deployment-and-system-design/326-sentence-chunking-for-tts.md) | 18 min | [link](https://outcomeschool.com/blog/sentence-chunking-for-tts) |
+| 327 | [How does a TTS model start speaking before the full sentence arrives?](step-16-ai-infrastructure-deployment-and-system-design/327-streaming-tts.md) | 17 min | [link](https://outcomeschool.com/blog/streaming-tts) |
+| 328 | [How does speculative LLM generation start replying before the user finishes?](step-16-ai-infrastructure-deployment-and-system-design/328-speculative-generation-in-voice-agents.md) | 16 min | [link](https://outcomeschool.com/blog/speculative-generation-in-voice-agents) |
+| 329 | [How do filler phrases hide latency in a voice agent?](step-16-ai-infrastructure-deployment-and-system-design/329-filler-phrases-in-voice-agents.md) | 16 min | [link](https://outcomeschool.com/blog/filler-phrases-in-voice-agents) |
+| 330 | [How does a voice agent hide the delay of a slow tool call?](step-16-ai-infrastructure-deployment-and-system-design/330-slow-tool-calls-in-voice-agents.md) | 17 min | [link](https://outcomeschool.com/blog/slow-tool-calls-in-voice-agents) |
+| 331 | [What are audio frames and chunk sizes in a real-time voice pipeline?](step-16-ai-infrastructure-deployment-and-system-design/331-audio-frames-and-chunk-sizes.md) | 16 min | [link](https://outcomeschool.com/blog/audio-frames-and-chunk-sizes) |
+| 332 | [Why do sample rates like 8 kHz, 16 kHz, and 24 kHz matter for voice agents?](step-16-ai-infrastructure-deployment-and-system-design/332-sample-rates-for-voice-agents.md) | 17 min | [link](https://outcomeschool.com/blog/sample-rates-for-voice-agents) |
+| 333 | [How do WebRTC and WebSocket differ for voice AI agents?](step-16-ai-infrastructure-deployment-and-system-design/333-webrtc-vs-websocket-for-voice-ai.md) | 16 min | [link](https://outcomeschool.com/blog/webrtc-vs-websocket-for-voice-ai) |
+| 334 | [How does the Opus codec compress voice for real-time calls?](step-16-ai-infrastructure-deployment-and-system-design/334-opus-codec.md) | 16 min | [link](https://outcomeschool.com/blog/opus-codec) |
+| 335 | [How does a jitter buffer keep voice audio smooth over a bad network?](step-16-ai-infrastructure-deployment-and-system-design/335-jitter-buffer.md) | 16 min | [link](https://outcomeschool.com/blog/jitter-buffer) |
+| 336 | [How does packet loss concealment hide missing audio?](step-16-ai-infrastructure-deployment-and-system-design/336-packet-loss-concealment.md) | 17 min | [link](https://outcomeschool.com/blog/packet-loss-concealment) |
+| 337 | [How does a voice AI agent answer a phone call?](step-16-ai-infrastructure-deployment-and-system-design/337-phone-calls-in-voice-agents.md) | 17 min | [link](https://outcomeschool.com/blog/phone-calls-in-voice-agents) |
+| 338 | [How do SIP and RTP carry a phone call to a voice agent?](step-16-ai-infrastructure-deployment-and-system-design/338-sip-and-rtp.md) | 16 min | [link](https://outcomeschool.com/blog/sip-and-rtp) |
+| 339 | [Why does phone audio make speech recognition worse?](step-16-ai-infrastructure-deployment-and-system-design/339-phone-audio-and-speech-recognition.md) | 17 min | [link](https://outcomeschool.com/blog/phone-audio-and-speech-recognition) |
+| 340 | [How does DTMF keypad input work in a voice agent?](step-16-ai-infrastructure-deployment-and-system-design/340-dtmf-in-voice-agents.md) | 16 min | [link](https://outcomeschool.com/blog/dtmf-in-voice-agents) |
+| 341 | [How does voicemail and answering machine detection work?](step-16-ai-infrastructure-deployment-and-system-design/341-answering-machine-detection.md) | 16 min | [link](https://outcomeschool.com/blog/answering-machine-detection) |
+| 342 | [How does an outbound calling voice agent work?](step-16-ai-infrastructure-deployment-and-system-design/342-outbound-calling-voice-agent.md) | 16 min | [link](https://outcomeschool.com/blog/outbound-calling-voice-agent) |
+| 343 | [How does a voice agent transfer a call to a human with context?](step-16-ai-infrastructure-deployment-and-system-design/343-call-transfer-with-context.md) | 18 min | [link](https://outcomeschool.com/blog/call-transfer-with-context) |
+| 344 | [How do you write a system prompt for a voice agent, not a chat bot?](step-16-ai-infrastructure-deployment-and-system-design/344-voice-agent-system-prompt.md) | 17 min | [link](https://outcomeschool.com/blog/voice-agent-system-prompt) |
+| 345 | [How does function calling work in a voice AI agent?](step-16-ai-infrastructure-deployment-and-system-design/345-function-calling-in-voice-agents.md) | 17 min | [link](https://outcomeschool.com/blog/function-calling-in-voice-agents) |
+| 346 | [How does a voice agent handle structured inputs like dates, numbers, and addresses?](step-16-ai-infrastructure-deployment-and-system-design/346-structured-inputs-in-voice-agents.md) | 17 min | [link](https://outcomeschool.com/blog/structured-inputs-in-voice-agents) |
+| 347 | [How does a voice agent confirm and correct misheard information?](step-16-ai-infrastructure-deployment-and-system-design/347-confirm-and-correct-in-voice-agents.md) | 18 min | [link](https://outcomeschool.com/blog/confirm-and-correct-in-voice-agents) |
+| 348 | [How does a voice agent manage conversation state across a long call?](step-16-ai-infrastructure-deployment-and-system-design/348-conversation-state-in-voice-agents.md) | 17 min | [link](https://outcomeschool.com/blog/conversation-state-in-voice-agents) |
+| 349 | [How do multi-agent handoffs work in a voice AI system?](step-16-ai-infrastructure-deployment-and-system-design/349-multi-agent-handoffs-in-voice-ai.md) | 17 min | [link](https://outcomeschool.com/blog/multi-agent-handoffs-in-voice-ai) |
+| 350 | [How does a voice agent decide when to end the call?](step-16-ai-infrastructure-deployment-and-system-design/350-call-ending-in-voice-agents.md) | 17 min | [link](https://outcomeschool.com/blog/call-ending-in-voice-agents) |
+| 351 | [How does SSML control how a voice agent speaks?](step-16-ai-infrastructure-deployment-and-system-design/351-speech-synthesis-markup-language-ssml.md) | 18 min | [link](https://outcomeschool.com/blog/speech-synthesis-markup-language-ssml) |
+| 352 | [How do pronunciation dictionaries fix how TTS says names and brands?](step-16-ai-infrastructure-deployment-and-system-design/352-pronunciation-dictionaries-for-tts.md) | 16 min | [link](https://outcomeschool.com/blog/pronunciation-dictionaries-for-tts) |
+| 353 | [How does a TTS model control emotion, speed, and style from a text prompt?](step-16-ai-infrastructure-deployment-and-system-design/353-tts-emotion-and-style-control.md) | 16 min | [link](https://outcomeschool.com/blog/tts-emotion-and-style-control) |
+| 354 | [How do you fine-tune a TTS model on a new voice?](step-16-ai-infrastructure-deployment-and-system-design/354-tts-voice-fine-tuning.md) | 16 min | [link](https://outcomeschool.com/blog/tts-voice-fine-tuning) |
+| 355 | [How does preference optimization (DPO) fix TTS mistakes?](step-16-ai-infrastructure-deployment-and-system-design/355-dpo-for-tts.md) | 16 min | [link](https://outcomeschool.com/blog/dpo-for-tts) |
+| 356 | [How does an ASR model produce partial and final transcripts?](step-16-ai-infrastructure-deployment-and-system-design/356-partial-and-final-transcripts.md) | 15 min | [link](https://outcomeschool.com/blog/partial-and-final-transcripts) |
+| 357 | [How does keyword boosting help ASR recognize domain words?](step-16-ai-infrastructure-deployment-and-system-design/357-keyword-boosting-in-asr.md) | 17 min | [link](https://outcomeschool.com/blog/keyword-boosting-in-asr) |
+| 358 | [How does contextual biasing teach ASR to recognize rare words?](step-16-ai-infrastructure-deployment-and-system-design/358-contextual-biasing-in-asr.md) | 17 min | [link](https://outcomeschool.com/blog/contextual-biasing-in-asr) |
+| 359 | [How do you fine-tune an ASR model on a new domain or accent?](step-16-ai-infrastructure-deployment-and-system-design/359-asr-fine-tuning.md) | 17 min | [link](https://outcomeschool.com/blog/asr-fine-tuning) |
+| 360 | [How does chunked attention make a speech encoder stream?](step-16-ai-infrastructure-deployment-and-system-design/360-chunked-attention-in-speech-encoders.md) | 19 min | [link](https://outcomeschool.com/blog/chunked-attention-in-speech-encoders) |
+| 361 | [How does the Token-and-Duration Transducer (TDT) speed up speech recognition?](step-16-ai-infrastructure-deployment-and-system-design/361-token-and-duration-transducer-tdt.md) | 16 min | [link](https://outcomeschool.com/blog/token-and-duration-transducer-tdt) |
+| 362 | [What is a Spoken Language Model?](step-16-ai-infrastructure-deployment-and-system-design/362-spoken-language-model.md) | 15 min | [link](https://outcomeschool.com/blog/spoken-language-model) |
+| 363 | [How does an LLM learn to understand speech with an audio encoder and adapter?](step-16-ai-infrastructure-deployment-and-system-design/363-audio-encoder-and-adapter.md) | 16 min | [link](https://outcomeschool.com/blog/audio-encoder-and-adapter) |
+| 364 | [Why do speech LLMs lose reasoning ability compared to text LLMs?](step-16-ai-infrastructure-deployment-and-system-design/364-speech-llm-reasoning-gap.md) | 16 min | [link](https://outcomeschool.com/blog/speech-llm-reasoning-gap) |
+| 365 | [Why do low frame-rate codecs make speech LLMs faster?](step-16-ai-infrastructure-deployment-and-system-design/365-low-frame-rate-codecs.md) | 14 min | [link](https://outcomeschool.com/blog/low-frame-rate-codecs) |
+| 366 | [How does finite scalar quantization (FSQ) work for speech tokens?](step-16-ai-infrastructure-deployment-and-system-design/366-finite-scalar-quantization-fsq.md) | 16 min | [link](https://outcomeschool.com/blog/finite-scalar-quantization-fsq) |
+| 367 | [How does a streaming codec decode audio with low latency?](step-16-ai-infrastructure-deployment-and-system-design/367-streaming-audio-codecs.md) | 16 min | [link](https://outcomeschool.com/blog/streaming-audio-codecs) |
+| 368 | [How do you build training data for a speech-to-speech model?](step-16-ai-infrastructure-deployment-and-system-design/368-speech-to-speech-training-data.md) | 15 min | [link](https://outcomeschool.com/blog/speech-to-speech-training-data) |
+| 369 | [How does a voice agent handle accents and noisy environments?](step-16-ai-infrastructure-deployment-and-system-design/369-accents-and-noise-in-voice-agents.md) | 16 min | [link](https://outcomeschool.com/blog/accents-and-noise-in-voice-agents) |
+| 370 | [How does a voice agent detect and switch the user's language mid-call?](step-16-ai-infrastructure-deployment-and-system-design/370-language-switching-in-voice-agents.md) | 16 min | [link](https://outcomeschool.com/blog/language-switching-in-voice-agents) |
+| 371 | [How does a voice agent match its tone and emotion to the user?](step-16-ai-infrastructure-deployment-and-system-design/371-emotion-matching-in-voice-agents.md) | 18 min | [link](https://outcomeschool.com/blog/emotion-matching-in-voice-agents) |
+| 372 | [How do you evaluate a voice AI agent?](step-16-ai-infrastructure-deployment-and-system-design/372-voice-agent-evaluation.md) | 17 min | [link](https://outcomeschool.com/blog/voice-agent-evaluation) |
+| 373 | [How do simulated callers test a voice agent automatically?](step-16-ai-infrastructure-deployment-and-system-design/373-simulated-caller-testing.md) | 17 min | [link](https://outcomeschool.com/blog/simulated-caller-testing) |
+| 374 | [What metrics matter for a production voice agent?](step-16-ai-infrastructure-deployment-and-system-design/374-voice-agent-metrics.md) | 17 min | [link](https://outcomeschool.com/blog/voice-agent-metrics) |
+| 375 | [How do you debug a bad voice agent call with traces and recordings?](step-16-ai-infrastructure-deployment-and-system-design/375-debugging-voice-agent-calls.md) | 17 min | [link](https://outcomeschool.com/blog/debugging-voice-agent-calls) |
+| 376 | [How do guardrails keep a voice agent safe on live calls?](step-16-ai-infrastructure-deployment-and-system-design/376-voice-agent-guardrails.md) | 17 min | [link](https://outcomeschool.com/blog/voice-agent-guardrails) |
+| 377 | [How do you scale a voice AI agent to thousands of concurrent calls?](step-16-ai-infrastructure-deployment-and-system-design/377-scaling-voice-agents.md) | 17 min | [link](https://outcomeschool.com/blog/scaling-voice-agents) |
+| 378 | [How do you serve a speech LLM with low latency?](step-16-ai-infrastructure-deployment-and-system-design/378-speech-llm-serving.md) | 17 min | [link](https://outcomeschool.com/blog/speech-llm-serving) |
+| 379 | [How does speculative decoding speed up speech token generation?](step-16-ai-infrastructure-deployment-and-system-design/379-speculative-decoding-for-speech-tokens.md) | 14 min | [link](https://outcomeschool.com/blog/speculative-decoding-for-speech-tokens) |
+| 380 | [What drives the cost per minute of a voice AI agent?](step-16-ai-infrastructure-deployment-and-system-design/380-voice-agent-cost-per-minute.md) | 17 min | [link](https://outcomeschool.com/blog/voice-agent-cost-per-minute) |
 
 ## Step 16: Supporting reads for AI System Design
 
 | # | Note | Read time | Original |
 |:-:|:--|:-:|:-:|
-| 379 | [What is System Design?](step-16b-supporting-reads/379-system-design.md) | 6 min | [link](https://outcomeschool.com/blog/system-design) |
-| 380 | [HTTP Request vs HTTP Long-Polling vs WebSocket vs Server-Sent Events](step-16b-supporting-reads/380-http-request-long-polling-websocket-sse.md) | 9 min | [link](https://outcomeschool.com/blog/http-request-long-polling-websocket-sse) |
-| 381 | [How do Voice and Video Call work?](step-16b-supporting-reads/381-voice-and-video-call.md) | 5 min | [link](https://outcomeschool.com/blog/voice-and-video-call) |
+| 381 | [What is System Design?](step-16b-supporting-reads/381-system-design.md) | 6 min | [link](https://outcomeschool.com/blog/system-design) |
+| 382 | [HTTP Request vs HTTP Long-Polling vs WebSocket vs Server-Sent Events](step-16b-supporting-reads/382-http-request-long-polling-websocket-sse.md) | 9 min | [link](https://outcomeschool.com/blog/http-request-long-polling-websocket-sse) |
+| 383 | [How do Voice and Video Call work?](step-16b-supporting-reads/383-voice-and-video-call.md) | 5 min | [link](https://outcomeschool.com/blog/voice-and-video-call) |
 
 ## Step 17: Frontier Ideas in AI
 
 | # | Note | Read time | Original |
 |:-:|:--|:-:|:-:|
-| 382 | [What is Joint Embedding Predictive Architecture (JEPA)?](step-17-frontier-ideas-in-ai/382-joint-embedding-predictive-architecture-jepa.md) | 28 min | [link](https://outcomeschool.com/blog/joint-embedding-predictive-architecture-jepa) |
-| 383 | [How do World Models work?](step-17-frontier-ideas-in-ai/383-how-do-world-models-work.md) | 22 min | [link](https://outcomeschool.com/blog/how-do-world-models-work) |
-| 384 | [What is Recursive Self-Improvement (RSI)?](step-17-frontier-ideas-in-ai/384-what-is-recursive-self-improvement-rsi.md) | 23 min | [link](https://outcomeschool.com/blog/what-is-recursive-self-improvement-rsi) |
+| 384 | [What is Joint Embedding Predictive Architecture (JEPA)?](step-17-frontier-ideas-in-ai/384-joint-embedding-predictive-architecture-jepa.md) | 28 min | [link](https://outcomeschool.com/blog/joint-embedding-predictive-architecture-jepa) |
+| 385 | [How do World Models work?](step-17-frontier-ideas-in-ai/385-how-do-world-models-work.md) | 22 min | [link](https://outcomeschool.com/blog/how-do-world-models-work) |
+| 386 | [What is Recursive Self-Improvement (RSI)?](step-17-frontier-ideas-in-ai/386-what-is-recursive-self-improvement-rsi.md) | 23 min | [link](https://outcomeschool.com/blog/what-is-recursive-self-improvement-rsi) |

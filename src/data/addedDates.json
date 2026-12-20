@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "source": "https://github.com/amitshekhariitbhu/ai-engineer-roadmap",
  "launch": "2026-09-20",
  "entries": {
@@ -326,6 +326,10 @@
   "https://outcomeschool.com/blog/large-language-model-llm": {
    "date": "2026-10-29",
    "commit": "1c1a6c0"
+  },
+  "https://outcomeschool.com/blog/chatgpt": {
+   "date": "2026-12-20",
+   "commit": "b1e62dc"
   },
   "https://outcomeschool.substack.com/p/inside-chatgpt-what-happens-after": {
    "date": "2026-09-20",
@@ -790,6 +794,10 @@
   "https://outcomeschool.com/blog/ai-agent-vs-agentic-ai": {
    "date": "2026-12-17",
    "commit": "37a9700"
+  },
+  "https://outcomeschool.com/blog/agentic-workflow": {
+   "date": "2026-12-20",
+   "commit": "3404e3c"
   },
   "https://outcomeschool.com/blog/how-does-function-calling-work-in-llms": {
    "date": "2026-09-20",
