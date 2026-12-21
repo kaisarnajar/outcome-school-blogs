@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "source": "https://github.com/amitshekhariitbhu/ai-engineer-roadmap",
  "launch": "2026-09-20",
  "entries": {
@@ -759,6 +759,10 @@
    "date": "2026-09-20",
    "commit": "a4a7456"
   },
+  "https://outcomeschool.com/blog/rag-vs-cag": {
+   "date": "2026-12-21",
+   "commit": "12fd358"
+  },
   "https://outcomeschool.com/blog/agentic-rag": {
    "date": "2026-09-20",
    "commit": "a4a7456"
@@ -838,6 +842,10 @@
   "https://outcomeschool.com/blog/mcp-server": {
    "date": "2026-12-19",
    "commit": "2516083"
+  },
+  "https://outcomeschool.com/blog/mcp-vs-cli": {
+   "date": "2026-12-21",
+   "commit": "c0eb95f"
   },
   "https://outcomeschool.com/blog/what-are-agent-skills": {
    "date": "2026-09-20",
