@@ -4667,6 +4667,28 @@ window.BLOGS_DATA = [
     "id": 213,
     "step": "Step 10: AI Agents and Agentic Systems",
     "step_number": 10,
+    "title": "MCP vs Agent Skills",
+    "url": "https://outcomeschool.com/blog/mcp-vs-agent-skills",
+    "word_count": 2477,
+    "reading_time_mins": 12,
+    "reading_time_display": "12 min read",
+    "char_count": 13518,
+    "category": "Deep Dive",
+    "category_desc": "9 - 15 mins",
+    "badge_class": "badge-purple",
+    "headings_count": 12,
+    "paragraphs_count": 71,
+    "code_blocks_count": 4,
+    "images_count": 2,
+    "author": "Amit Shekhar",
+    "published_date": "December 22, 2026",
+    "excerpt": "MCP (Model Context Protocol) and Agent Skills are two ways to make an AI agent more capable. MCP connects the agent to external tools and data, so that it can do things it could not do before, while an Agent Skill is a folder of instructions, and optionally scripts and files, tha...",
+    "status": "success"
+  },
+  {
+    "id": 214,
+    "step": "Step 10: AI Agents and Agentic Systems",
+    "step_number": 10,
     "title": "What is OKF (Open Knowledge Format)?",
     "url": "https://outcomeschool.com/blog/what-is-okf-open-knowledge-format",
     "word_count": 4129,
@@ -4686,7 +4708,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 214,
+    "id": 215,
     "step": "Step 10: AI Agents and Agentic Systems",
     "step_number": 10,
     "title": "What are Multi-Agent Systems?",
@@ -4708,7 +4730,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 215,
+    "id": 216,
     "step": "Step 10: AI Agents and Agentic Systems",
     "step_number": 10,
     "title": "What are AI SubAgents?",
@@ -4730,7 +4752,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 216,
+    "id": 217,
     "step": "Step 10: AI Agents and Agentic Systems",
     "step_number": 10,
     "title": "How AI Agents Communicate",
@@ -4752,7 +4774,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 217,
+    "id": 218,
     "step": "Step 10: AI Agents and Agentic Systems",
     "step_number": 10,
     "title": "How does the Agent-to-Agent (A2A) Protocol work?",
@@ -4774,7 +4796,29 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 218,
+    "id": 219,
+    "step": "Step 10: AI Agents and Agentic Systems",
+    "step_number": 10,
+    "title": "MCP vs A2A",
+    "url": "https://outcomeschool.com/blog/mcp-vs-a2a",
+    "word_count": 2559,
+    "reading_time_mins": 13,
+    "reading_time_display": "13 min read",
+    "char_count": 13966,
+    "category": "Deep Dive",
+    "category_desc": "9 - 15 mins",
+    "badge_class": "badge-purple",
+    "headings_count": 13,
+    "paragraphs_count": 76,
+    "code_blocks_count": 4,
+    "images_count": 2,
+    "author": "Amit Shekhar",
+    "published_date": "December 22, 2026",
+    "excerpt": "MCP (Model Context Protocol) and A2A (Agent2Agent Protocol) are two open standards for AI agents. MCP connects an AI agent to tools and data sources, while A2A connects an AI agent to other AI agents, so that they can hand over tasks to each other and work together. MCP is agent-...",
+    "status": "success"
+  },
+  {
+    "id": 220,
     "step": "Step 10: AI Agents and Agentic Systems",
     "step_number": 10,
     "title": "What is AI Orchestration?",
@@ -4796,7 +4840,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 219,
+    "id": 221,
     "step": "Step 10: AI Agents and Agentic Systems",
     "step_number": 10,
     "title": "What is Sakana Fugu? The Technical Report Explained",
@@ -4818,7 +4862,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 220,
+    "id": 222,
     "step": "Step 10: AI Agents and Agentic Systems",
     "step_number": 10,
     "title": "How do Computer-Use Agents work?",
@@ -4840,7 +4884,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 221,
+    "id": 223,
     "step": "Step 10: AI Agents and Agentic Systems",
     "step_number": 10,
     "title": "How do Browser Agents work?",
@@ -4862,7 +4906,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 222,
+    "id": 224,
     "step": "Step 10: AI Agents and Agentic Systems",
     "step_number": 10,
     "title": "How does a deep research agent work?",
@@ -4884,7 +4928,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 223,
+    "id": 225,
     "step": "Step 10: AI Agents and Agentic Systems",
     "step_number": 10,
     "title": "How do Human-in-the-Loop agents work?",
@@ -4906,7 +4950,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 224,
+    "id": 226,
     "step": "Step 11: Agentic Engineering and Agent Frameworks",
     "step_number": 11,
     "title": "What is Harness Engineering?",
@@ -4928,7 +4972,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 225,
+    "id": 227,
     "step": "Step 11: Agentic Engineering and Agent Frameworks",
     "step_number": 11,
     "title": "What is Loop Engineering?",
@@ -4950,7 +4994,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 226,
+    "id": 228,
     "step": "Step 11: Agentic Engineering and Agent Frameworks",
     "step_number": 11,
     "title": "What is Graph Engineering?",
@@ -4972,7 +5016,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 227,
+    "id": 229,
     "step": "Step 11: Agentic Engineering and Agent Frameworks",
     "step_number": 11,
     "title": "AI Is Only as Good as Our Definition of Done",
@@ -4994,7 +5038,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 228,
+    "id": 230,
     "step": "Step 11: Agentic Engineering and Agent Frameworks",
     "step_number": 11,
     "title": "How does LangChain work?",
@@ -5016,7 +5060,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 229,
+    "id": 231,
     "step": "Step 11: Agentic Engineering and Agent Frameworks",
     "step_number": 11,
     "title": "How does LangGraph work?",
@@ -5038,7 +5082,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 230,
+    "id": 232,
     "step": "Step 11: Agentic Engineering and Agent Frameworks",
     "step_number": 11,
     "title": "LangChain vs LangGraph vs LangSmith",
@@ -5060,7 +5104,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 231,
+    "id": 233,
     "step": "Step 11: Agentic Engineering and Agent Frameworks",
     "step_number": 11,
     "title": "How does Claude Code work?",
@@ -5082,7 +5126,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 232,
+    "id": 234,
     "step": "Step 11: Agentic Engineering and Agent Frameworks",
     "step_number": 11,
     "title": "How does Cursor work?",
@@ -5104,7 +5148,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 233,
+    "id": 235,
     "step": "Step 12: LLM Inference Engineering",
     "step_number": 12,
     "title": "LLM Inference Optimization",
@@ -5126,7 +5170,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 234,
+    "id": 236,
     "step": "Step 12: LLM Inference Engineering",
     "step_number": 12,
     "title": "Prefill vs Decode: LLM Inference Optimization",
@@ -5148,7 +5192,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 235,
+    "id": 237,
     "step": "Step 12: LLM Inference Engineering",
     "step_number": 12,
     "title": "What is Prefill-Decode Disaggregation in LLM Inference?",
@@ -5170,7 +5214,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 236,
+    "id": 238,
     "step": "Step 12: LLM Inference Engineering",
     "step_number": 12,
     "title": "What is KV Cache in LLMs?",
@@ -5192,7 +5236,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 237,
+    "id": 239,
     "step": "Step 12: LLM Inference Engineering",
     "step_number": 12,
     "title": "What is KV Cache Compression?",
@@ -5214,7 +5258,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 238,
+    "id": 240,
     "step": "Step 12: LLM Inference Engineering",
     "step_number": 12,
     "title": "How does an LLM use GPU memory?",
@@ -5236,7 +5280,29 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 239,
+    "id": 241,
+    "step": "Step 12: LLM Inference Engineering",
+    "step_number": 12,
+    "title": "How Much GPU Memory Does a 70B Model Need?",
+    "url": "https://outcomeschool.com/blog/gpu-memory-for-70b-model",
+    "word_count": 2383,
+    "reading_time_mins": 12,
+    "reading_time_display": "12 min read",
+    "char_count": 11987,
+    "category": "Deep Dive",
+    "category_desc": "9 - 15 mins",
+    "badge_class": "badge-purple",
+    "headings_count": 13,
+    "paragraphs_count": 64,
+    "code_blocks_count": 2,
+    "images_count": 2,
+    "author": "Amit Shekhar",
+    "published_date": "December 23, 2026",
+    "excerpt": "A 70B model needs about 141 GB of GPU memory for its weights at 16-bit, about 75 GB at 8-bit, and about 43 GB at 4-bit. On top of this, we need memory for the KV cache and some extra memory for the engine, so a 4-bit 70B model needs around 50 GB in total for one user.",
+    "status": "success"
+  },
+  {
+    "id": 242,
     "step": "Step 12: LLM Inference Engineering",
     "step_number": 12,
     "title": "What is Paged Attention in LLMs?",
@@ -5258,7 +5324,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 240,
+    "id": 243,
     "step": "Step 12: LLM Inference Engineering",
     "step_number": 12,
     "title": "What is Continuous Batching in LLMs?",
@@ -5280,7 +5346,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 241,
+    "id": 244,
     "step": "Step 12: LLM Inference Engineering",
     "step_number": 12,
     "title": "What is Speculative Decoding?",
@@ -5302,7 +5368,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 242,
+    "id": 245,
     "step": "Step 12: LLM Inference Engineering",
     "step_number": 12,
     "title": "What is N-gram Speculation in LLMs?",
@@ -5324,7 +5390,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 243,
+    "id": 246,
     "step": "Step 12: LLM Inference Engineering",
     "step_number": 12,
     "title": "What is Medusa? Multi-Head Speculative Decoding Explained",
@@ -5346,7 +5412,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 244,
+    "id": 247,
     "step": "Step 12: LLM Inference Engineering",
     "step_number": 12,
     "title": "What is EAGLE? Feature-Level Speculative Decoding Explained",
@@ -5368,7 +5434,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 245,
+    "id": 248,
     "step": "Step 12: LLM Inference Engineering",
     "step_number": 12,
     "title": "Multi-Token Prediction (MTP)",
@@ -5390,7 +5456,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 246,
+    "id": 249,
     "step": "Step 12: LLM Inference Engineering",
     "step_number": 12,
     "title": "How does Model Quantization work?",
@@ -5412,7 +5478,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 247,
+    "id": 250,
     "step": "Step 12: LLM Inference Engineering",
     "step_number": 12,
     "title": "How does Model Pruning work?",
@@ -5434,7 +5500,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 248,
+    "id": 251,
     "step": "Step 12: LLM Inference Engineering",
     "step_number": 12,
     "title": "How does GGUF work?",
@@ -5456,7 +5522,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 249,
+    "id": 252,
     "step": "Step 12: LLM Inference Engineering",
     "step_number": 12,
     "title": "How does llama.cpp run LLMs on everyday hardware?",
@@ -5478,7 +5544,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 250,
+    "id": 253,
     "step": "Step 12: LLM Inference Engineering",
     "step_number": 12,
     "title": "How does Ollama work?",
@@ -5500,7 +5566,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 251,
+    "id": 254,
     "step": "Step 12: LLM Inference Engineering",
     "step_number": 12,
     "title": "How does vLLM work?",
@@ -5522,7 +5588,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 252,
+    "id": 255,
     "step": "Step 12: LLM Inference Engineering",
     "step_number": 12,
     "title": "How does SGLang work?",
@@ -5544,7 +5610,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 253,
+    "id": 256,
     "step": "Step 12: LLM Inference Engineering",
     "step_number": 12,
     "title": "How does TensorRT-LLM work?",
@@ -5566,7 +5632,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 254,
+    "id": 257,
     "step": "Step 13: Evaluation and Observability",
     "step_number": 13,
     "title": "What is LLM Evaluation? Metrics, Benchmarks, and Methods Explained",
@@ -5588,7 +5654,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 255,
+    "id": 258,
     "step": "Step 13: Evaluation and Observability",
     "step_number": 13,
     "title": "What is perplexity in a language model?",
@@ -5610,7 +5676,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 256,
+    "id": 259,
     "step": "Step 13: Evaluation and Observability",
     "step_number": 13,
     "title": "What is LLM as a Judge?",
@@ -5632,7 +5698,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 257,
+    "id": 260,
     "step": "Step 13: Evaluation and Observability",
     "step_number": 13,
     "title": "How do you evaluate a RAG system?",
@@ -5654,7 +5720,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 258,
+    "id": 261,
     "step": "Step 13: Evaluation and Observability",
     "step_number": 13,
     "title": "How to Evaluate AI Agents? Metrics, Methods, and Best Practices",
@@ -5676,7 +5742,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 259,
+    "id": 262,
     "step": "Step 13: Evaluation and Observability",
     "step_number": 13,
     "title": "What is AI Agent Observability? Traces, Spans, and Metrics Explained",
@@ -5698,7 +5764,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 260,
+    "id": 263,
     "step": "Step 14: AI Safety and Security",
     "step_number": 14,
     "title": "How do LLM Guardrails work?",
@@ -5720,7 +5786,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 261,
+    "id": 264,
     "step": "Step 14: AI Safety and Security",
     "step_number": 14,
     "title": "What is Prompt Injection in LLMs and How Do We Defend Against It?",
@@ -5742,7 +5808,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 262,
+    "id": 265,
     "step": "Step 14: AI Safety and Security",
     "step_number": 14,
     "title": "What is jailbreaking in LLMs?",
@@ -5764,7 +5830,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 263,
+    "id": 266,
     "step": "Step 14: AI Safety and Security",
     "step_number": 14,
     "title": "How do we secure AI Agents? Tool Poisoning, Sandboxing, and Least Privilege Explained",
@@ -5786,7 +5852,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 264,
+    "id": 267,
     "step": "Step 14: AI Safety and Security",
     "step_number": 14,
     "title": "What is data poisoning in AI?",
@@ -5808,7 +5874,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 265,
+    "id": 268,
     "step": "Step 14: AI Safety and Security",
     "step_number": 14,
     "title": "How does LLM Watermarking work?",
@@ -5830,7 +5896,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 266,
+    "id": 269,
     "step": "Step 15: Multimodal AI and Generative Models",
     "step_number": 15,
     "title": "What is Multimodal AI?",
@@ -5852,7 +5918,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 267,
+    "id": 270,
     "step": "Step 15: Multimodal AI and Generative Models",
     "step_number": 15,
     "title": "What is a Vision Transformer (ViT)?",
@@ -5874,7 +5940,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 268,
+    "id": 271,
     "step": "Step 15: Multimodal AI and Generative Models",
     "step_number": 15,
     "title": "How do Image Embeddings work?",
@@ -5896,7 +5962,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 269,
+    "id": 272,
     "step": "Step 15: Multimodal AI and Generative Models",
     "step_number": 15,
     "title": "How does CLIP work? Connecting Images and Text",
@@ -5918,7 +5984,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 270,
+    "id": 273,
     "step": "Step 15: Multimodal AI and Generative Models",
     "step_number": 15,
     "title": "How does a Vision-Language Model (VLM) work?",
@@ -5940,7 +6006,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 271,
+    "id": 274,
     "step": "Step 15: Multimodal AI and Generative Models",
     "step_number": 15,
     "title": "What are Vision-Language-Action (VLA) Models and How Do They Work?",
@@ -5962,7 +6028,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 272,
+    "id": 275,
     "step": "Step 15: Multimodal AI and Generative Models",
     "step_number": 15,
     "title": "What are Diffusion Models and How Do They Generate Images?",
@@ -5984,7 +6050,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 273,
+    "id": 276,
     "step": "Step 15: Multimodal AI and Generative Models",
     "step_number": 15,
     "title": "How does flow matching train a generative model?",
@@ -6006,7 +6072,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 274,
+    "id": 277,
     "step": "Step 15: Multimodal AI and Generative Models",
     "step_number": 15,
     "title": "How does text-to-video generation work?",
@@ -6028,7 +6094,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 275,
+    "id": 278,
     "step": "Step 15: Multimodal AI and Generative Models",
     "step_number": 15,
     "title": "What are Generative Adversarial Networks (GANs)?",
@@ -6050,7 +6116,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 276,
+    "id": 279,
     "step": "Step 15: Multimodal AI and Generative Models",
     "step_number": 15,
     "title": "What are Variational Autoencoders (VAEs)?",
@@ -6072,7 +6138,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 277,
+    "id": 280,
     "step": "Step 15: Multimodal AI and Generative Models",
     "step_number": 15,
     "title": "How does Super-Resolution work?",
@@ -6094,7 +6160,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 278,
+    "id": 281,
     "step": "Step 15: Multimodal AI and Generative Models",
     "step_number": 15,
     "title": "How does NeRF (Neural Radiance Fields) work?",
@@ -6116,7 +6182,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 279,
+    "id": 282,
     "step": "Step 15: Multimodal AI and Generative Models",
     "step_number": 15,
     "title": "How does deepfake detection spot AI-generated video?",
@@ -6138,7 +6204,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 280,
+    "id": 283,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does a GPU work for Deep Learning?",
@@ -6160,7 +6226,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 281,
+    "id": 284,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How do CUDA Kernels work?",
@@ -6182,7 +6248,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 282,
+    "id": 285,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does a Google TPU work?",
@@ -6204,7 +6270,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 283,
+    "id": 286,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does an LPU work?",
@@ -6226,7 +6292,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 284,
+    "id": 287,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does an NPU work?",
@@ -6248,7 +6314,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 285,
+    "id": 288,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does distributed training work?",
@@ -6270,7 +6336,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 286,
+    "id": 289,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does Mixed Precision Training work?",
@@ -6292,7 +6358,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 287,
+    "id": 290,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does Gradient Checkpointing trade compute for memory?",
@@ -6314,7 +6380,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 288,
+    "id": 291,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "Cloud vs On-device Model Deployment",
@@ -6336,7 +6402,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 289,
+    "id": 292,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does Federated Learning train without raw data?",
@@ -6358,7 +6424,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 290,
+    "id": 293,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does Model Serving work?",
@@ -6380,7 +6446,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 291,
+    "id": 294,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does a Model Registry work?",
@@ -6402,7 +6468,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 292,
+    "id": 295,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does a feature store work?",
@@ -6424,7 +6490,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 293,
+    "id": 296,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How do data drift and concept drift differ?",
@@ -6446,7 +6512,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 294,
+    "id": 297,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does shadow deployment work?",
@@ -6468,7 +6534,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 295,
+    "id": 298,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How do LLMOps and MLOps differ?",
@@ -6490,7 +6556,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 296,
+    "id": 299,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "Android TensorFlow Lite Machine Learning Example",
@@ -6512,7 +6578,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 297,
+    "id": 300,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "What is LLM Routing? How to Send Each Query to the Right LLM",
@@ -6534,7 +6600,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 298,
+    "id": 301,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does an LLM Gateway work?",
@@ -6556,7 +6622,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 299,
+    "id": 302,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How to Deploy an LLM in Production?",
@@ -6578,7 +6644,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 300,
+    "id": 303,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "Design a Real-Time Voice AI Agent",
@@ -6600,7 +6666,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 301,
+    "id": 304,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "What is turn-taking in a voice AI agent?",
@@ -6622,7 +6688,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 302,
+    "id": 305,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does endpointing decide when the user has finished speaking?",
@@ -6644,7 +6710,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 303,
+    "id": 306,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How do silence-based and model-based turn detection differ?",
@@ -6666,7 +6732,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 304,
+    "id": 307,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does Voice Activity Projection (VAP) predict who speaks next?",
@@ -6688,7 +6754,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 305,
+    "id": 308,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How do you train a turn detection model on conversation data?",
@@ -6710,7 +6776,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 306,
+    "id": 309,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does dynamic endpointing adapt to how fast a user talks?",
@@ -6732,7 +6798,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 307,
+    "id": 310,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does a voice agent handle long pauses when the user is thinking?",
@@ -6754,7 +6820,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 308,
+    "id": 311,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does a voice agent know a phone number or email is not finished yet?",
@@ -6776,7 +6842,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 309,
+    "id": 312,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "Why does a voice agent cut people off mid-sentence?",
@@ -6798,7 +6864,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 310,
+    "id": 313,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "What is barge-in in a voice AI agent?",
@@ -6820,7 +6886,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 311,
+    "id": 314,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "Cascaded vs Speech-to-Speech: How to choose the right voice agent architecture?",
@@ -6842,7 +6908,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 312,
+    "id": 315,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How do half-duplex and full-duplex voice agents differ?",
@@ -6864,7 +6930,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 313,
+    "id": 316,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does a voice agent tell a real interruption from a cough or background noise?",
@@ -6886,7 +6952,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 314,
+    "id": 317,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "What are backchannels, and why should \"mm-hmm\" not stop the agent?",
@@ -6908,7 +6974,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 315,
+    "id": 318,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does a voice agent stop speaking instantly when interrupted?",
@@ -6930,7 +6996,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 316,
+    "id": 319,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "Why does TTS audio buffering make interruptions slow?",
@@ -6952,7 +7018,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 317,
+    "id": 320,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does a voice agent truncate its memory to only what the user actually heard?",
@@ -6974,7 +7040,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 318,
+    "id": 321,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does a voice agent recover from a false interruption?",
@@ -6996,7 +7062,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 319,
+    "id": 322,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does a voice agent handle the user and agent talking at the same time?",
@@ -7018,7 +7084,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 320,
+    "id": 323,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does a voice agent add its own backchannels like \"okay\" and \"got it\"?",
@@ -7040,7 +7106,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 321,
+    "id": 324,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does a full-duplex model learn to stay silent?",
@@ -7062,7 +7128,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 322,
+    "id": 325,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How do speech models predict backchannels like \"mm-hmm\"?",
@@ -7084,7 +7150,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 323,
+    "id": 326,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does GRPO reinforcement learning improve a full-duplex speech model?",
@@ -7106,7 +7172,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 324,
+    "id": 327,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How do you benchmark a full-duplex speech model?",
@@ -7128,7 +7194,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 325,
+    "id": 328,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How do you build a latency budget for a voice AI agent?",
@@ -7150,7 +7216,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 326,
+    "id": 329,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does the voice-to-voice latency of a voice agent get measured?",
@@ -7172,7 +7238,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 327,
+    "id": 330,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "Why does the time-to-first-audio matter more than total response time?",
@@ -7194,7 +7260,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 328,
+    "id": 331,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does sentence chunking feed LLM output into TTS faster?",
@@ -7216,7 +7282,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 329,
+    "id": 332,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does a TTS model start speaking before the full sentence arrives?",
@@ -7238,7 +7304,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 330,
+    "id": 333,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does speculative LLM generation start replying before the user finishes?",
@@ -7260,7 +7326,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 331,
+    "id": 334,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How do filler phrases hide latency in a voice agent?",
@@ -7282,7 +7348,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 332,
+    "id": 335,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does a voice agent hide the delay of a slow tool call?",
@@ -7304,7 +7370,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 333,
+    "id": 336,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "What are audio frames and chunk sizes in a real-time voice pipeline?",
@@ -7326,7 +7392,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 334,
+    "id": 337,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "Why do sample rates like 8 kHz, 16 kHz, and 24 kHz matter for voice agents?",
@@ -7348,7 +7414,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 335,
+    "id": 338,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How do WebRTC and WebSocket differ for voice AI agents?",
@@ -7370,7 +7436,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 336,
+    "id": 339,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does the Opus codec compress voice for real-time calls?",
@@ -7392,7 +7458,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 337,
+    "id": 340,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does a jitter buffer keep voice audio smooth over a bad network?",
@@ -7414,7 +7480,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 338,
+    "id": 341,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does packet loss concealment hide missing audio?",
@@ -7436,7 +7502,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 339,
+    "id": 342,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does a voice AI agent answer a phone call?",
@@ -7458,7 +7524,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 340,
+    "id": 343,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How do SIP and RTP carry a phone call to a voice agent?",
@@ -7480,7 +7546,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 341,
+    "id": 344,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "Why does phone audio make speech recognition worse?",
@@ -7502,7 +7568,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 342,
+    "id": 345,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does DTMF keypad input work in a voice agent?",
@@ -7524,7 +7590,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 343,
+    "id": 346,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does voicemail and answering machine detection work?",
@@ -7546,7 +7612,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 344,
+    "id": 347,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does an outbound calling voice agent work?",
@@ -7568,7 +7634,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 345,
+    "id": 348,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does a voice agent transfer a call to a human with context?",
@@ -7590,7 +7656,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 346,
+    "id": 349,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How do you write a system prompt for a voice agent, not a chat bot?",
@@ -7612,7 +7678,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 347,
+    "id": 350,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does function calling work in a voice AI agent?",
@@ -7634,7 +7700,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 348,
+    "id": 351,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does a voice agent handle structured inputs like dates, numbers, and addresses?",
@@ -7656,7 +7722,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 349,
+    "id": 352,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does a voice agent confirm and correct misheard information?",
@@ -7678,7 +7744,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 350,
+    "id": 353,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does a voice agent manage conversation state across a long call?",
@@ -7700,7 +7766,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 351,
+    "id": 354,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How do multi-agent handoffs work in a voice AI system?",
@@ -7722,7 +7788,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 352,
+    "id": 355,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does a voice agent decide when to end the call?",
@@ -7744,7 +7810,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 353,
+    "id": 356,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does SSML control how a voice agent speaks?",
@@ -7766,7 +7832,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 354,
+    "id": 357,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How do pronunciation dictionaries fix how TTS says names and brands?",
@@ -7788,7 +7854,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 355,
+    "id": 358,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does a TTS model control emotion, speed, and style from a text prompt?",
@@ -7810,7 +7876,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 356,
+    "id": 359,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How do you fine-tune a TTS model on a new voice?",
@@ -7832,7 +7898,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 357,
+    "id": 360,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does preference optimization (DPO) fix TTS mistakes?",
@@ -7854,7 +7920,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 358,
+    "id": 361,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does an ASR model produce partial and final transcripts?",
@@ -7876,7 +7942,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 359,
+    "id": 362,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does keyword boosting help ASR recognize domain words?",
@@ -7898,7 +7964,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 360,
+    "id": 363,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does contextual biasing teach ASR to recognize rare words?",
@@ -7920,7 +7986,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 361,
+    "id": 364,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How do you fine-tune an ASR model on a new domain or accent?",
@@ -7942,7 +8008,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 362,
+    "id": 365,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does chunked attention make a speech encoder stream?",
@@ -7964,7 +8030,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 363,
+    "id": 366,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does the Token-and-Duration Transducer (TDT) speed up speech recognition?",
@@ -7986,7 +8052,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 364,
+    "id": 367,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "What is a Spoken Language Model?",
@@ -8008,7 +8074,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 365,
+    "id": 368,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does an LLM learn to understand speech with an audio encoder and adapter?",
@@ -8030,7 +8096,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 366,
+    "id": 369,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "Why do speech LLMs lose reasoning ability compared to text LLMs?",
@@ -8052,7 +8118,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 367,
+    "id": 370,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "Why do low frame-rate codecs make speech LLMs faster?",
@@ -8074,7 +8140,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 368,
+    "id": 371,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does finite scalar quantization (FSQ) work for speech tokens?",
@@ -8096,7 +8162,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 369,
+    "id": 372,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does a streaming codec decode audio with low latency?",
@@ -8118,7 +8184,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 370,
+    "id": 373,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How do you build training data for a speech-to-speech model?",
@@ -8140,7 +8206,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 371,
+    "id": 374,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does a voice agent handle accents and noisy environments?",
@@ -8162,7 +8228,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 372,
+    "id": 375,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does a voice agent detect and switch the user's language mid-call?",
@@ -8184,7 +8250,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 373,
+    "id": 376,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does a voice agent match its tone and emotion to the user?",
@@ -8206,7 +8272,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 374,
+    "id": 377,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How do you evaluate a voice AI agent?",
@@ -8228,7 +8294,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 375,
+    "id": 378,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How do simulated callers test a voice agent automatically?",
@@ -8250,7 +8316,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 376,
+    "id": 379,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "What metrics matter for a production voice agent?",
@@ -8272,7 +8338,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 377,
+    "id": 380,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How do you debug a bad voice agent call with traces and recordings?",
@@ -8294,7 +8360,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 378,
+    "id": 381,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How do guardrails keep a voice agent safe on live calls?",
@@ -8316,7 +8382,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 379,
+    "id": 382,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How do you scale a voice AI agent to thousands of concurrent calls?",
@@ -8338,7 +8404,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 380,
+    "id": 383,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How do you serve a speech LLM with low latency?",
@@ -8360,7 +8426,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 381,
+    "id": 384,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "How does speculative decoding speed up speech token generation?",
@@ -8382,7 +8448,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 382,
+    "id": 385,
     "step": "Step 16: AI Infrastructure, Deployment, and System Design",
     "step_number": 16,
     "title": "What drives the cost per minute of a voice AI agent?",
@@ -8404,7 +8470,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 383,
+    "id": 386,
     "step": "Step 16: Supporting reads for AI System Design",
     "step_number": 16,
     "title": "What is System Design?",
@@ -8426,7 +8492,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 384,
+    "id": 387,
     "step": "Step 16: Supporting reads for AI System Design",
     "step_number": 16,
     "title": "HTTP Request vs HTTP Long-Polling vs WebSocket vs Server-Sent Events",
@@ -8448,7 +8514,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 385,
+    "id": 388,
     "step": "Step 16: Supporting reads for AI System Design",
     "step_number": 16,
     "title": "How do Voice and Video Call work?",
@@ -8470,7 +8536,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 386,
+    "id": 389,
     "step": "Step 17: Frontier Ideas in AI",
     "step_number": 17,
     "title": "What is Joint Embedding Predictive Architecture (JEPA)?",
@@ -8492,7 +8558,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 387,
+    "id": 390,
     "step": "Step 17: Frontier Ideas in AI",
     "step_number": 17,
     "title": "How do World Models work?",
@@ -8514,7 +8580,7 @@ window.BLOGS_DATA = [
     "status": "success"
   },
   {
-    "id": 388,
+    "id": 391,
     "step": "Step 17: Frontier Ideas in AI",
     "step_number": 17,
     "title": "What is Recursive Self-Improvement (RSI)?",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-23",
  "source": "https://github.com/amitshekhariitbhu/ai-engineer-roadmap",
  "launch": "2026-09-20",
  "entries": {
@@ -851,6 +851,10 @@
    "date": "2026-09-20",
    "commit": "a4a7456"
   },
+  "https://outcomeschool.com/blog/mcp-vs-agent-skills": {
+   "date": "2026-12-22",
+   "commit": "291c7ed"
+  },
   "https://outcomeschool.com/blog/what-is-okf-open-knowledge-format": {
    "date": "2026-09-20",
    "commit": "a4a7456"
@@ -870,6 +874,10 @@
   "https://outcomeschool.com/blog/agent-to-agent-protocol-a2a": {
    "date": "2026-12-07",
    "commit": "50cb8ff"
+  },
+  "https://outcomeschool.com/blog/mcp-vs-a2a": {
+   "date": "2026-12-22",
+   "commit": "81f0342"
   },
   "https://outcomeschool.com/blog/ai-orchestration": {
    "date": "2026-09-20",
@@ -954,6 +962,10 @@
   "https://outcomeschool.com/blog/llm-gpu-memory": {
    "date": "2026-11-09",
    "commit": "fa37687"
+  },
+  "https://outcomeschool.com/blog/gpu-memory-for-70b-model": {
+   "date": "2026-12-23",
+   "commit": "2810367"
   },
   "https://outcomeschool.com/blog/paged-attention-in-llms": {
    "date": "2026-09-20",
