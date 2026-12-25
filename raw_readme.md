@@ -60,7 +60,7 @@
 
 ## I teach at Outcome School
 
-- [AI and Machine Learning](https://outcomeschool.com/program/ai-and-machine-learning)
+- [AI Engineering and Machine Learning](https://outcomeschool.com/program/ai-and-machine-learning)
 
 ---
 
@@ -412,9 +412,11 @@ In this step, we will learn how to make LLMs faster and cheaper to run. We will 
 - [How does Model Quantization work?](https://outcomeschool.com/blog/how-does-model-quantization-work)
 - [How does Model Pruning work?](https://outcomeschool.com/blog/model-pruning)
 - [How does GGUF work?](https://outcomeschool.com/blog/how-does-gguf-work)
+- [Q4 vs Q5 vs Q8: Which Quantization Should You Use?](https://outcomeschool.com/blog/q4-vs-q5-vs-q8-quantization)
 - [How does llama.cpp run LLMs on everyday hardware?](https://outcomeschool.com/blog/how-does-llama-cpp-run-llms-on-everyday-hardware)
 - [How does Ollama work?](https://outcomeschool.com/blog/how-does-ollama-work)
 - [How does vLLM work?](https://outcomeschool.com/blog/how-does-vllm-work)
+- [How Many Users Can One GPU Serve with vLLM?](https://outcomeschool.com/blog/vllm-concurrent-users)
 - [How does SGLang work?](https://outcomeschool.com/blog/how-does-sglang-work)
 - [How does TensorRT-LLM work?](https://outcomeschool.com/blog/how-does-tensorrt-llm-work)
 
@@ -587,7 +589,7 @@ Now that we have learned everything from Machine Learning foundations to AI Agen
 
 - [AI Engineering Interview Questions and Answers](https://github.com/amitshekhariitbhu/ai-engineering-interview-questions)
 
-Join the [AI and Machine Learning](https://outcomeschool.com/program/ai-and-machine-learning) program at Outcome School to learn all of these.
+Join the [AI Engineering and Machine Learning](https://outcomeschool.com/program/ai-and-machine-learning) program at Outcome School to learn all of these.
 
 ### License
 

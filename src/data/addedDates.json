@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-25",
  "source": "https://github.com/amitshekhariitbhu/ai-engineer-roadmap",
  "launch": "2026-09-20",
  "entries": {
@@ -1007,6 +1007,10 @@
    "date": "2026-09-20",
    "commit": "a4a7456"
   },
+  "https://outcomeschool.com/blog/q4-vs-q5-vs-q8-quantization": {
+   "date": "2026-12-24",
+   "commit": "05042c6"
+  },
   "https://outcomeschool.com/blog/how-does-llama-cpp-run-llms-on-everyday-hardware": {
    "date": "2026-09-20",
    "commit": "a4a7456"
@@ -1018,6 +1022,10 @@
   "https://outcomeschool.com/blog/how-does-vllm-work": {
    "date": "2026-09-20",
    "commit": "a4a7456"
+  },
+  "https://outcomeschool.com/blog/vllm-concurrent-users": {
+   "date": "2026-12-25",
+   "commit": "886ee80"
   },
   "https://outcomeschool.com/blog/how-does-sglang-work": {
    "date": "2026-09-20",
