@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "source": "https://github.com/amitshekhariitbhu/ai-engineer-roadmap",
  "launch": "2026-09-20",
  "entries": {
@@ -1026,6 +1026,10 @@
   "https://outcomeschool.com/blog/vllm-concurrent-users": {
    "date": "2026-12-25",
    "commit": "886ee80"
+  },
+  "https://outcomeschool.com/blog/cuda-out-of-memory-in-vllm": {
+   "date": "2026-12-26",
+   "commit": "98ce71e"
   },
   "https://outcomeschool.com/blog/how-does-sglang-work": {
    "date": "2026-09-20",
