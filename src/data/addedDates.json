@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-28",
  "source": "https://github.com/amitshekhariitbhu/ai-engineer-roadmap",
  "launch": "2026-09-20",
  "entries": {
@@ -919,6 +919,10 @@
    "date": "2026-09-20",
    "commit": "a4a7456"
   },
+  "https://outcomeschool.com/blog/spec-driven-development-sdd": {
+   "date": "2026-12-28",
+   "commit": "79db292"
+  },
   "https://outcomeschool.com/blog/how-does-langchain-work": {
    "date": "2026-09-20",
    "commit": "a4a7456"
@@ -1207,10 +1211,6 @@
    "date": "2026-12-11",
    "commit": "4442904"
   },
-  "https://outcomeschool.com/blog/android-tensorflow-lite-machine-learning-example": {
-   "date": "2026-09-20",
-   "commit": "a4a7456"
-  },
   "https://outcomeschool.com/blog/llm-routing": {
    "date": "2026-09-20",
    "commit": "a4a7456"
@@ -1222,6 +1222,10 @@
   "https://outcomeschool.com/blog/llm-deployment-in-production": {
    "date": "2026-12-19",
    "commit": "8a0fa18"
+  },
+  "https://outcomeschool.com/blog/self-hosted-llm-vs-api": {
+   "date": "2026-12-27",
+   "commit": "77982fc"
   },
   "https://outcomeschool.com/blog/design-a-real-time-voice-ai-agent": {
    "date": "2026-09-20",
