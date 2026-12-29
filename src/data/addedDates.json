@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "source": "https://github.com/amitshekhariitbhu/ai-engineer-roadmap",
  "launch": "2026-09-20",
  "entries": {
@@ -934,6 +934,10 @@
   "https://outcomeschool.com/blog/langchain-vs-langgraph-vs-langsmith": {
    "date": "2026-12-17",
    "commit": "9a932c4"
+  },
+  "https://outcomeschool.com/blog/durable-execution-for-ai-agents": {
+   "date": "2026-12-29",
+   "commit": "908d7e2"
   },
   "https://outcomeschool.com/blog/how-does-claude-code-work": {
    "date": "2026-09-20",
