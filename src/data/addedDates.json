@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-31",
  "source": "https://github.com/amitshekhariitbhu/ai-engineer-roadmap",
  "launch": "2026-09-20",
  "entries": {
@@ -442,6 +442,10 @@
   "https://outcomeschool.com/blog/constrained-decoding": {
    "date": "2026-11-26",
    "commit": "00a3c24"
+  },
+  "https://outcomeschool.com/blog/structured-outputs-in-llms": {
+   "date": "2026-12-30",
+   "commit": "2b319c9"
   },
   "https://outcomeschool.com/blog/how-does-token-streaming-work": {
    "date": "2026-09-20",
